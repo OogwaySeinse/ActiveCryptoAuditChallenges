@@ -1761,8 +1761,7 @@
           "PoC Required"
         ],
         "featured": [
-          "Launched Recently",
-          "Paid Recently"
+          "Launched Recently"
         ]
       },
       "url": "/bug-bounty/orca/information/",
@@ -2530,7 +2529,8 @@
           "Immunefi Standard",
           "KYC Not Required",
           "Paid Submissions",
-          "PoC Required"
+          "PoC Required",
+          "Premium Program"
         ],
         "featured": [
           "Launched Recently"
@@ -2670,7 +2670,6 @@
         "general": [
           "Immunefi Standard",
           "KYC Not Required",
-          "Paid Submissions",
           "PoC Required",
           "Primacy of Impact"
         ],
@@ -4236,8 +4235,7 @@
           "Primacy of Impact"
         ],
         "featured": [
-          "Launched Recently",
-          "Paid Recently"
+          "Launched Recently"
         ]
       },
       "url": "/bug-bounty/kleidi/information/",
@@ -5165,38 +5163,6 @@
       "pausedAt": null
     },
     {
-      "slug": "xoxno",
-      "project": "XOXNO",
-      "maxBounty": 20000,
-      "launchDate": "2025-09-16T08:00:31.000Z",
-      "kyc": true,
-      "tags": {
-        "language": [
-          "Rust"
-        ],
-        "ecosystem": [],
-        "productType": [
-          "Lending"
-        ],
-        "programType": [
-          "Smart Contract"
-        ],
-        "projectType": [
-          "Defi"
-        ],
-        "general": [
-          "KYC Required",
-          "PoC Required",
-          "Primacy of Impact"
-        ],
-        "featured": [
-          "Launched Recently"
-        ]
-      },
-      "url": "/bug-bounty/xoxno/information/",
-      "pausedAt": null
-    },
-    {
       "slug": "hibachi",
       "project": "Hibachi",
       "maxBounty": 20000,
@@ -5617,7 +5583,8 @@
           "Premium Program"
         ],
         "featured": [
-          "Launched Recently"
+          "Launched Recently",
+          "Paid Recently"
         ]
       },
       "url": "/bug-bounty/leather/information/",

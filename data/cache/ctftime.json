@@ -162,6 +162,38 @@
   {
     "organizers": [
       {
+        "id": 60467,
+        "name": "pwnthem0le"
+      }
+    ],
+    "ctftime_url": "https://ctftime.org/event/3521/",
+    "ctf_id": 372,
+    "weight": 0,
+    "duration": {
+      "hours": 5,
+      "days": 0
+    },
+    "live_feed": "",
+    "logo": "",
+    "id": 3521,
+    "title": "m0leCon 2027 Beginner CTF",
+    "start": "2026-11-28T13:00:00+00:00",
+    "participants": 0,
+    "location": "",
+    "finish": "2026-11-28T18:00:00+00:00",
+    "description": "Annual edition of the beginner version of m0leCon CTF, that will happen in spring 2027.\r\n\r\nChallenges are targeted to newcomers and students.\r\n\r\nTeam size limit is 4 people per team.\r\n\r\nAny usage of AI during the CTF is not allowed.\r\n\r\nThe m0leCon Beginner CTF will NOT award rating points on CTFTime.",
+    "format": "Jeopardy",
+    "is_votable_now": false,
+    "prizes": "Top 3 student teams from Politecnico di Torino playing on-site will be awarded during the m0leCon Conference in spring 2027. No prizes for online participation.",
+    "format_id": 1,
+    "onsite": false,
+    "restrictions": "Casual",
+    "url": "https://2027.beginner.m0lecon.it/",
+    "public_votable": false
+  },
+  {
+    "organizers": [
+      {
         "id": 445464,
         "name": "CTF7"
       }
@@ -200,7 +232,7 @@
     ],
     "ctftime_url": "https://ctftime.org/event/3386/",
     "ctf_id": 826,
-    "weight": 0.0,
+    "weight": 0,
     "duration": {
       "hours": 0,
       "days": 2
@@ -215,7 +247,7 @@
     "finish": "2026-12-03T15:14:59+00:00",
     "description": "Black Hat MEA Capture The Flag (CTF) 2026 ?\r\n\r\nThe Black Hat MEA Capture The Flag (CTF) is the largest cybersecurity competition in the region and officially the largest Capture The Flag competition in the world, recognized with a Guinness World Record. Organized by the Saudi Federation for Cybersecurity, Programming and Drones (SAFCSP) in collaboration with Black Hat MEA, the competition brings together thousands of cybersecurity professionals, researchers, students, and enthusiasts from around the globe.\r\n\r\nPowered by the FlagYard platform, the competition follows a Jeopardy-style format, where teams of 3–5 players compete across a range of cybersecurity challenges, including Web Exploitation, PWN, Digital Forensics, Reverse Engineering, Cryptography, and AI Hacking.\r\n\r\nCompetition Timeline\r\n\r\nRegistration: June 3 – August 29, 2026\r\n\r\nOnline Qualifiers: August 29, 2026 | 10:00 AM KSA (GMT+3) | Online\r\n\r\nThousands of participants will compete globally in teams of 3–5 members, with the top 150 teams qualifying for the final stage.\r\n\r\nOn-site Finals\r\n\r\nThe top 150 teams will be invited to Riyadh, Saudi Arabia for a 3-day final competition during Black Hat MEA, taking place from December 1–3, 2026.\r\n\r\nRegister Now:\r\nhttps://flagyard.com/events/3468f495-a92c-498b-90c2-994dfb99ea0b\r\n\r\nSupport: blackhatctf@safcsp.org.sa",
     "format": "Jeopardy",
-    "is_votable_now": false,
+    "is_votable_now": true,
     "prizes": "Prize Pool\r\n\r\nTotal Prize Pool: SAR 790,000 (Approx. USD 210,000)\r\n\r\nOverall Winners\r\n\r\n1st Place: SAR 300,000 (Approx. USD 80,000)\r\n2nd Place: SAR 200,000 (Approx. USD 53,500)\r\n3rd Place: SAR 100,000 (Approx. USD 26,500)\r\n4th Place: SAR 60,000 (Approx. USD 16,000)\r\n5th Place: SAR 40,000 (Approx. USD 10,500)\r\n\r\nLocal Team Awards\r\n\r\n1st Local Team: SAR 40,000 (Approx. USD 10,500)\r\n2nd Local Team: SAR 30,000 (Approx. USD 8,000)\r\n3rd Local Team: SAR 20,000 (Approx. USD 5,300)",
     "format_id": 1,
     "onsite": true,
@@ -242,7 +274,7 @@
     "id": 3509,
     "title": "2026 Qiangwang Challenge on Cyber Mimic Defense Finals",
     "start": "2026-12-03T04:00:00+00:00",
-    "participants": 11,
+    "participants": 19,
     "location": "Nanjing, China",
     "finish": "2026-12-06T04:00:00+00:00",
     "description": "The 2026 Qiangwang Challenge on Cyber Mimic Defense Finals is the on-site final round of the 9th Qiangwang International Elite Challenge on Cyber Mimic Defense in Nanjing, China.\r\n\r\nQualified and invited teams conduct security research on physical targets within the competition scope across six tracks. Judges evaluate the teams’ technical reports under the competition rules.",
@@ -274,7 +306,7 @@
     "id": 3518,
     "title": "TUCTF 2026",
     "start": "2026-12-04T10:00:00+00:00",
-    "participants": 55,
+    "participants": 98,
     "location": "",
     "finish": "2026-12-06T18:00:00+00:00",
     "description": "TUCTF26 is a Capture the Flag competition hosted by the CTF club at the University of Tulsa designed for a range of skill levels for teams that want to build their experience. We offer Web, Forensics, Crypto, Reverse Engineering, and Miscellanous based challenges. If you have any questions you can contact us through our Discord: https://discord.gg/Q35eWhHsw",
@@ -302,11 +334,11 @@
       "days": 2
     },
     "live_feed": "",
-    "logo": "https://ctftime.org//media/events/786e257b702d338e92f52ec66515ba53.png",
+    "logo": "https://ctftime.org//media/events/x3_26_logo_square_v2.png",
     "id": 3450,
     "title": "x3CTF 2026",
     "start": "2026-12-04T18:00:00+00:00",
-    "participants": 59,
+    "participants": 79,
     "location": "",
     "finish": "2026-12-06T18:00:00+00:00",
     "description": "x3CTF is a cute little jeopardy-style CTF with web, pwn, rev, crypto, and misc challs!\r\n\r\nx3CTF 2026 will run from Dec 4th 18:00 UTC until Dec 6th 18:00 UTC (48h). Be on the website a few minutes early for a fun surprise ^_^.",
@@ -338,7 +370,7 @@
     "id": 3480,
     "title": "bi0sCTF 2026",
     "start": "2026-12-05T05:00:00+00:00",
-    "participants": 104,
+    "participants": 129,
     "location": "",
     "finish": "2026-12-06T17:00:00+00:00",
     "description": "Team bi0s invites you to our prestigious bi0sCTF 2026, a premier hacking event designed for hackers of all generations. We are dedicated to crafting challenges that incorporate the latest vulnerabilities, responsibly pushing the boundaries of innovation to ensure a delightful and enriching experience for all participants.\r\n\r\nStay tuned for official updates by following us on https://twitter.com/teambi0s.",
@@ -349,6 +381,38 @@
     "onsite": false,
     "restrictions": "Open",
     "url": "https://ctf.bi0s.in/",
+    "public_votable": true
+  },
+  {
+    "organizers": [
+      {
+        "id": 454278,
+        "name": "Little Hot Peppers"
+      }
+    ],
+    "ctftime_url": "https://ctftime.org/event/3519/",
+    "ctf_id": 1773,
+    "weight": 0.0,
+    "duration": {
+      "hours": 12,
+      "days": 1
+    },
+    "live_feed": "",
+    "logo": "",
+    "id": 3519,
+    "title": "Human vs Machine 01",
+    "start": "2026-12-05T18:00:00+00:00",
+    "participants": 3,
+    "location": "",
+    "finish": "2026-12-07T06:00:00+00:00",
+    "description": "OpenPandora Arena's first public event. Story-driven jeopardy challenges built from real CTF war stories — crypto, forensics, reversing, web, misc and OSINT. Teams of up to 6. New players welcome. Teams play at three levels — pure human, human-led with AI help, and fully AI-run — each level with its own records, and every level's winners earn the same prizes. Teams declare their level when they register so the fields stay honest. Only the house team plays outside the prizes and the records. Hosted by the Little Hot Peppers on OpenPandora Arena.",
+    "format": "Jeopardy",
+    "is_votable_now": false,
+    "prizes": "",
+    "format_id": 1,
+    "onsite": false,
+    "restrictions": "Open",
+    "url": "https://ctf.openpandora.tech/",
     "public_votable": true
   },
   {
@@ -366,11 +430,11 @@
       "days": 2
     },
     "live_feed": "",
-    "logo": "https://ctftime.org//media/events/nitectf_2.png",
+    "logo": "https://ctftime.org//media/events/nitectf_logo.png",
     "id": 3367,
     "title": "niteCTF 2026",
     "start": "2026-12-11T12:00:00+00:00",
-    "participants": 133,
+    "participants": 148,
     "location": "",
     "finish": "2026-12-13T12:00:00+00:00",
     "description": "niteCTF, hosted by Cryptonite, is designed to help students explore new & diverse areas of cybersecurity while providing a platform for experienced players to sharpen their skills. The CTF features a wide range of challenges spanning multiple domains including Hardware Security, Cryptography, Web Exploitation, Digital Forensics, Binary Exploitation, Reverse Engineering, and more!\r\n\r\nJoin the official discord for updates: https://discord.gg/jw8bdf3Hw4\r\n\r\n~ hosted by <a href=\"https://cryptonitemit.in\" target=\"_blank\">Cryptonite</a>\r\n\r\nIndustry Sponsor: <a href=\"https://hex-rays.com/\">Hex-Rays</a>\r\n\r\nInfra sponsored by <a href=\"https://goo.gle/ctfsponsorship\" target=\"_blank\">goo.gle/ctfsponsorship</a>",
@@ -402,7 +466,7 @@
     "id": 3498,
     "title": "Leo's 20th Birthday Bash",
     "start": "2026-12-12T01:00:00+00:00",
-    "participants": 8,
+    "participants": 11,
     "location": "",
     "finish": "2026-12-13T01:00:00+00:00",
     "description": "Hey! You there! Do you like programming? Do you like puzzles? Do you like... money?\r\n\r\nLeo's 20th Birthday Bash is a 24-hour online team contest that's competitive-programming-ish, CTF-ish, math-olympiad-ish, and puzzle-hunt-ish, all wrapped into one.\r\n\r\nThe contest runs on DMOJ, an online judge for competitive programming, and each team shares one DMOJ account to submit from. Teams can have 1 to 10 members (6 to 8 recommended).\r\n\r\nSome problems are CTF-ish, but DMOJ itself is not part of the contest, so please do not attack, probe, or abuse it. The people at DMOJ are hosting this for free >.<\r\n\r\nThis contest has no sponsors, so all the prize money is from yours truly ;)\r\n\r\nMake sure you've read all the rules (see the contest page). In particular, interactive generative AI is not allowed, because it is stinky.\r\n\r\nSee you there!",
@@ -434,7 +498,7 @@
     "id": 3505,
     "title": "OTERIA Cyber Cup #4",
     "start": "2026-12-12T09:00:00+00:00",
-    "participants": 5,
+    "participants": 6,
     "location": "France, Gennevilliers",
     "finish": "2026-12-12T17:00:00+00:00",
     "description": "# OTERIA Cyber ​​Cup #4\r\n\r\nRejoignez-nous le 12 décembre 2026 pour la quatrième édition de l'OTERIA Cyber ​​Cup, une compétition de type « Capture The Flag » (CTF) destinée aux étudiants, organisée par l'OTERIA Cyber ​​School à Gennevilliers, en France.\r\n\r\nDétails de l'événement\r\n- Date : 12 décembre 2026\r\n- Lieu : OTERIA Cyber ​​School, 1 Rue du 19 Mars 1962, 92230 Gennevilliers, France\r\n- Format : CTF de type « Jeopardy » (à confirmer)\r\n- Durée : 6 heures\r\n- Participation : Gratuite\r\n- Éligibilité : Étudiants, du lycée jusqu'au niveau Master (Bac à Bac+5)\r\n- Taille des équipes : 4 étudiants par équipe\r\n- Défis : 5 catégories d'épreuves et 25 « flags » (drapeaux) à trouver\r\n\r\nLa compétition est ouverte aussi bien aux débutants qu'aux joueurs expérimentés ; les défis sont conçus pour s'adapter à différents niveaux de compétence.\r\n\r\nRécompenses\r\n- 1re place : 500 € et des goodies\r\n- 2e place : 300 € et des goodies\r\n- 3e place : 150 € et des goodies\r\n\r\nLes membres des 10 meilleures équipes pourront également bénéficier d'un accès direct à un entretien d'admission chez OTERIA, sans avoir à passer le test technique (sous réserve des règles officielles de la compétition).\r\n\r\nInscription : https://www.oteria-cyber-cup.fr/inscription\r\n\r\nSite officiel : https://www.oteria-cyber-cup.fr/\r\n\r\nOrganisé par l'OTERIA Cyber ​​School.",
@@ -466,7 +530,7 @@
     "id": 3475,
     "title": "BSides Algiers 2026",
     "start": "2026-12-17T19:00:00+00:00",
-    "participants": 27,
+    "participants": 33,
     "location": "",
     "finish": "2026-12-19T07:00:00+00:00",
     "description": "BSides Algiers 2026 CTF, a jeopardy-style CTF featuring intermediate to extreme challenges on reverse-engineering, binary exploitation, cryptography, web security and more.\r\n\r\nOrganized by Shellmates Club.\r\n\r\nInfra sponsored by https://goo.gle/ctfsponsorship\r\n\r\nNote: The CTF will be both onsite and online, but only Algerian teams can play onsite.",
@@ -478,6 +542,38 @@
     "restrictions": "Open",
     "url": "https://shellmates.club/",
     "public_votable": true
+  },
+  {
+    "organizers": [
+      {
+        "id": 5084,
+        "name": "Securinets"
+      }
+    ],
+    "ctftime_url": "https://ctftime.org/event/3520/",
+    "ctf_id": 105,
+    "weight": 0.0,
+    "duration": {
+      "hours": 11,
+      "days": 1
+    },
+    "live_feed": "",
+    "logo": "https://ctftime.org//media/events/logo_141.png",
+    "id": 3520,
+    "title": "Securinets CTF Finals 2026",
+    "start": "2026-12-19T08:00:00+00:00",
+    "participants": 0,
+    "location": "INSAT University, Tunis, Tunisia",
+    "finish": "2026-12-20T19:00:00+00:00",
+    "description": "Securinets CTF Finals 2026 is the on-site final of the Securinets CTF Quals, organized by Securinets INSAT, Tunisia's first cybersecurity association (founded 2003). The top teams from Securinets CTF Quals 2026 compete in person at INSAT, Tunis, on December 19–20, 2026.\r\n\r\nSponsored by Altered Security, TryHackMe, Hex-Rays, .xyz, CyberDefenders, Hackviser and No Starch Press, with the support of our partner companies.",
+    "format": "Jeopardy",
+    "is_votable_now": false,
+    "prizes": "To be announced",
+    "format_id": 1,
+    "onsite": true,
+    "restrictions": "Prequalified",
+    "url": "https://ctf.securinets.tn/",
+    "public_votable": false
   },
   {
     "organizers": [
@@ -530,7 +626,7 @@
     "id": 3472,
     "title": "BackdoorCTF 2026",
     "start": "2026-12-19T12:00:00+00:00",
-    "participants": 66,
+    "participants": 71,
     "location": "",
     "finish": "2026-12-20T12:00:00+00:00",
     "description": "BackdoorCTF is the flagship event of InfoSecIITR.\r\n\r\nCategories will include Pwn, Rev, Web, Crypto, Forensics, Misc\r\n\r\nDiscord invite for the competition is https://discord.gg/chHtsSTQ2\r\n\r\nSupported by our Sponsors:\r\n\r\nInfrastructure Sponsored by: \r\n- Google Cloud (https://goo.gle/ctfsponsorship)\r\n\r\nOther Sponsors for BackdoorCTF 2026 will be announced soon.\r\n\r\nHappy Hacking!",

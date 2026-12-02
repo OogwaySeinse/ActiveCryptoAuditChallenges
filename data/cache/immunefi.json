@@ -93,8 +93,8 @@
           "Lending"
         ],
         "programType": [
-          "Websites and Applications",
-          "Smart Contract"
+          "Smart Contract",
+          "Websites and Applications"
         ],
         "projectType": [
           "Defi"
@@ -1085,46 +1085,6 @@
       },
       "url": "/bug-bounty/balancer/information/",
       "pausedAt": "2026-10-14T18:30:13.049Z"
-    },
-    {
-      "slug": "wormhole",
-      "project": "Wormhole",
-      "maxBounty": 1000000,
-      "launchDate": "2022-02-11T15:00:00.000Z",
-      "kyc": true,
-      "tags": {
-        "language": [
-          "Go",
-          "Move",
-          "Python",
-          "Rust",
-          "Solidity"
-        ],
-        "ecosystem": [],
-        "productType": [
-          "Crosschain Liquidity"
-        ],
-        "programType": [
-          "Smart Contract",
-          "Blockchain/DLT"
-        ],
-        "projectType": [
-          "Blockchain",
-          "Infrastructure"
-        ],
-        "general": [
-          "Immunefi Standard",
-          "KYC Required",
-          "Paid Submissions",
-          "PoC Required"
-        ],
-        "featured": [
-          "Launched Recently",
-          "Paid Recently"
-        ]
-      },
-      "url": "/bug-bounty/wormhole/information/",
-      "pausedAt": null
     },
     {
       "slug": "originprotocol",
@@ -3396,8 +3356,8 @@
         ],
         "productType": [],
         "programType": [
-          "Blockchain/DLT",
-          "Smart Contract"
+          "Smart Contract",
+          "Blockchain/DLT"
         ],
         "projectType": [],
         "general": [
@@ -5865,7 +5825,7 @@
       "project": "Audit Comp | Base Everest",
       "rewardsPool": 250000,
       "launchDate": "2026-11-19T17:00:00.000Z",
-      "endDate": "2026-12-01T12:00:00.000Z",
+      "endDate": "2026-12-03T23:00:00.000Z",
       "auditCompetitionStatus": "LIVE",
       "url": "/audit-competition/audit-comp-base-everest/information/"
     },

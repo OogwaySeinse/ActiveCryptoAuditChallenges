@@ -2792,7 +2792,8 @@
           "Yield Aggregator"
         ],
         "programType": [
-          "Smart Contract"
+          "Smart Contract",
+          "Websites and Applications"
         ],
         "projectType": [
           "Blockchain",
@@ -3670,49 +3671,6 @@
       "pausedAt": null
     },
     {
-      "slug": "bobanetwork",
-      "project": "Boba Network",
-      "maxBounty": 100000,
-      "launchDate": "2023-01-13T21:00:00.000Z",
-      "kyc": true,
-      "tags": {
-        "language": [
-          "Go",
-          "JavaScript",
-          "Solidity"
-        ],
-        "ecosystem": [
-          "Avalanche",
-          "BSC",
-          "ETH"
-        ],
-        "productType": [
-          "Bridge",
-          "L2",
-          "Staking"
-        ],
-        "programType": [
-          "Websites and Applications",
-          "Smart Contract"
-        ],
-        "projectType": [
-          "Blockchain",
-          "Defi"
-        ],
-        "general": [
-          "Immunefi Standard",
-          "KYC Required",
-          "Paid Submissions",
-          "PoC Required"
-        ],
-        "featured": [
-          "Launched Recently"
-        ]
-      },
-      "url": "/bug-bounty/bobanetwork/information/",
-      "pausedAt": null
-    },
-    {
       "slug": "silofinance-v2",
       "project": "Silo Finance (v2 & v3)",
       "maxBounty": 100000,
@@ -4173,6 +4131,38 @@
       },
       "url": "/bug-bounty/1inch-web/information/",
       "pausedAt": null
+    },
+    {
+      "slug": "spark-lightspark",
+      "project": "Spark (Lightspark)",
+      "maxBounty": 50000,
+      "launchDate": "2026-05-06T10:14:00.000Z",
+      "kyc": true,
+      "tags": {
+        "language": [],
+        "ecosystem": [],
+        "productType": [],
+        "programType": [
+          "Blockchain/DLT"
+        ],
+        "projectType": [],
+        "general": [
+          "Triaged by Immunefi",
+          "Safe Harbor",
+          "Immunefi Standard",
+          "KYC Required",
+          "Paid Submissions",
+          "PoC Required",
+          "Primacy of Impact",
+          "Premium Program",
+          "Vaults"
+        ],
+        "featured": [
+          "Launched Recently"
+        ]
+      },
+      "url": "/bug-bounty/spark-lightspark/information/",
+      "pausedAt": "2026-12-02T12:10:14.615Z"
     },
     {
       "slug": "kleidi",
@@ -5702,6 +5692,48 @@
       "pausedAt": null
     },
     {
+      "slug": "bobanetwork",
+      "project": "Boba Network",
+      "maxBounty": 3000,
+      "launchDate": "2023-01-13T21:00:00.000Z",
+      "kyc": true,
+      "tags": {
+        "language": [
+          "Go",
+          "JavaScript",
+          "Solidity"
+        ],
+        "ecosystem": [
+          "Avalanche",
+          "BSC",
+          "ETH"
+        ],
+        "productType": [
+          "Bridge",
+          "L2",
+          "Staking"
+        ],
+        "programType": [
+          "Websites and Applications"
+        ],
+        "projectType": [
+          "Blockchain",
+          "Defi"
+        ],
+        "general": [
+          "Immunefi Standard",
+          "KYC Required",
+          "Paid Submissions",
+          "PoC Required"
+        ],
+        "featured": [
+          "Launched Recently"
+        ]
+      },
+      "url": "/bug-bounty/bobanetwork/information/",
+      "pausedAt": null
+    },
+    {
       "slug": "ipor",
       "project": "IPOR",
       "maxBounty": 1000,
@@ -5825,9 +5857,18 @@
       "project": "Audit Comp | Base Everest",
       "rewardsPool": 250000,
       "launchDate": "2026-11-19T17:00:00.000Z",
-      "endDate": "2026-12-03T23:00:00.000Z",
+      "endDate": "2026-12-03T23:59:00.000Z",
       "auditCompetitionStatus": "LIVE",
       "url": "/audit-competition/audit-comp-base-everest/information/"
+    },
+    {
+      "slug": "audit-comp-intmax-v3",
+      "project": "Audit Comp | Intmax V3",
+      "rewardsPool": 21000,
+      "launchDate": "2026-12-07T10:00:00.000Z",
+      "endDate": "2026-12-20T23:00:00.000Z",
+      "auditCompetitionStatus": "STARTING_IN",
+      "url": "/audit-competition/audit-comp-intmax-v3/information/"
     },
     {
       "slug": "plether",

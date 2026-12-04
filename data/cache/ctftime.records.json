@@ -11,7 +11,7 @@
     "prize_raw": "",
     "start_date": "2026-12-04T10:00:00Z",
     "end_date": "2026-12-06T18:00:00Z",
-    "days_remaining": 3,
+    "days_remaining": 2,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -28,7 +28,7 @@
     "organizer": "ascii overflow",
     "difficulty": "Beginner",
     "kyc_required": null,
-    "participants_count": 132,
+    "participants_count": 168,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -36,7 +36,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-03T05:51:56Z"
+    "scraped_at": "2026-12-04T06:32:41Z"
   },
   {
     "id": "a084e989170fd8",
@@ -50,7 +50,7 @@
     "prize_raw": "TBA but they will be cute",
     "start_date": "2026-12-04T18:00:00Z",
     "end_date": "2026-12-06T18:00:00Z",
-    "days_remaining": 3,
+    "days_remaining": 2,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -67,7 +67,7 @@
     "organizer": "x3CTF",
     "difficulty": "Beginner",
     "kyc_required": null,
-    "participants_count": 92,
+    "participants_count": 111,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -75,7 +75,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-03T05:51:56Z"
+    "scraped_at": "2026-12-04T06:32:41Z"
   },
   {
     "id": "50dd2d67be48df",
@@ -83,13 +83,13 @@
     "platform": "CTFtime",
     "source": "ctftime",
     "url": "https://ctftime.org/event/3480/",
-    "prize": "TBA",
+    "prize": "Leaderboard / Non-cash",
     "prize_usd": 0.0,
     "prize_currency": "USD",
-    "prize_raw": "TBA",
+    "prize_raw": "",
     "start_date": "2026-12-05T05:00:00Z",
     "end_date": "2026-12-06T17:00:00Z",
-    "days_remaining": 3,
+    "days_remaining": 2,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -106,7 +106,7 @@
     "organizer": "bi0s",
     "difficulty": "Advanced",
     "kyc_required": null,
-    "participants_count": 155,
+    "participants_count": 181,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -114,7 +114,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-03T05:51:56Z"
+    "scraped_at": "2026-12-04T06:32:41Z"
   },
   {
     "id": "5715bd828afc20",
@@ -128,7 +128,7 @@
     "prize_raw": "",
     "start_date": "2026-12-05T18:00:00Z",
     "end_date": "2026-12-07T06:00:00Z",
-    "days_remaining": 4,
+    "days_remaining": 2,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -141,11 +141,11 @@
       "ctftime",
       "jeopardy"
     ],
-    "description": "OpenPandora Arena's first public event. Story-driven jeopardy challenges built from real CTF war stories — crypto, forensics, reversing, web, misc and OSINT. Teams of up to 6. New players welcome. Teams play at three levels — pure human, human-led with AI help, and fully AI-run — each level with its own records, and every level's winners earn the same prizes. Teams declare their level when they register so the field…",
+    "description": "OpenPandora Arena's first public event. Story-driven jeopardy challenges built from real CTF war stories — crypto, forensics, reversing, web, pwn and misc. Teams of up to 6. New players welcome. Teams play at three levels — pure human, human-led with AI help, and fully AI-run — each level with its own records. No cash prizes this round — each level's winners take their category title, the record, and a certificate. …",
     "organizer": "Little Hot Peppers",
     "difficulty": "Beginner",
     "kyc_required": null,
-    "participants_count": 10,
+    "participants_count": 17,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -153,7 +153,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-03T05:51:56Z"
+    "scraped_at": "2026-12-04T06:32:41Z"
   },
   {
     "id": "d0939b60c650b2",
@@ -167,7 +167,7 @@
     "prize_raw": "TBA",
     "start_date": "2026-12-11T12:00:00Z",
     "end_date": "2026-12-13T12:00:00Z",
-    "days_remaining": 10,
+    "days_remaining": 9,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -184,7 +184,7 @@
     "organizer": "Cryptonite",
     "difficulty": "Advanced",
     "kyc_required": null,
-    "participants_count": 160,
+    "participants_count": 168,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -192,7 +192,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-03T05:51:56Z"
+    "scraped_at": "2026-12-04T06:32:41Z"
   },
   {
     "id": "2c0288989f5c8e",
@@ -206,7 +206,7 @@
     "prize_raw": "Prizes will be announced soon.",
     "start_date": "2026-12-17T19:00:00Z",
     "end_date": "2026-12-19T07:00:00Z",
-    "days_remaining": 16,
+    "days_remaining": 15,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -223,7 +223,7 @@
     "organizer": "sarrus",
     "difficulty": "Intermediate",
     "kyc_required": null,
-    "participants_count": 38,
+    "participants_count": 40,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -231,7 +231,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-03T05:51:56Z"
+    "scraped_at": "2026-12-04T06:32:41Z"
   },
   {
     "id": "20afc15eee919b",
@@ -245,7 +245,7 @@
     "prize_raw": "The prize pool for BackdoorCTF 2026 will be announced soon.\r\n\r\nStay tuned for the complete prize details and special awards!",
     "start_date": "2026-12-19T12:00:00Z",
     "end_date": "2026-12-20T12:00:00Z",
-    "days_remaining": 17,
+    "days_remaining": 16,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -258,11 +258,11 @@
       "ctftime",
       "jeopardy"
     ],
-    "description": "BackdoorCTF is the flagship event of InfoSecIITR. Categories will include Pwn, Rev, Web, Crypto, Forensics, Misc Discord invite for the competition is https://discord.gg/chHtsSTQ2 Supported by our Sponsors: Infrastructure Sponsored by: - Google Cloud (https://goo.gle/ctfsponsorship) Other Sponsors for BackdoorCTF 2026 will be announced soon. Happy Hacking!",
+    "description": "BackdoorCTF is the flagship event of InfoSecIITR. Categories will include Pwn, Rev, Web, Crypto, Forensics, Misc Discord invite for the competition is https://discord.gg/chHtsSTQ2 Supported by our Sponsors: Infra sponsored by goo.gle/ctfsponsorship Other Sponsors for BackdoorCTF 2026 will be announced soon. Happy Hacking!",
     "organizer": "InfoSecIITR",
     "difficulty": "Advanced",
     "kyc_required": null,
-    "participants_count": 76,
+    "participants_count": 77,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -270,6 +270,6 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-03T05:51:56Z"
+    "scraped_at": "2026-12-04T06:32:41Z"
   }
 ]

@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-04",
+  "total_active": 196,
+  "by_type": {
+    "bug_bounty": 175,
+    "hackathon": 6,
+    "ctf": 7,
+    "practice": 8
+  },
+  "contest_prize_usd": 0.0,
+  "new_count": 3,
+  "prize_changes": 0,
+  "deadline_changes": 0
+}

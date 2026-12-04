@@ -2415,7 +2415,8 @@
           "PoC Required"
         ],
         "featured": [
-          "Launched Recently"
+          "Launched Recently",
+          "Paid Recently"
         ]
       },
       "url": "/bug-bounty/marinade/information/",
@@ -2902,6 +2903,33 @@
       "pausedAt": null
     },
     {
+      "slug": "rysk-finance",
+      "project": "Rysk Finance",
+      "maxBounty": 150000,
+      "launchDate": "2026-12-03T15:00:00.000Z",
+      "kyc": true,
+      "tags": {
+        "language": [],
+        "ecosystem": [],
+        "productType": [],
+        "programType": [
+          "Smart Contract"
+        ],
+        "projectType": [],
+        "general": [
+          "KYC Required",
+          "Paid Submissions",
+          "PoC Required",
+          "Premium Program"
+        ],
+        "featured": [
+          "Launched Recently"
+        ]
+      },
+      "url": "/bug-bounty/rysk-finance/information/",
+      "pausedAt": null
+    },
+    {
       "slug": "alchemix-1",
       "project": "Alchemix",
       "maxBounty": 150000,
@@ -3242,8 +3270,7 @@
           "PoC Required"
         ],
         "featured": [
-          "Launched Recently",
-          "Paid Recently"
+          "Launched Recently"
         ]
       },
       "url": "/bug-bounty/onre/information/",
@@ -5853,15 +5880,6 @@
   ],
   "competitions": [
     {
-      "slug": "audit-comp-base-everest",
-      "project": "Audit Comp | Base Everest",
-      "rewardsPool": 250000,
-      "launchDate": "2026-11-19T17:00:00.000Z",
-      "endDate": "2026-12-03T23:59:00.000Z",
-      "auditCompetitionStatus": "LIVE",
-      "url": "/audit-competition/audit-comp-base-everest/information/"
-    },
-    {
       "slug": "audit-comp-intmax-v3",
       "project": "Audit Comp | Intmax V3",
       "rewardsPool": 21000,
@@ -5869,6 +5887,15 @@
       "endDate": "2026-12-20T23:00:00.000Z",
       "auditCompetitionStatus": "STARTING_IN",
       "url": "/audit-competition/audit-comp-intmax-v3/information/"
+    },
+    {
+      "slug": "audit-comp-base-everest",
+      "project": "Audit Comp | Base Everest",
+      "rewardsPool": 250000,
+      "launchDate": "2026-11-19T17:00:00.000Z",
+      "endDate": "2026-12-03T23:59:00.000Z",
+      "auditCompetitionStatus": "EVALUATING",
+      "url": "/audit-competition/audit-comp-base-everest/information/"
     },
     {
       "slug": "plether",

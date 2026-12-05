@@ -1,20 +1,20 @@
 {
   "metadata": {
-    "generated_at": "2026-12-04T06:32:40Z",
-    "total_active": 196,
+    "generated_at": "2026-12-05T14:52:20Z",
+    "total_active": 197,
     "contest_prize_usd": 0.0,
     "max_bounty_usd": 15500000.0,
-    "bounty_pool_usd": 141430597.0,
-    "ending_soon_count": 1,
+    "bounty_pool_usd": 141460597.0,
+    "ending_soon_count": 4,
     "platforms_count": 13,
     "by_type": {
-      "bug_bounty": 175,
+      "bug_bounty": 176,
       "practice": 8,
       "ctf": 7,
       "hackathon": 6
     },
     "platforms": {
-      "Immunefi": 130,
+      "Immunefi": 131,
       "Cantina": 45,
       "CTFtime": 7,
       "ETHGlobal": 5,
@@ -29,7 +29,7 @@
       "Cryptopals": 1
     },
     "categories": {
-      "DeFi (General)": 44,
+      "DeFi (General)": 45,
       "Staking & Restaking": 33,
       "Bridges & Cross-chain": 23,
       "Lending & Credit": 19,
@@ -48,7 +48,7 @@
       "Wallets & Account Abstraction": 2
     },
     "ecosystems": {
-      "EVM": 159,
+      "EVM": 160,
       "Solana": 18,
       "Multi-chain / General": 10,
       "Cosmos": 4,
@@ -57,10 +57,10 @@
       "Polkadot / Substrate": 1
     },
     "history": {
-      "new_challenges": 3,
+      "new_challenges": 4,
       "prize_changes": 0,
       "deadline_changes": 0,
-      "tracked_total": 253
+      "tracked_total": 254
     },
     "trend": [
       {
@@ -777,6 +777,20 @@
         "new_count": 3,
         "prize_changes": 0,
         "deadline_changes": 0
+      },
+      {
+        "date": "2026-12-05",
+        "total_active": 197,
+        "by_type": {
+          "bug_bounty": 176,
+          "hackathon": 6,
+          "ctf": 7,
+          "practice": 8
+        },
+        "contest_prize_usd": 0.0,
+        "new_count": 4,
+        "prize_changes": 0,
+        "deadline_changes": 0
       }
     ],
     "sources": [
@@ -784,65 +798,65 @@
         "name": "code4rena",
         "status": "ok",
         "count": 0,
-        "duration_ms": 278,
+        "duration_ms": 342,
         "error": "No live challenges right now",
-        "updated_at": "2026-12-04T06:32:40Z"
+        "updated_at": "2026-12-05T14:52:20Z"
       },
       {
         "name": "sherlock",
         "status": "ok",
         "count": 0,
-        "duration_ms": 10280,
+        "duration_ms": 10580,
         "error": "No live challenges right now",
-        "updated_at": "2026-12-04T06:32:40Z"
+        "updated_at": "2026-12-05T14:52:20Z"
       },
       {
         "name": "cantina",
         "status": "ok",
         "count": 46,
-        "duration_ms": 732,
+        "duration_ms": 1120,
         "error": null,
-        "updated_at": "2026-12-04T06:32:40Z"
+        "updated_at": "2026-12-05T14:52:20Z"
       },
       {
         "name": "codehawks",
         "status": "ok",
         "count": 0,
-        "duration_ms": 3889,
+        "duration_ms": 3963,
         "error": "No live challenges right now",
-        "updated_at": "2026-12-04T06:32:40Z"
+        "updated_at": "2026-12-05T14:52:20Z"
       },
       {
         "name": "immunefi",
         "status": "ok",
-        "count": 135,
-        "duration_ms": 870,
+        "count": 136,
+        "duration_ms": 845,
         "error": null,
-        "updated_at": "2026-12-04T06:32:40Z"
+        "updated_at": "2026-12-05T14:52:20Z"
       },
       {
         "name": "ethglobal",
         "status": "cached",
         "count": 5,
-        "duration_ms": 235,
+        "duration_ms": 294,
         "error": "Live scrape returned 0 records; used still-valid cached snapshot",
-        "updated_at": "2026-12-04T06:32:40Z"
+        "updated_at": "2026-12-05T14:52:20Z"
       },
       {
         "name": "devpost",
         "status": "ok",
         "count": 1,
-        "duration_ms": 363,
+        "duration_ms": 369,
         "error": null,
-        "updated_at": "2026-12-04T06:32:40Z"
+        "updated_at": "2026-12-05T14:52:20Z"
       },
       {
         "name": "ctftime",
         "status": "ok",
         "count": 7,
-        "duration_ms": 540,
+        "duration_ms": 495,
         "error": null,
-        "updated_at": "2026-12-04T06:32:40Z"
+        "updated_at": "2026-12-05T14:52:20Z"
       },
       {
         "name": "curated",
@@ -850,7 +864,7 @@
         "count": 8,
         "duration_ms": 0,
         "error": null,
-        "updated_at": "2026-12-04T06:32:41Z"
+        "updated_at": "2026-12-05T14:52:20Z"
       }
     ]
   },
@@ -867,8 +881,8 @@
       "prize_raw": "",
       "start_date": "2026-12-05T05:00:00Z",
       "end_date": "2026-12-06T17:00:00Z",
-      "days_remaining": 2,
-      "status": "upcoming",
+      "days_remaining": 1,
+      "status": "ending_soon",
       "challenge_type": "ctf",
       "category": "Cryptography & CTF",
       "ecosystem": "Multi-chain / General",
@@ -884,7 +898,7 @@
       "organizer": "bi0s",
       "difficulty": "Advanced",
       "kyc_required": null,
-      "participants_count": 181,
+      "participants_count": 215,
       "findings_count": null,
       "repo_url": null,
       "logo_url": null,
@@ -892,7 +906,85 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
+    },
+    {
+      "id": "03a5ae9715932f",
+      "title": "TUCTF 2026",
+      "platform": "CTFtime",
+      "source": "ctftime",
+      "url": "https://ctftime.org/event/3518/",
+      "prize": "Leaderboard / Non-cash",
+      "prize_usd": 0.0,
+      "prize_currency": "USD",
+      "prize_raw": "",
+      "start_date": "2026-12-04T10:00:00Z",
+      "end_date": "2026-12-06T18:00:00Z",
+      "days_remaining": 1,
+      "status": "ending_soon",
+      "challenge_type": "ctf",
+      "category": "Cryptography & CTF",
+      "ecosystem": "Multi-chain / General",
+      "languages": [
+        "Python"
+      ],
+      "tags": [
+        "cryptography",
+        "ctftime",
+        "jeopardy"
+      ],
+      "description": "TUCTF26 is a Capture the Flag competition hosted by the CTF club at the University of Tulsa designed for a range of skill levels for teams that want to build their experience. We offer Web, Forensics, Crypto, Reverse Engineering, and Miscellanous based challenges. If you have any questions you can contact us through our Discord: https://discord.gg/Q35eWhHsw",
+      "organizer": "ascii overflow",
+      "difficulty": "Beginner",
+      "kyc_required": null,
+      "participants_count": 174,
+      "findings_count": null,
+      "repo_url": null,
+      "logo_url": null,
+      "first_seen_at": "2026-11-20",
+      "is_new": false,
+      "prize_delta_usd": 0.0,
+      "days_shift": 0,
+      "scraped_at": "2026-12-05T14:52:20Z"
+    },
+    {
+      "id": "a084e989170fd8",
+      "title": "x3CTF 2026",
+      "platform": "CTFtime",
+      "source": "ctftime",
+      "url": "https://ctftime.org/event/3450/",
+      "prize": "TBA but they will be cute",
+      "prize_usd": 0.0,
+      "prize_currency": "USD",
+      "prize_raw": "TBA but they will be cute",
+      "start_date": "2026-12-04T18:00:00Z",
+      "end_date": "2026-12-06T18:00:00Z",
+      "days_remaining": 1,
+      "status": "ending_soon",
+      "challenge_type": "ctf",
+      "category": "Cryptography & CTF",
+      "ecosystem": "Multi-chain / General",
+      "languages": [
+        "Python"
+      ],
+      "tags": [
+        "cryptography",
+        "ctftime",
+        "jeopardy"
+      ],
+      "description": "x3CTF is a cute little jeopardy-style CTF with web, pwn, rev, crypto, and misc challs! x3CTF 2026 will run from Dec 4th 18:00 UTC until Dec 6th 18:00 UTC (48h). Be on the website a few minutes early for a fun surprise ^ ^.",
+      "organizer": "x3CTF",
+      "difficulty": "Beginner",
+      "kyc_required": null,
+      "participants_count": 133,
+      "findings_count": null,
+      "repo_url": null,
+      "logo_url": null,
+      "first_seen_at": "2026-11-16",
+      "is_new": false,
+      "prize_delta_usd": 0.0,
+      "days_shift": 0,
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "5715bd828afc20",
@@ -906,7 +998,7 @@
       "prize_raw": "",
       "start_date": "2026-12-05T18:00:00Z",
       "end_date": "2026-12-07T06:00:00Z",
-      "days_remaining": 2,
+      "days_remaining": 1,
       "status": "upcoming",
       "challenge_type": "ctf",
       "category": "Cryptography & CTF",
@@ -923,7 +1015,7 @@
       "organizer": "Little Hot Peppers",
       "difficulty": "Beginner",
       "kyc_required": null,
-      "participants_count": 17,
+      "participants_count": 31,
       "findings_count": null,
       "repo_url": null,
       "logo_url": null,
@@ -931,85 +1023,7 @@
       "is_new": true,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
-    },
-    {
-      "id": "03a5ae9715932f",
-      "title": "TUCTF 2026",
-      "platform": "CTFtime",
-      "source": "ctftime",
-      "url": "https://ctftime.org/event/3518/",
-      "prize": "Leaderboard / Non-cash",
-      "prize_usd": 0.0,
-      "prize_currency": "USD",
-      "prize_raw": "",
-      "start_date": "2026-12-04T10:00:00Z",
-      "end_date": "2026-12-06T18:00:00Z",
-      "days_remaining": 2,
-      "status": "upcoming",
-      "challenge_type": "ctf",
-      "category": "Cryptography & CTF",
-      "ecosystem": "Multi-chain / General",
-      "languages": [
-        "Python"
-      ],
-      "tags": [
-        "cryptography",
-        "ctftime",
-        "jeopardy"
-      ],
-      "description": "TUCTF26 is a Capture the Flag competition hosted by the CTF club at the University of Tulsa designed for a range of skill levels for teams that want to build their experience. We offer Web, Forensics, Crypto, Reverse Engineering, and Miscellanous based challenges. If you have any questions you can contact us through our Discord: https://discord.gg/Q35eWhHsw",
-      "organizer": "ascii overflow",
-      "difficulty": "Beginner",
-      "kyc_required": null,
-      "participants_count": 168,
-      "findings_count": null,
-      "repo_url": null,
-      "logo_url": null,
-      "first_seen_at": "2026-11-20",
-      "is_new": false,
-      "prize_delta_usd": 0.0,
-      "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
-    },
-    {
-      "id": "a084e989170fd8",
-      "title": "x3CTF 2026",
-      "platform": "CTFtime",
-      "source": "ctftime",
-      "url": "https://ctftime.org/event/3450/",
-      "prize": "TBA but they will be cute",
-      "prize_usd": 0.0,
-      "prize_currency": "USD",
-      "prize_raw": "TBA but they will be cute",
-      "start_date": "2026-12-04T18:00:00Z",
-      "end_date": "2026-12-06T18:00:00Z",
-      "days_remaining": 2,
-      "status": "upcoming",
-      "challenge_type": "ctf",
-      "category": "Cryptography & CTF",
-      "ecosystem": "Multi-chain / General",
-      "languages": [
-        "Python"
-      ],
-      "tags": [
-        "cryptography",
-        "ctftime",
-        "jeopardy"
-      ],
-      "description": "x3CTF is a cute little jeopardy-style CTF with web, pwn, rev, crypto, and misc challs! x3CTF 2026 will run from Dec 4th 18:00 UTC until Dec 6th 18:00 UTC (48h). Be on the website a few minutes early for a fun surprise ^ ^.",
-      "organizer": "x3CTF",
-      "difficulty": "Beginner",
-      "kyc_required": null,
-      "participants_count": 111,
-      "findings_count": null,
-      "repo_url": null,
-      "logo_url": null,
-      "first_seen_at": "2026-11-16",
-      "is_new": false,
-      "prize_delta_usd": 0.0,
-      "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "d0939b60c650b2",
@@ -1023,7 +1037,7 @@
       "prize_raw": "TBA",
       "start_date": "2026-12-11T12:00:00Z",
       "end_date": "2026-12-13T12:00:00Z",
-      "days_remaining": 9,
+      "days_remaining": 7,
       "status": "upcoming",
       "challenge_type": "ctf",
       "category": "Cryptography & CTF",
@@ -1040,7 +1054,7 @@
       "organizer": "Cryptonite",
       "difficulty": "Advanced",
       "kyc_required": null,
-      "participants_count": 168,
+      "participants_count": 178,
       "findings_count": null,
       "repo_url": null,
       "logo_url": null,
@@ -1048,7 +1062,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "2c0288989f5c8e",
@@ -1062,7 +1076,7 @@
       "prize_raw": "Prizes will be announced soon.",
       "start_date": "2026-12-17T19:00:00Z",
       "end_date": "2026-12-19T07:00:00Z",
-      "days_remaining": 15,
+      "days_remaining": 13,
       "status": "upcoming",
       "challenge_type": "ctf",
       "category": "Cryptography & CTF",
@@ -1079,7 +1093,7 @@
       "organizer": "sarrus",
       "difficulty": "Intermediate",
       "kyc_required": null,
-      "participants_count": 40,
+      "participants_count": 45,
       "findings_count": null,
       "repo_url": null,
       "logo_url": null,
@@ -1087,7 +1101,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "20afc15eee919b",
@@ -1101,7 +1115,7 @@
       "prize_raw": "The prize pool for BackdoorCTF 2026 will be announced soon.\r\n\r\nStay tuned for the complete prize details and special awards!",
       "start_date": "2026-12-19T12:00:00Z",
       "end_date": "2026-12-20T12:00:00Z",
-      "days_remaining": 16,
+      "days_remaining": 14,
       "status": "upcoming",
       "challenge_type": "ctf",
       "category": "Cryptography & CTF",
@@ -1118,7 +1132,7 @@
       "organizer": "InfoSecIITR",
       "difficulty": "Advanced",
       "kyc_required": null,
-      "participants_count": 77,
+      "participants_count": 80,
       "findings_count": null,
       "repo_url": null,
       "logo_url": null,
@@ -1126,7 +1140,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "1929703a4cd131",
@@ -1140,7 +1154,7 @@
       "prize_raw": "Sponsor prize pool",
       "start_date": "2026-12-03T05:00:00Z",
       "end_date": "2026-12-10T05:00:00Z",
-      "days_remaining": 5,
+      "days_remaining": 4,
       "status": "ending_soon",
       "challenge_type": "hackathon",
       "category": "AI & Agents",
@@ -1181,7 +1195,7 @@
       "prize_raw": "$CAD <span data-currency-value>2,223</span>",
       "start_date": "2027-02-21T00:00:00Z",
       "end_date": "2027-02-28T23:59:00Z",
-      "days_remaining": 86,
+      "days_remaining": 85,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "AI & Agents",
@@ -1199,7 +1213,7 @@
       "organizer": "Caitlin Carter",
       "difficulty": "Intermediate",
       "kyc_required": null,
-      "participants_count": 1,
+      "participants_count": 2,
       "findings_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/066/716/datas/medium_square.png",
@@ -1207,7 +1221,7 @@
       "is_new": true,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "efd8684e6890ad",
@@ -1221,7 +1235,7 @@
       "prize_raw": "Sponsor prize pool",
       "start_date": "2027-04-14T10:36:00Z",
       "end_date": "2027-04-16T10:36:00Z",
-      "days_remaining": 133,
+      "days_remaining": 131,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Web3 Building (General)",
@@ -1262,7 +1276,7 @@
       "prize_raw": "Sponsor prize pool",
       "start_date": "2027-06-14T11:07:00Z",
       "end_date": "2027-06-16T11:07:00Z",
-      "days_remaining": 194,
+      "days_remaining": 192,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Web3 Building (General)",
@@ -1303,7 +1317,7 @@
       "prize_raw": "Sponsor prize pool",
       "start_date": "2027-08-23T10:19:00Z",
       "end_date": "2027-08-25T10:19:00Z",
-      "days_remaining": 264,
+      "days_remaining": 262,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Web3 Building (General)",
@@ -1344,7 +1358,7 @@
       "prize_raw": "Sponsor prize pool",
       "start_date": "2027-10-14T10:24:00Z",
       "end_date": "2027-10-16T10:24:00Z",
-      "days_remaining": 316,
+      "days_remaining": 314,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Web3 Building (General)",
@@ -1403,14 +1417,14 @@
       "difficulty": "Expert",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 1188,
+      "findings_count": 1190,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/996f66ba-85cb-426e-8735-30c8cd8a6300/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "ecb9c7ec31ec46",
@@ -1449,7 +1463,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "4ff1aa3074ef63",
@@ -1489,7 +1503,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "1140f95f570587",
@@ -1530,7 +1544,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "76b295fdd6df66",
@@ -1562,14 +1576,14 @@
       "difficulty": "Expert",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 2191,
+      "findings_count": 2201,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/32f837aa-461f-42b4-5c99-2aa6599cf500/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "a7b42f365719ca",
@@ -1610,7 +1624,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "ce2a60fb5b5ee1",
@@ -1642,14 +1656,14 @@
       "difficulty": "Expert",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 1141,
+      "findings_count": 1144,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/d2ebe2eb-7c5e-474b-f255-82266f1eb800/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "22af94be465f9b",
@@ -1689,7 +1703,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "ede44d3cea7b78",
@@ -1731,7 +1745,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "3e5c31a16e3ff6",
@@ -1771,7 +1785,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "f9ec4599a9f5b2",
@@ -1811,7 +1825,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "7dac536256e841",
@@ -1855,7 +1869,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "c96031d316e011",
@@ -1896,7 +1910,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "f7b0c61b45cc72",
@@ -1938,7 +1952,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "5e8b811c42f3b0",
@@ -1970,14 +1984,14 @@
       "difficulty": "Expert",
       "kyc_required": false,
       "participants_count": null,
-      "findings_count": 1714,
+      "findings_count": 1715,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/56103ebb-f81c-409e-c60b-5eb6e9bb7900/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "1d2fedf4e6ffed",
@@ -2022,7 +2036,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "b7bd9b2b6580d8",
@@ -2062,7 +2076,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "f32110f5bd993f",
@@ -2101,7 +2115,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "24fa0f356c1058",
@@ -2143,7 +2157,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "47f43d99665e39",
@@ -2182,7 +2196,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "91c8261592028b",
@@ -2221,7 +2235,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "eef7b8e2256b4a",
@@ -2260,7 +2274,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "95ca2444a0b535",
@@ -2292,14 +2306,14 @@
       "difficulty": "Expert",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 125,
+      "findings_count": 126,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/e6dee25f-7bbe-466d-69df-5cf213fbde00/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "ab3d8d7ecda990",
@@ -2340,7 +2354,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "b2fea0ae112834",
@@ -2380,7 +2394,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "4267e2c8557ae3",
@@ -2421,7 +2435,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "06614874d87f3b",
@@ -2462,7 +2476,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "34befcbab1ee7f",
@@ -2503,7 +2517,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "17069a606ded86",
@@ -2535,14 +2549,14 @@
       "difficulty": "Expert",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 1376,
+      "findings_count": 1388,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/736d6bf0-efaa-473a-cf43-3aefa9f53e00/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "2c7e0dda7618d9",
@@ -2582,7 +2596,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "c17dad6ed1cfe4",
@@ -2621,7 +2635,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "9e7e39f17a2bb3",
@@ -2660,7 +2674,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "93c1624719d8f6",
@@ -2699,7 +2713,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "8cd8effb2957c9",
@@ -2739,7 +2753,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "547cf655a7cc10",
@@ -2771,14 +2785,14 @@
       "difficulty": "Expert",
       "kyc_required": false,
       "participants_count": null,
-      "findings_count": 355,
+      "findings_count": 357,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/6cd87a82-9b94-46ae-bff5-65f4969d7e00/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "8849c38e8d9992",
@@ -2810,14 +2824,14 @@
       "difficulty": "Expert",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 684,
+      "findings_count": 685,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/19c1e9af-24f6-492d-ce33-22d3b8708800/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "73eb7af18d1893",
@@ -2858,7 +2872,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "11bd179d164342",
@@ -2900,7 +2914,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "230e3a2fffcd09",
@@ -2940,7 +2954,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "9a93d5412ba9d9",
@@ -2978,7 +2992,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "6c364f011d6b57",
@@ -3017,7 +3031,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "948e18d81d5e17",
@@ -3056,7 +3070,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "fb981950a2ba9f",
@@ -3095,7 +3109,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "821403676eb31c",
@@ -3134,7 +3148,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "f0f502cb1456f1",
@@ -3174,7 +3188,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "c1051290fd216d",
@@ -3214,7 +3228,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "3584c7c630fdb7",
@@ -3255,7 +3269,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "c7bb81bf2b8a54",
@@ -3298,7 +3312,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "cefc3f27c7add7",
@@ -3339,7 +3353,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "1b135ac1a760eb",
@@ -3381,7 +3395,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "c12dcf0a5418df",
@@ -3423,7 +3437,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "18fac71f3c067b",
@@ -3456,14 +3470,14 @@
       "difficulty": "Advanced",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 824,
+      "findings_count": 826,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/91b00f2f-c2ce-468a-f6b1-13298dd51200/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "ec4924658e598b",
@@ -3504,7 +3518,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "e0bdc4e69a5a74",
@@ -3543,7 +3557,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "169b7b7249289f",
@@ -3582,7 +3596,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "0252a905f4c221",
@@ -3621,7 +3635,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "b246a4ce7293d5",
@@ -3653,14 +3667,14 @@
       "difficulty": "Advanced",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 207,
+      "findings_count": 209,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/09b8bf7d-cf98-44f2-27fc-b9037aadb700/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "2f39dfc724561d",
@@ -3701,7 +3715,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "4472707561fc03",
@@ -3740,7 +3754,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "1176ec2f5daee2",
@@ -3779,7 +3793,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "2096cd2aa6d651",
@@ -3811,14 +3825,14 @@
       "difficulty": "Advanced",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 429,
+      "findings_count": 431,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/8c52cded-ce40-486f-0034-9ddbc9595600/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "04770d60f5ccfc",
@@ -3857,7 +3871,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "018de9c3ed3227",
@@ -3897,7 +3911,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "8c0a8fa3f1a678",
@@ -3929,14 +3943,14 @@
       "difficulty": "Advanced",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 1118,
+      "findings_count": 1126,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/02f892de-566d-4e57-522d-838879c79200/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "5c8610f7f20bad",
@@ -3977,7 +3991,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "28de85b9caa1c1",
@@ -4016,7 +4030,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "4265d59baed981",
@@ -4055,7 +4069,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "938b9a8f7147cd",
@@ -4095,7 +4109,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "e268cbfe10fe18",
@@ -4134,7 +4148,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "eb48a477b8a465",
@@ -4176,7 +4190,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "6733dcef7a8317",
@@ -4215,7 +4229,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "750cf582059e1f",
@@ -4248,14 +4262,14 @@
       "difficulty": "Advanced",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 815,
+      "findings_count": 820,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/972937de-e6ee-4072-bb58-f92703b7df00/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "44ed6ffcdfb5b6",
@@ -4296,7 +4310,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "e085eb46db54f2",
@@ -4335,7 +4349,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "20933c96e627d0",
@@ -4374,7 +4388,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "f6cc36f955dbb8",
@@ -4416,7 +4430,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "b5a3e0521dbbb8",
@@ -4457,7 +4471,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "6877403a39e768",
@@ -4496,7 +4510,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "5d4d09fe8e8f52",
@@ -4538,7 +4552,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "8ecd0e0fb7ee11",
@@ -4579,7 +4593,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "b3b6795db9da03",
@@ -4621,7 +4635,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "d8eeb12ce8acc9",
@@ -4664,7 +4678,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "dcd0b90ffebcf9",
@@ -4704,7 +4718,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "b66058b0a78ae1",
@@ -4747,7 +4761,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "19ed40886158e4",
@@ -4787,7 +4801,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "7e1a8deb88f940",
@@ -4827,7 +4841,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "d4ec024946f079",
@@ -4867,7 +4881,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "455c2d0acf0c8d",
@@ -4906,7 +4920,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "ffe0c3f509b564",
@@ -4948,7 +4962,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "b696c019fe0796",
@@ -4986,7 +5000,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "28ccb5c8448b24",
@@ -5026,7 +5040,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "913c7105e45a8d",
@@ -5066,7 +5080,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "da8b7ad0f69f65",
@@ -5108,7 +5122,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "bcb74362a1ce72",
@@ -5150,7 +5164,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "7c1b1f25169ca7",
@@ -5189,7 +5203,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "3aa736230e7b13",
@@ -5229,7 +5243,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "016f85ced02421",
@@ -5268,7 +5282,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "d2b5c4c79f0934",
@@ -5308,7 +5322,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "44f42c81a1bd99",
@@ -5348,7 +5362,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "9cedebf17dbfde",
@@ -5388,7 +5402,7 @@
       "is_new": true,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "a6e53f3d377bc8",
@@ -5429,7 +5443,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "252c8f508096f4",
@@ -5469,7 +5483,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "2a34f152fd6b0d",
@@ -5509,7 +5523,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "2a18c085d482af",
@@ -5549,7 +5563,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "9e024445f14187",
@@ -5589,7 +5603,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "6c6cd7dee7b333",
@@ -5628,7 +5642,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "a1204b62d00780",
@@ -5667,7 +5681,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "a7a940beea380c",
@@ -5707,7 +5721,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "408bee08b05fd5",
@@ -5745,7 +5759,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "87035080d5f10e",
@@ -5786,7 +5800,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "9e38db84b3c68c",
@@ -5827,7 +5841,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "aeb0ed9f36d654",
@@ -5866,7 +5880,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "c9602185547973",
@@ -5906,7 +5920,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "2b23a9019e36e2",
@@ -5945,7 +5959,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "1b770324837fcc",
@@ -5977,14 +5991,14 @@
       "difficulty": "Advanced",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 674,
+      "findings_count": 675,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/bd199b10-21e1-4a18-2936-96b20e3a2d00/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "415dcf1503a66f",
@@ -6024,7 +6038,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "46db655a78709c",
@@ -6056,14 +6070,14 @@
       "difficulty": "Advanced",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 309,
+      "findings_count": 310,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/b6fd462c-4d69-4dda-1ec5-0ee1db626c00/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "287961b466cf9d",
@@ -6102,7 +6116,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "7a3fda7fad187a",
@@ -6142,7 +6156,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "d22588b2099f8c",
@@ -6181,7 +6195,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "cd09da89b4fd9d",
@@ -6220,7 +6234,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "d6cd6ba79ed9ab",
@@ -6259,7 +6273,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "3086b000c2d0a5",
@@ -6300,7 +6314,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "5f0778fd10b4d7",
@@ -6341,7 +6355,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "3e85f08c51afc7",
@@ -6372,14 +6386,14 @@
       "difficulty": "Advanced",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 1134,
+      "findings_count": 1139,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/d76cdfeb-fb43-4aba-dc7c-f4171ea0ae00/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "fb24e3012c1845",
@@ -6420,7 +6434,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "49afc8f30b7911",
@@ -6459,7 +6473,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "c4f5445a80df8c",
@@ -6500,7 +6514,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "9ad134bf672515",
@@ -6540,7 +6554,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "64cee78be5b832",
@@ -6581,7 +6595,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "aa9ae11d5bea89",
@@ -6621,7 +6635,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "7e1dfe7b7aa928",
@@ -6660,7 +6674,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "4ef29930915b43",
@@ -6692,14 +6706,14 @@
       "difficulty": "Expert",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 404,
+      "findings_count": 405,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/e0c3134f-779c-4570-53eb-8cf80aa7ff00/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "98ce7d473aa0d5",
@@ -6739,7 +6753,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "9e9069c71beb83",
@@ -6771,14 +6785,14 @@
       "difficulty": "Expert",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 173,
+      "findings_count": 174,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/55e2b469-c922-48d2-08d9-eab28bdf0a00/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "2ab97de69175fe",
@@ -6821,7 +6835,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "ee1d1ad03ee33c",
@@ -6862,7 +6876,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "c72aa8c07b4252",
@@ -6900,7 +6914,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "d0e4d7bff5d823",
@@ -6941,7 +6955,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "a01eecdd46caec",
@@ -6980,7 +6994,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "b8f51803351062",
@@ -7018,7 +7032,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "b6697f382bbfd1",
@@ -7056,7 +7070,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "337bb6ca81ed45",
@@ -7098,7 +7112,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "dd8669f26ae4ff",
@@ -7137,7 +7151,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "b9d9b508b298ee",
@@ -7177,7 +7191,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "703cab55f57426",
@@ -7218,7 +7232,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "5ef3f89b306682",
@@ -7257,7 +7271,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "3d4f2dcf5caaa6",
@@ -7300,7 +7314,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "8e5cefc40f55fd",
@@ -7339,7 +7353,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "33c8526e5e6b93",
@@ -7378,7 +7392,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "775122f1226586",
@@ -7419,7 +7433,47 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
+    },
+    {
+      "id": "495d4d81aebef5",
+      "title": "Aleo Bug Bounty",
+      "platform": "Immunefi",
+      "source": "immunefi",
+      "url": "https://immunefi.com/bug-bounty/aleo/information/",
+      "prize": "$30K",
+      "prize_usd": 30000.0,
+      "prize_currency": "USD",
+      "prize_raw": "30000.0",
+      "start_date": "2026-12-04T09:30:00Z",
+      "end_date": null,
+      "days_remaining": null,
+      "status": "ongoing",
+      "challenge_type": "bug_bounty",
+      "category": "DeFi (General)",
+      "ecosystem": "EVM",
+      "languages": [
+        "Solidity"
+      ],
+      "tags": [
+        "blockchain/dlt",
+        "immunefi",
+        "kyc required",
+        "poc required"
+      ],
+      "description": "Up to $30,000 for critical findings. Scope: Blockchain/DLT. PoC required.",
+      "organizer": "Aleo",
+      "difficulty": "Intermediate",
+      "kyc_required": true,
+      "participants_count": null,
+      "findings_count": null,
+      "repo_url": null,
+      "logo_url": "https://qn5bmgziiocgawpp.public.blob.vercel-storage.com/3fyZzC5R5CYmGB1rEUFd9S.png",
+      "first_seen_at": "2026-12-05",
+      "is_new": true,
+      "prize_delta_usd": 0.0,
+      "days_shift": 0,
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "6d74c90e66bde4",
@@ -7460,7 +7514,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "bd8eda9a473afe",
@@ -7499,7 +7553,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "e6ecce3f892c93",
@@ -7539,7 +7593,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "4a4120c1e3dd9c",
@@ -7579,7 +7633,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "23cd5c79383edb",
@@ -7610,14 +7664,14 @@
       "difficulty": "Intermediate",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 103,
+      "findings_count": 112,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/c1f933ad-6648-4bad-fa77-cf7059bfb700/public",
       "first_seen_at": "2026-11-14",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "686e9b0f270378",
@@ -7656,7 +7710,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "86d3d3103e6dd4",
@@ -7697,7 +7751,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "178bdefe4bb459",
@@ -7736,7 +7790,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "320d723d16eda5",
@@ -7775,7 +7829,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "6efedd99fc07e3",
@@ -7814,7 +7868,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "8846620c8f99f2",
@@ -7854,7 +7908,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "d610a0f823d00a",
@@ -7886,14 +7940,14 @@
       "difficulty": "Expert",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 428,
+      "findings_count": 431,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/0575fe4b-c091-4645-dc44-08b40f9b7b00/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "54f277d721eeed",
@@ -7933,7 +7987,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "61002ccf02a4aa",
@@ -7974,7 +8028,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "1f8d20a4f26daa",
@@ -8014,7 +8068,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "26fa8666bfccd3",
@@ -8046,14 +8100,14 @@
       "difficulty": "Intermediate",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 595,
+      "findings_count": 596,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/bd199b10-21e1-4a18-2936-96b20e3a2d00/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "9261042d889241",
@@ -8097,7 +8151,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "99f2d269d1a359",
@@ -8137,7 +8191,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "fc2f1293c5cd1b",
@@ -8179,7 +8233,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "fffd0741cfb272",
@@ -8222,7 +8276,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "9669671d0447da",
@@ -8262,7 +8316,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "59c0c6954d3e4b",
@@ -8303,7 +8357,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "4c638a3f061ae9",
@@ -8335,14 +8389,14 @@
       "difficulty": "Intermediate",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 719,
+      "findings_count": 723,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/f09ac833-d918-4611-a85d-14a1aed50900/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "9fb648f2e9dcb6",
@@ -8374,14 +8428,14 @@
       "difficulty": "Intermediate",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 148,
+      "findings_count": 150,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/77657535-30b3-4852-8e30-f6ce610eff00/public",
       "first_seen_at": "2026-11-30",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:21Z"
     },
     {
       "id": "d81113c08556aa",
@@ -8423,7 +8477,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "569be6d7b3facb",
@@ -8466,7 +8520,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "6d75ecc14260fe",
@@ -8508,7 +8562,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "267a81d10e05a7",
@@ -8549,7 +8603,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "dfd5aad5fa36e6",
@@ -8590,7 +8644,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "68ff53fcba952a",
@@ -8631,7 +8685,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "6cb8b7b3059301",
@@ -8673,7 +8727,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     },
     {
       "id": "213edcdb54bd00",
@@ -8714,7 +8768,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-04T06:32:41Z"
+      "scraped_at": "2026-12-05T14:52:20Z"
     }
   ]
 }

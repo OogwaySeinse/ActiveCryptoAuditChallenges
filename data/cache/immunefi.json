@@ -578,7 +578,8 @@
           "PoC Not Required"
         ],
         "featured": [
-          "Launched Recently"
+          "Launched Recently",
+          "Paid Recently"
         ]
       },
       "url": "/bug-bounty/lido-lend/information/",
@@ -5894,43 +5895,6 @@
       },
       "url": "/bug-bounty/unstoppablewallet/information/",
       "pausedAt": "2026-11-04T12:52:10.894Z"
-    },
-    {
-      "slug": "acala",
-      "project": "Acala",
-      "maxBounty": 1000,
-      "launchDate": "2021-12-14T02:00:00.000Z",
-      "kyc": false,
-      "tags": {
-        "language": [
-          "Rust"
-        ],
-        "ecosystem": [
-          "Polkadot"
-        ],
-        "productType": [
-          "Stablecoin",
-          "Staking"
-        ],
-        "programType": [
-          "Blockchain/DLT"
-        ],
-        "projectType": [
-          "Blockchain",
-          "Defi"
-        ],
-        "general": [
-          "Immunefi Standard",
-          "KYC Not Required",
-          "Paid Submissions",
-          "PoC Required"
-        ],
-        "featured": [
-          "Launched Recently"
-        ]
-      },
-      "url": "/bug-bounty/acala/information/",
-      "pausedAt": null
     }
   ],
   "competitions": [
@@ -5940,7 +5904,7 @@
       "rewardsPool": 21000,
       "launchDate": "2026-12-07T10:00:00.000Z",
       "endDate": "2026-12-20T23:00:00.000Z",
-      "auditCompetitionStatus": "STARTING_IN",
+      "auditCompetitionStatus": "LIVE",
       "url": "/audit-competition/audit-comp-intmax-v3/information/"
     },
     {

@@ -663,8 +663,7 @@
           "PoC Required"
         ],
         "featured": [
-          "Launched Recently",
-          "Paid Recently"
+          "Launched Recently"
         ]
       },
       "url": "/bug-bounty/gnosischain/information/",
@@ -2025,6 +2024,45 @@
         ]
       },
       "url": "/bug-bounty/Aevo/information/",
+      "pausedAt": null
+    },
+    {
+      "slug": "zama",
+      "project": "Zama",
+      "maxBounty": 250000,
+      "launchDate": "2026-12-08T12:03:00.000Z",
+      "kyc": true,
+      "tags": {
+        "language": [
+          "Solidity"
+        ],
+        "ecosystem": [
+          "ETH"
+        ],
+        "productType": [
+          "Services"
+        ],
+        "programType": [
+          "Smart Contract"
+        ],
+        "projectType": [
+          "Blockchain",
+          "Defi"
+        ],
+        "general": [
+          "Triaged by Immunefi",
+          "Immunefi Standard",
+          "KYC Required",
+          "Arbitration",
+          "Paid Submissions",
+          "PoC Required",
+          "Premium Program"
+        ],
+        "featured": [
+          "Launched Recently"
+        ]
+      },
+      "url": "/bug-bounty/zama/information/",
       "pausedAt": null
     },
     {
@@ -4380,8 +4418,7 @@
           "PoC Required"
         ],
         "featured": [
-          "Launched Recently",
-          "Paid Recently"
+          "Launched Recently"
         ]
       },
       "url": "/bug-bounty/justlenddao/information/",
@@ -5898,6 +5935,15 @@
     }
   ],
   "competitions": [
+    {
+      "slug": "audit-comp-polyester",
+      "project": "Audit Comp | Polyester",
+      "rewardsPool": 25000,
+      "launchDate": "2026-12-08T10:00:00.000Z",
+      "endDate": "2026-12-20T23:00:00.000Z",
+      "auditCompetitionStatus": "LIVE",
+      "url": "/audit-competition/audit-comp-polyester/information/"
+    },
     {
       "slug": "audit-comp-intmax-v3",
       "project": "Audit Comp | Intmax V3",

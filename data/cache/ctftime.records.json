@@ -11,7 +11,7 @@
     "prize_raw": "1st - $300 + IDA Pro Expert-2 Licence\r\n\r\n2nd - $200+ IDA Pro Expert-2 Licence\r\n\r\n3rd - $100\r\n\r\nHuman-only leaderboard 1st place - $100 + 1 IDA Pro Expert-2 Licence\r\n\r\nTotal Prize Pool - $1500+",
     "start_date": "2026-12-11T12:00:00Z",
     "end_date": "2026-12-13T12:00:00Z",
-    "days_remaining": 5,
+    "days_remaining": 4,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -28,7 +28,7 @@
     "organizer": "Cryptonite",
     "difficulty": "Advanced",
     "kyc_required": null,
-    "participants_count": 235,
+    "participants_count": 269,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -36,7 +36,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-07T17:49:37Z"
+    "scraped_at": "2026-12-08T17:24:40Z"
   },
   {
     "id": "2c0288989f5c8e",
@@ -50,7 +50,7 @@
     "prize_raw": "Prizes will be announced soon.",
     "start_date": "2026-12-17T19:00:00Z",
     "end_date": "2026-12-19T07:00:00Z",
-    "days_remaining": 11,
+    "days_remaining": 10,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -67,7 +67,7 @@
     "organizer": "sarrus",
     "difficulty": "Intermediate",
     "kyc_required": null,
-    "participants_count": 59,
+    "participants_count": 63,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -75,7 +75,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-07T17:49:37Z"
+    "scraped_at": "2026-12-08T17:24:40Z"
   },
   {
     "id": "20afc15eee919b",
@@ -89,7 +89,7 @@
     "prize_raw": "The prize pool for BackdoorCTF 2026 will be announced soon.\r\n\r\nStay tuned for the complete prize details and special awards!",
     "start_date": "2026-12-19T12:00:00Z",
     "end_date": "2026-12-20T12:00:00Z",
-    "days_remaining": 12,
+    "days_remaining": 11,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -106,7 +106,7 @@
     "organizer": "InfoSecIITR",
     "difficulty": "Advanced",
     "kyc_required": null,
-    "participants_count": 99,
+    "participants_count": 105,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -114,7 +114,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-07T17:49:37Z"
+    "scraped_at": "2026-12-08T17:24:40Z"
   },
   {
     "id": "28eaf5d557290c",
@@ -128,7 +128,7 @@
     "prize_raw": "CASH PRIZE POOL TBA\r\n\r\n1st place - 5x .xyz domains\r\n2nd place - 4x .xyz domains\r\n3rd place - 3x .xyz domains\r\n4th place - 2x .xyz domains\r\n5th place - 1x .xyz domain\r\nMassive thanks to gen.xyz for sponsoring us!!\r\n\r\nMore prizes TBD as we reach out to other sponsors!",
     "start_date": "2026-12-26T01:00:00Z",
     "end_date": "2026-12-28T04:59:59Z",
-    "days_remaining": 20,
+    "days_remaining": 19,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -145,7 +145,7 @@
     "organizer": "idktheflag",
     "difficulty": "Beginner",
     "kyc_required": null,
-    "participants_count": 24,
+    "participants_count": 27,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -153,7 +153,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-07T17:49:37Z"
+    "scraped_at": "2026-12-08T17:24:40Z"
   },
   {
     "id": "450ec48972b333",
@@ -167,7 +167,7 @@
     "prize_raw": ".:: TBA ::.",
     "start_date": "2026-12-27T14:00:00Z",
     "end_date": "2026-12-28T14:00:00Z",
-    "days_remaining": 20,
+    "days_remaining": 19,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -192,6 +192,6 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-07T17:49:37Z"
+    "scraped_at": "2026-12-08T17:24:40Z"
   }
 ]

@@ -2,38 +2,6 @@
   {
     "organizers": [
       {
-        "id": 54707,
-        "name": "SAFCSP"
-      }
-    ],
-    "ctftime_url": "https://ctftime.org/event/3386/",
-    "ctf_id": 826,
-    "weight": 0,
-    "duration": {
-      "hours": 0,
-      "days": 2
-    },
-    "live_feed": "",
-    "logo": "https://ctftime.org//media/events/9f419586e0dedbff0130e6f487ddc54c_1.png",
-    "id": 3386,
-    "title": "BlackHat MEA CTF Final 2026",
-    "start": "2026-12-01T15:14:59+00:00",
-    "participants": 0,
-    "location": "Riyadh, Saudi Arabia",
-    "finish": "2026-12-03T15:14:59+00:00",
-    "description": "Black Hat MEA Capture The Flag (CTF) 2026 ?\r\n\r\nThe Black Hat MEA Capture The Flag (CTF) is the largest cybersecurity competition in the region and officially the largest Capture The Flag competition in the world, recognized with a Guinness World Record. Organized by the Saudi Federation for Cybersecurity, Programming and Drones (SAFCSP) in collaboration with Black Hat MEA, the competition brings together thousands of cybersecurity professionals, researchers, students, and enthusiasts from around the globe.\r\n\r\nPowered by the FlagYard platform, the competition follows a Jeopardy-style format, where teams of 3–5 players compete across a range of cybersecurity challenges, including Web Exploitation, PWN, Digital Forensics, Reverse Engineering, Cryptography, and AI Hacking.\r\n\r\nCompetition Timeline\r\n\r\nRegistration: June 3 – August 29, 2026\r\n\r\nOnline Qualifiers: August 29, 2026 | 10:00 AM KSA (GMT+3) | Online\r\n\r\nThousands of participants will compete globally in teams of 3–5 members, with the top 150 teams qualifying for the final stage.\r\n\r\nOn-site Finals\r\n\r\nThe top 150 teams will be invited to Riyadh, Saudi Arabia for a 3-day final competition during Black Hat MEA, taking place from December 1–3, 2026.\r\n\r\nRegister Now:\r\nhttps://flagyard.com/events/3468f495-a92c-498b-90c2-994dfb99ea0b\r\n\r\nSupport: blackhatctf@safcsp.org.sa",
-    "format": "Jeopardy",
-    "is_votable_now": true,
-    "prizes": "Prize Pool\r\n\r\nTotal Prize Pool: SAR 790,000 (Approx. USD 210,000)\r\n\r\nOverall Winners\r\n\r\n1st Place: SAR 300,000 (Approx. USD 80,000)\r\n2nd Place: SAR 200,000 (Approx. USD 53,500)\r\n3rd Place: SAR 100,000 (Approx. USD 26,500)\r\n4th Place: SAR 60,000 (Approx. USD 16,000)\r\n5th Place: SAR 40,000 (Approx. USD 10,500)\r\n\r\nLocal Team Awards\r\n\r\n1st Local Team: SAR 40,000 (Approx. USD 10,500)\r\n2nd Local Team: SAR 30,000 (Approx. USD 8,000)\r\n3rd Local Team: SAR 20,000 (Approx. USD 5,300)",
-    "format_id": 1,
-    "onsite": true,
-    "restrictions": "Prequalified",
-    "url": "https://blackhatmea.com/capture-the-flag",
-    "public_votable": true
-  },
-  {
-    "organizers": [
-      {
         "id": 364644,
         "name": "LoveFromMimic"
       }
@@ -85,7 +53,7 @@
     "participants": 174,
     "location": "",
     "finish": "2026-12-06T18:00:00+00:00",
-    "description": "TUCTF26 is a Capture the Flag competition hosted by the CTF club at the University of Tulsa designed for a range of skill levels for teams that want to build their experience. We offer Web, Forensics, Crypto, Reverse Engineering, and Miscellanous based challenges. If you have any questions you can contact us through our Discord: https://discord.gg/Q35eWhHsw",
+    "description": "TUCTF26 is a Capture the Flag competition hosted by the CTF club at the University of Tulsa designed for a range of skill levels for teams that want to build their experience. We offer Web, Forensics, Crypto, Reverse Engineering, and Miscellanous based challenges.",
     "format": "Jeopardy",
     "is_votable_now": true,
     "prizes": "",
@@ -210,7 +178,7 @@
     "id": 3367,
     "title": "niteCTF 2026",
     "start": "2026-12-11T12:00:00+00:00",
-    "participants": 235,
+    "participants": 269,
     "location": "",
     "finish": "2026-12-13T12:00:00+00:00",
     "description": "niteCTF, hosted by Cryptonite, is designed to help students explore new & diverse areas of cybersecurity while providing a platform for experienced players to sharpen their skills. The CTF features a wide range of challenges spanning multiple domains including Hardware Security, Cryptography, Web Exploitation, Digital Forensics, Binary Exploitation, Reverse Engineering, and more!\r\n\r\nJoin the official discord for updates: https://discord.gg/jw8bdf3Hw4\r\n\r\n~ hosted by <a href=\"https://cryptonitemit.in\" target=\"_blank\">Cryptonite</a>\r\n\r\nPrize Sponsor: <a href=\"http://dfsec.com\" target=\"_blank\">Dafaflow Security</a> • <a href=\"https://osec.io/\" target=\"_blank\">OtterSec</a>\r\n\r\nIndustry Sponsor: <a href=\"https://hex-rays.com/\">Hex-Rays</a> • <a href=\"https://cyberwave.network/\" target=\"_blank\">Cyberwave</a>\r\n\r\nInfra sponsored by <a href=\"https://goo.gle/ctfsponsorship\" target=\"_blank\">goo.gle/ctfsponsorship</a>",
@@ -242,7 +210,7 @@
     "id": 3498,
     "title": "Leo's 20th Birthday Bash",
     "start": "2026-12-12T01:00:00+00:00",
-    "participants": 33,
+    "participants": 35,
     "location": "",
     "finish": "2026-12-13T01:00:00+00:00",
     "description": "Hey! You there! Do you like programming? Do you like puzzles? Do you like... money?\r\n\r\nLeo's 20th Birthday Bash is a 24-hour online team contest that's competitive-programming-ish, CTF-ish, math-olympiad-ish, and puzzle-hunt-ish, all wrapped into one.\r\n\r\nThe contest runs on DMOJ, an online judge for competitive programming, and each team shares one DMOJ account to submit from. Teams can have 1 to 10 members (6 to 8 recommended).\r\n\r\nSome problems are CTF-ish, but DMOJ itself is not part of the contest, so please do not attack, probe, or abuse it. The people at DMOJ are hosting this for free >.<\r\n\r\nThis contest has no sponsors, so all the prize money is from yours truly ;)\r\n\r\nMake sure you've read all the rules (see the contest page). In particular, interactive generative AI is not allowed, because it is stinky.\r\n\r\nSee you there!",
@@ -274,7 +242,7 @@
     "id": 3532,
     "title": "L3m0n CTF 2026 (Finals)",
     "start": "2026-12-12T04:30:00+00:00",
-    "participants": 2,
+    "participants": 5,
     "location": "Amrita Vishwa Vidhyapeetham, Ettimadai Campus, Coimbatore",
     "finish": "2026-12-13T04:30:00+00:00",
     "description": "TIFAC-CORE, Amrita Vishwa Vidyapeetham, Coimbatore, invites you to \"L3m0n CTF 2026\", our annual flagship Capture The Flag competition!\r\n\r\n- Challenges across Web, Pwn, Cryptography, AI/LLM, Forensics, OSINT and more.\r\n\r\n- Top teams have been invited to the on-campus finals at Coimbatore to be held from December 12th to 13th, 2026. \r\n(4:30 AM – 4:30 AM GMT)",
@@ -370,7 +338,7 @@
     "id": 3475,
     "title": "BSides Algiers 2026",
     "start": "2026-12-17T19:00:00+00:00",
-    "participants": 59,
+    "participants": 63,
     "location": "",
     "finish": "2026-12-19T07:00:00+00:00",
     "description": "BSides Algiers 2026 CTF, a jeopardy-style CTF featuring intermediate to extreme challenges on reverse-engineering, binary exploitation, cryptography, web security and more.\r\n\r\nOrganized by Shellmates Club.\r\n\r\nInfra sponsored by https://goo.gle/ctfsponsorship\r\n\r\nNote: The CTF will be both onsite and online, but only Algerian teams can play onsite.",
@@ -498,7 +466,7 @@
     "id": 3472,
     "title": "BackdoorCTF 2026",
     "start": "2026-12-19T12:00:00+00:00",
-    "participants": 99,
+    "participants": 105,
     "location": "",
     "finish": "2026-12-20T12:00:00+00:00",
     "description": "BackdoorCTF is the flagship event of InfoSecIITR.\r\n\r\nCategories will include Pwn, Rev, Web, Crypto, Forensics, Misc\r\n\r\nDiscord invite for the competition is https://discord.gg/chHtsSTQ2\r\n\r\nSupported by our Sponsors:\r\n\r\n<b>Diamond Sponsor:\r\n- Exabite</b> (https://exabite.ai/)\r\n\r\nPlatinum Sponsors:\r\n- Hex-Rays (https://hex-rays.com/)\r\n- Dataflow Security (https://dfsec.com/)\r\n- Netlas (https://netlas.io/)\r\n- TryHackMe (https://tryhackme.com/)\r\n- Knight Squad Academy (<a href=\"https://knightsquad.academy/\">https://knightsquad.academy/</a>)\r\n\r\nGold Sponsors:\r\n- White Knight Labs (https://whiteknightlabs.com/)\r\n- Binary Ninja (<a href=\"https://binary.ninja/\">https://binary.ninja/</a>)\r\n- Campfire Security (https://campfiresecurity.dk/)\r\n\r\nSilver Sponsor:\r\n- Altered Security (https://www.alteredsecurity.com/)\r\n\r\nInfrastructure Sponsored by:\r\n- Google Cloud (<a href=\"https://goo.gle/ctfsponsorship\">goo.gle/ctfsponsorship</a>)\r\n\r\nHappy Hacking!",
@@ -530,7 +498,7 @@
     "id": 3429,
     "title": "idktheCTF 2026",
     "start": "2026-12-26T01:00:00+00:00",
-    "participants": 24,
+    "participants": 27,
     "location": "",
     "finish": "2026-12-28T04:59:59+00:00",
     "description": "After coming together with an amazing run in 2026, the team at idktheflag is excited to announce our first, end of year CTF!\r\n\r\nCategories will include Crypto, Pwn, Rev, Forensics, OSINT and NOT Web (maybe)! \r\n\r\nWe've taken a lot of care to ensure each challenge we put out is original and not slopped with AI. Likewise, we will take a stance against fully autonomous teams in the interest of promoting human ingenuity and creativity.\r\n\r\nNo team size limit. ",

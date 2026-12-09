@@ -10,7 +10,7 @@
     "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/088/431/datas/medium_square.jpeg",
     "analytics_identifier": "Codeathon '27 (32309)",
     "url": "https://codeathon-27.devpost.com/",
-    "time_left_to_submission": "29 days left",
+    "time_left_to_submission": "28 days left",
     "submission_period_dates": "Dec 07, 2026 - Jan 06, 2027",
     "themes": [
       {
@@ -31,7 +31,7 @@
       "cash": 3,
       "other": 1
     },
-    "registrations_count": 15,
+    "registrations_count": 31,
     "featured": false,
     "organization_name": "SECE",
     "winners_announced": false,
@@ -73,7 +73,7 @@
       "cash": 3,
       "other": 0
     },
-    "registrations_count": 9,
+    "registrations_count": 10,
     "featured": false,
     "organization_name": "Caitlin Carter",
     "winners_announced": false,
@@ -113,7 +113,7 @@
     "prize_amount": "₹ <span data-currency-value>100,000</span>",
     "prizes_counts": {
       "cash": 1,
-      "other": 3
+      "other": 0
     },
     "registrations_count": 1,
     "featured": false,

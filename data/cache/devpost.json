@@ -1,47 +1,5 @@
 [
   {
-    "id": 32309,
-    "title": "Codeathon '27",
-    "displayed_location": {
-      "icon": "globe",
-      "location": "Online"
-    },
-    "open_state": "open",
-    "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/088/431/datas/medium_square.jpeg",
-    "analytics_identifier": "Codeathon '27 (32309)",
-    "url": "https://codeathon-27.devpost.com/",
-    "time_left_to_submission": "28 days left",
-    "submission_period_dates": "Dec 07, 2026 - Jan 06, 2027",
-    "themes": [
-      {
-        "id": 1,
-        "name": "Blockchain"
-      },
-      {
-        "id": 9,
-        "name": "Cybersecurity"
-      },
-      {
-        "id": 6,
-        "name": "Machine Learning/AI"
-      }
-    ],
-    "prize_amount": "₹ <span data-currency-value>35,000</span>",
-    "prizes_counts": {
-      "cash": 3,
-      "other": 1
-    },
-    "registrations_count": 31,
-    "featured": false,
-    "organization_name": "SECE",
-    "winners_announced": false,
-    "submission_gallery_url": "https://codeathon-27.devpost.com/project-gallery",
-    "start_a_submission_url": "https://codeathon-27.devpost.com/challenges/start_a_submission",
-    "invite_only": false,
-    "eligibility_requirement_invite_only_description": null,
-    "managed_by_devpost_badge": false
-  },
-  {
     "id": 32304,
     "title": "ATM: Agents, Trust & Money | Agentic Payments Hackathon Toronto 2.0",
     "displayed_location": {
@@ -73,7 +31,7 @@
       "cash": 3,
       "other": 0
     },
-    "registrations_count": 10,
+    "registrations_count": 11,
     "featured": false,
     "organization_name": "Caitlin Carter",
     "winners_announced": false,
@@ -113,9 +71,9 @@
     "prize_amount": "₹ <span data-currency-value>100,000</span>",
     "prizes_counts": {
       "cash": 1,
-      "other": 0
+      "other": 3
     },
-    "registrations_count": 1,
+    "registrations_count": 4,
     "featured": false,
     "organization_name": "VIT Chennai",
     "winners_announced": false,

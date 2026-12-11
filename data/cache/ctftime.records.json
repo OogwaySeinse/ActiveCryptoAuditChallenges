@@ -11,8 +11,8 @@
     "prize_raw": "1st - $300 + IDA Pro Expert-2 Licence\r\n\r\n2nd - $200+ IDA Pro Expert-2 Licence\r\n\r\n3rd - $100\r\n\r\nHuman-only leaderboard 1st place - $100 + 1 IDA Pro Expert-2 Licence\r\n\r\nTotal Prize Pool - $1500+",
     "start_date": "2026-12-11T12:00:00Z",
     "end_date": "2026-12-13T12:00:00Z",
-    "days_remaining": 2,
-    "status": "upcoming",
+    "days_remaining": 1,
+    "status": "ending_soon",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
     "ecosystem": "Multi-chain / General",
@@ -28,7 +28,7 @@
     "organizer": "Cryptonite",
     "difficulty": "Advanced",
     "kyc_required": null,
-    "participants_count": 330,
+    "participants_count": 360,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -36,7 +36,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-10T21:35:12Z"
+    "scraped_at": "2026-12-11T22:37:44Z"
   },
   {
     "id": "2c0288989f5c8e",
@@ -50,7 +50,7 @@
     "prize_raw": "Prizes will be announced soon.",
     "start_date": "2026-12-17T19:00:00Z",
     "end_date": "2026-12-19T07:00:00Z",
-    "days_remaining": 8,
+    "days_remaining": 7,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -67,7 +67,7 @@
     "organizer": "sarrus",
     "difficulty": "Intermediate",
     "kyc_required": null,
-    "participants_count": 70,
+    "participants_count": 76,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -75,7 +75,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-10T21:35:12Z"
+    "scraped_at": "2026-12-11T22:37:44Z"
   },
   {
     "id": "20afc15eee919b",
@@ -89,7 +89,7 @@
     "prize_raw": "The prize pool for BackdoorCTF 2026 will be announced soon.\r\n\r\nStay tuned for the complete prize details and special awards!",
     "start_date": "2026-12-19T12:00:00Z",
     "end_date": "2026-12-20T12:00:00Z",
-    "days_remaining": 9,
+    "days_remaining": 8,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -106,7 +106,7 @@
     "organizer": "InfoSecIITR",
     "difficulty": "Advanced",
     "kyc_required": null,
-    "participants_count": 109,
+    "participants_count": 111,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -114,7 +114,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-10T21:35:12Z"
+    "scraped_at": "2026-12-11T22:37:44Z"
   },
   {
     "id": "28eaf5d557290c",
@@ -128,7 +128,7 @@
     "prize_raw": "CASH PRIZE POOL TBA\r\n\r\n1st place - 5x .xyz domains\r\n2nd place - 4x .xyz domains\r\n3rd place - 3x .xyz domains\r\n4th place - 2x .xyz domains\r\n5th place - 1x .xyz domain\r\nMassive thanks to gen.xyz for sponsoring us!!\r\n\r\nMore prizes TBD as we reach out to other sponsors!",
     "start_date": "2026-12-26T01:00:00Z",
     "end_date": "2026-12-28T04:59:59Z",
-    "days_remaining": 17,
+    "days_remaining": 16,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -145,7 +145,7 @@
     "organizer": "idktheflag",
     "difficulty": "Beginner",
     "kyc_required": null,
-    "participants_count": 32,
+    "participants_count": 35,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -153,7 +153,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-10T21:35:12Z"
+    "scraped_at": "2026-12-11T22:37:44Z"
   },
   {
     "id": "450ec48972b333",
@@ -167,7 +167,7 @@
     "prize_raw": ".:: TBA ::.",
     "start_date": "2026-12-27T14:00:00Z",
     "end_date": "2026-12-28T14:00:00Z",
-    "days_remaining": 17,
+    "days_remaining": 16,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -192,7 +192,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-10T21:35:12Z"
+    "scraped_at": "2026-12-11T22:37:44Z"
   },
   {
     "id": "97701d8050c328",
@@ -206,7 +206,7 @@
     "prize_raw": "TBD",
     "start_date": "2026-12-27T20:00:00Z",
     "end_date": "2026-12-29T20:00:00Z",
-    "days_remaining": 18,
+    "days_remaining": 17,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -231,7 +231,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-10T21:35:12Z"
+    "scraped_at": "2026-12-11T22:37:44Z"
   },
   {
     "id": "4dfdaa1355a20a",
@@ -245,7 +245,7 @@
     "prize_raw": "Sponsors:::::\r\n\r\nInfrastructure: Google Cloud • AlexHost • ntop • Simafri • SmartNet Group • Cloudzy • ColombiaHosting • Kilawatt Cloud • MicroDC.ai • PipeOps • Unihost • VMHeaven\r\n\r\nDiamond: Microsoft • INE • Replit • The XSS Rat • Mile2 • n8n • Agentboxd • Dahono • Netra Runtime • XYZ Registry • Sigreturn Labs • Hack The Box • OffSec • PortSwigger\r\n\r\nGold: Antisyphon Training • SEKTOR7 Institute • Exegol • Netlas • Vulners • CTI Academy • ThinkCyber Group • O-Range Cybersecurity • Crypto Forensic Technology • Xploit Academy • RxCloud CyberLab • GiveMyCertificate • White Knight Labs • Arsenal Recon • Wingware • HackTheKnowledge • Campfire Security • Hopper Disassembler • VisioForge • PlayCISO • CTFROOM • Whitespots • CertLabz • Maximo AI • BlackPerl DFIR • CertiGhost Academy • Ilaria • InfoSec4TC • Amnezia VPN • Caido • CINPAA • GASQ • GetBlock • Hanzo AI • ILFAL • Mindtech Alliance • OpenDefenders Technologies • Ping Identity • Top Billing • CertiProf • CyberSecure Academy / HackMeFirst • CYRIN • CySec Academy • EC-Council • EEVSEC CyberRange • EXIN • HackFury • Hackinetix Academy • Hex-Rays • inference.sh • Marblism • MeasureUp • Retell AI • Sixpon Akademi • SWL Global Cyber Security Academy • TheXero • WhoisXML API • Grafana Labs\r\n\r\nSilver: Altered Security • HackerDNA • CyberHELP Asia • CyberHX • Aklera • BlueTeam Academy • Scrimba • Paraben • 010 Editor • Qualflare • Vorant • Jsmon Security • XHack AI • IteraCompute • OpenOSINT • ROCK KOREA • NakodaX • BlockReq • TrustStack Academy • Redproof • Erkab Skills • MyCyberWay • VoxiHost • CoralBricks • Veltrix IT Solutions • Netanix Lab • CertiGRC • Uptimely • GuardianX • KS DB Merge Tools • Academia de Ciberseguridad México • Advanced Installer • Banana Pi • Belkasoft • Blockchain Council • Browserbase • DFRobot • EasyEDA / JLCPCB • Evolution5 • LetsBot • Penetrify • Software Verify • TraceBash • True Masters • Hackviser • Pioneers • Rapid Risk Radar • CyberMindSpace • Cyberwave.network • CYBRIXEN • DBeaver • Defcraft LLC • Dursikshya • Entrim • EVRIZ • HackHalt • HCL Studio • INCRIS • Krafo Systems • Lampyre / SNTT • PDFluent • ReyanLabs • Sec-Llama • SYLink Technologie • Toolartisan • Trinity Technology • TrusterLabs • Wiro AI • Dodo Payments\r\n\r\nMedia Partner: Team Cymru\r\n\r\nCommunity & Technical Partners: Airintha • DS Tech Namibia • Kebra • SecurityBoat • CyberDune • CraftedSignal • MCS Cyber Academy • Praksha • Covert Security • PCYBOX • Rechazo AI • Flaem / VulCode • Cyber Security Agency of Singapore • Cyber Threat Intelligence LATAM • Instituto Superior de Inteligencia • ITSA Rwanda • Nazli Tech School • NCSE Network • UNbreakable Romania • Zulfah Academy • XSec Solutions",
     "start_date": "2026-12-29T12:00:00Z",
     "end_date": "2026-12-31T12:00:00Z",
-    "days_remaining": 20,
+    "days_remaining": 19,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -262,7 +262,7 @@
     "organizer": "OxV01D",
     "difficulty": "Beginner",
     "kyc_required": null,
-    "participants_count": 39,
+    "participants_count": 40,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -270,6 +270,6 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-10T21:35:12Z"
+    "scraped_at": "2026-12-11T22:37:44Z"
   }
 ]

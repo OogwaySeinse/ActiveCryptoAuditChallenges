@@ -2,70 +2,6 @@
   {
     "organizers": [
       {
-        "id": 15360,
-        "name": "ascii overflow"
-      }
-    ],
-    "ctftime_url": "https://ctftime.org/event/3518/",
-    "ctf_id": 147,
-    "weight": 0,
-    "duration": {
-      "hours": 8,
-      "days": 2
-    },
-    "live_feed": "",
-    "logo": "https://ctftime.org//media/events/tuctf.png",
-    "id": 3518,
-    "title": "TUCTF 2026",
-    "start": "2026-12-04T10:00:00+00:00",
-    "participants": 174,
-    "location": "",
-    "finish": "2026-12-06T18:00:00+00:00",
-    "description": "TUCTF26 is a Capture the Flag competition hosted by the CTF club at the University of Tulsa designed for a range of skill levels for teams that want to build their experience. We offer Web, Forensics, Crypto, Reverse Engineering, and Miscellanous based challenges.",
-    "format": "Jeopardy",
-    "is_votable_now": true,
-    "prizes": "",
-    "format_id": 1,
-    "onsite": false,
-    "restrictions": "Open",
-    "url": "https://tuctf.com/",
-    "public_votable": true
-  },
-  {
-    "organizers": [
-      {
-        "id": 309820,
-        "name": "x3CTF"
-      }
-    ],
-    "ctftime_url": "https://ctftime.org/event/3450/",
-    "ctf_id": 1153,
-    "weight": 0,
-    "duration": {
-      "hours": 0,
-      "days": 2
-    },
-    "live_feed": "",
-    "logo": "https://ctftime.org//media/events/x3_26_logo_square_v2.png",
-    "id": 3450,
-    "title": "x3CTF 2026",
-    "start": "2026-12-04T18:00:00+00:00",
-    "participants": 133,
-    "location": "",
-    "finish": "2026-12-06T18:00:00+00:00",
-    "description": "x3CTF is a cute little jeopardy-style CTF with web, pwn, rev, crypto, and misc challs!\r\n\r\nx3CTF 2026 will run from Dec 4th 18:00 UTC until Dec 6th 18:00 UTC (48h). Be on the website a few minutes early for a fun surprise ^_^.",
-    "format": "Jeopardy",
-    "is_votable_now": true,
-    "prizes": "TBA but they will be cute",
-    "format_id": 1,
-    "onsite": false,
-    "restrictions": "Open",
-    "url": "https://x3c.tf/",
-    "public_votable": true
-  },
-  {
-    "organizers": [
-      {
         "id": 662,
         "name": "bi0s"
       }
@@ -146,12 +82,12 @@
     "id": 3367,
     "title": "niteCTF 2026",
     "start": "2026-12-11T12:00:00+00:00",
-    "participants": 330,
+    "participants": 360,
     "location": "",
     "finish": "2026-12-13T12:00:00+00:00",
     "description": "niteCTF, hosted by Cryptonite, is designed to help students explore new & diverse areas of cybersecurity while providing a platform for experienced players to sharpen their skills. The CTF features a wide range of challenges spanning multiple domains including Hardware Security, Cryptography, Web Exploitation, Digital Forensics, Binary Exploitation, Reverse Engineering, and more!\r\n\r\nJoin the official discord for updates: https://discord.gg/jw8bdf3Hw4\r\n\r\n~ hosted by <a href=\"https://cryptonitemit.in\" target=\"_blank\">Cryptonite</a>\r\n\r\nPrize Sponsor: <a href=\"http://dfsec.com\" target=\"_blank\">Dafaflow Security</a> • <a href=\"https://osec.io/\" target=\"_blank\">OtterSec</a>\r\n\r\nIndustry Sponsor: <a href=\"https://hex-rays.com/\">Hex-Rays</a> • <a href=\"https://cyberwave.network/\" target=\"_blank\">Cyberwave</a>\r\n\r\nInfra sponsored by <a href=\"https://goo.gle/ctfsponsorship\" target=\"_blank\">goo.gle/ctfsponsorship</a>",
     "format": "Jeopardy",
-    "is_votable_now": false,
+    "is_votable_now": true,
     "prizes": "1st - $300 + IDA Pro Expert-2 Licence\r\n\r\n2nd - $200+ IDA Pro Expert-2 Licence\r\n\r\n3rd - $100\r\n\r\nHuman-only leaderboard 1st place - $100 + 1 IDA Pro Expert-2 Licence\r\n\r\nTotal Prize Pool - $1500+",
     "format_id": 1,
     "onsite": false,
@@ -178,7 +114,7 @@
     "id": 3498,
     "title": "Leo's 20th Birthday Bash",
     "start": "2026-12-12T01:00:00+00:00",
-    "participants": 41,
+    "participants": 44,
     "location": "",
     "finish": "2026-12-13T01:00:00+00:00",
     "description": "Hey! You there! Do you like programming? Do you like puzzles? Do you like... money?\r\n\r\nLeo's 20th Birthday Bash is a 24-hour online team contest that's competitive-programming-ish, CTF-ish, math-olympiad-ish, and puzzle-hunt-ish, all wrapped into one.\r\n\r\nThe contest runs on DMOJ, an online judge for competitive programming, and each team shares one DMOJ account to submit from. Teams can have 1 to 10 members (6 to 8 recommended).\r\n\r\nSome problems are CTF-ish, but DMOJ itself is not part of the contest, so please do not attack, probe, or abuse it. The people at DMOJ are hosting this for free >.<\r\n\r\nThis contest has no sponsors, so all the prize money is from yours truly ;)\r\n\r\nMake sure you've read all the rules (see the contest page). In particular, interactive generative AI is not allowed, because it is stinky.\r\n\r\nSee you there!",
@@ -210,7 +146,7 @@
     "id": 3532,
     "title": "L3m0n CTF 2026 (Finals)",
     "start": "2026-12-12T04:30:00+00:00",
-    "participants": 8,
+    "participants": 9,
     "location": "Amrita Vishwa Vidhyapeetham, Ettimadai Campus, Coimbatore",
     "finish": "2026-12-13T04:30:00+00:00",
     "description": "TIFAC-CORE, Amrita Vishwa Vidyapeetham, Coimbatore, invites you to \"L3m0n CTF 2026\", our annual flagship Capture The Flag competition!\r\n\r\n- Challenges across Web, Pwn, Cryptography, AI/LLM, Forensics, OSINT and more.\r\n\r\n- Top teams have been invited to the on-campus finals at Coimbatore to be held from December 12th to 13th, 2026. \r\n(4:30 AM – 4:30 AM GMT)",
@@ -306,7 +242,7 @@
     "id": 3475,
     "title": "BSides Algiers 2026",
     "start": "2026-12-17T19:00:00+00:00",
-    "participants": 70,
+    "participants": 76,
     "location": "",
     "finish": "2026-12-19T07:00:00+00:00",
     "description": "BSides Algiers 2026 CTF, a jeopardy-style CTF featuring intermediate to extreme challenges on reverse-engineering, binary exploitation, cryptography, web security and more.\r\n\r\nOrganized by Shellmates Club.\r\n\r\nInfra sponsored by https://goo.gle/ctfsponsorship\r\n\r\nNote: The CTF will be both onsite and online, but only Algerian teams can play onsite.",
@@ -434,7 +370,7 @@
     "id": 3472,
     "title": "BackdoorCTF 2026",
     "start": "2026-12-19T12:00:00+00:00",
-    "participants": 109,
+    "participants": 111,
     "location": "",
     "finish": "2026-12-20T12:00:00+00:00",
     "description": "BackdoorCTF is the flagship event of InfoSecIITR.\r\n\r\nCategories will include Pwn, Rev, Web, Crypto, Forensics, Misc\r\n\r\nDiscord invite for the competition is https://discord.gg/chHtsSTQ2\r\n\r\nSupported by our Sponsors:\r\n\r\n<b>Diamond Sponsor:\r\n- Exabite</b> (https://exabite.ai/)\r\n\r\nPlatinum Sponsors:\r\n- Hex-Rays (https://hex-rays.com/)\r\n- Dataflow Security (https://dfsec.com/)\r\n- Netlas (https://netlas.io/)\r\n- TryHackMe (https://tryhackme.com/)\r\n- Knight Squad Academy (<a href=\"https://knightsquad.academy/\">https://knightsquad.academy/</a>)\r\n\r\nGold Sponsors:\r\n- White Knight Labs (https://whiteknightlabs.com/)\r\n- Binary Ninja (<a href=\"https://binary.ninja/\">https://binary.ninja/</a>)\r\n- Campfire Security (https://campfiresecurity.dk/)\r\n\r\nSilver Sponsor:\r\n- Altered Security (https://www.alteredsecurity.com/)\r\n\r\nInfrastructure Sponsored by:\r\n- Google Cloud (<a href=\"https://goo.gle/ctfsponsorship\">goo.gle/ctfsponsorship</a>)\r\n\r\nHappy Hacking!",
@@ -466,7 +402,7 @@
     "id": 3429,
     "title": "idktheCTF 2026",
     "start": "2026-12-26T01:00:00+00:00",
-    "participants": 32,
+    "participants": 35,
     "location": "",
     "finish": "2026-12-28T04:59:59+00:00",
     "description": "After coming together with an amazing run in 2026, the team at idktheflag is excited to announce our first, end of year CTF!\r\n\r\nCategories will include Crypto, Pwn, Rev, Forensics, OSINT and NOT Web (maybe)! \r\n\r\nWe've taken a lot of care to ensure each challenge we put out is original and not slopped with AI. Likewise, we will take a stance against fully autonomous teams in the interest of promoting human ingenuity and creativity.\r\n\r\nNo team size limit. ",
@@ -562,7 +498,7 @@
     "id": 3511,
     "title": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS",
     "start": "2026-12-29T12:00:00+00:00",
-    "participants": 39,
+    "participants": 40,
     "location": "",
     "finish": "2026-12-31T12:00:00+00:00",
     "description": "THE FINAL EXPLOIT CTF 2026\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n$5,000,000+ IN VOUCHERS & REWARDS\r\n\r\nAiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n• $5 MILLION+ in exclusive rewards.\r\n• 100+ global sponsors and industry leaders.\r\n• 48 hours of real-world cybersecurity challenges.\r\n• 70 teams advancing to the Grand Final in Jordan.\r\n• Exclusive rewards beyond the winning teams.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n100% FREE • ONLINE • WORLDWIDE\r\n\r\nDecember 29–31, 2026\r\n\r\nREGISTER NOW: https://voidteamjo.com/\r\n\r\nDiscord: https://discord.gg/teamvoid\r\n\r\nONE LAST FLAG. ONE FINAL EXPLOIT.\r\n\r\nDon't just compete. Make history.",

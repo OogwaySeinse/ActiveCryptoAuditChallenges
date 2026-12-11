@@ -70,7 +70,8 @@
           "KYC Required",
           "Paid Submissions",
           "PoC Required",
-          "Primacy of Impact"
+          "Primacy of Impact",
+          "Premium Program"
         ],
         "featured": [
           "Launched Recently"
@@ -2958,7 +2959,7 @@
       "project": "Rysk Finance",
       "maxBounty": 150000,
       "launchDate": "2026-12-03T15:00:00.000Z",
-      "kyc": true,
+      "kyc": false,
       "tags": {
         "language": [],
         "ecosystem": [],
@@ -2968,7 +2969,7 @@
         ],
         "projectType": [],
         "general": [
-          "KYC Required",
+          "KYC Not Required",
           "Paid Submissions",
           "PoC Required",
           "Premium Program"
@@ -3990,42 +3991,6 @@
         ]
       },
       "url": "/bug-bounty/katana/information/",
-      "pausedAt": null
-    },
-    {
-      "slug": "xterio",
-      "project": "Xterio",
-      "maxBounty": 80000,
-      "launchDate": "2024-07-08T10:30:00.000Z",
-      "kyc": true,
-      "tags": {
-        "language": [
-          "Solidity"
-        ],
-        "ecosystem": [
-          "ETH"
-        ],
-        "productType": [
-          "Gaming"
-        ],
-        "programType": [
-          "Websites and Applications",
-          "Smart Contract"
-        ],
-        "projectType": [
-          "NFT"
-        ],
-        "general": [
-          "KYC Required",
-          "Paid Submissions",
-          "PoC Required"
-        ],
-        "featured": [
-          "Launched Recently",
-          "Paid Recently"
-        ]
-      },
-      "url": "/bug-bounty/xterio/information/",
       "pausedAt": null
     },
     {
@@ -5751,7 +5716,8 @@
           "Primacy of Impact"
         ],
         "featured": [
-          "Launched Recently"
+          "Launched Recently",
+          "Paid Recently"
         ]
       },
       "url": "/bug-bounty/autonolas/information/",

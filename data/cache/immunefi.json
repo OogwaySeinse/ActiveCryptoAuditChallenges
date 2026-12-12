@@ -1990,45 +1990,6 @@
       "pausedAt": null
     },
     {
-      "slug": "Aevo",
-      "project": "Aevo",
-      "maxBounty": 300000,
-      "launchDate": "2021-04-12T07:00:00.000Z",
-      "kyc": false,
-      "tags": {
-        "language": [
-          "Solidity"
-        ],
-        "ecosystem": [
-          "Avalanche",
-          "BSC",
-          "ETH",
-          "Solana"
-        ],
-        "productType": [
-          "Derivatives",
-          "Yield Aggregator"
-        ],
-        "programType": [
-          "Smart Contract"
-        ],
-        "projectType": [
-          "Defi"
-        ],
-        "general": [
-          "Immunefi Standard",
-          "KYC Not Required",
-          "Paid Submissions",
-          "PoC Required"
-        ],
-        "featured": [
-          "Launched Recently"
-        ]
-      },
-      "url": "/bug-bounty/Aevo/information/",
-      "pausedAt": null
-    },
-    {
       "slug": "zama",
       "project": "Zama",
       "maxBounty": 250000,

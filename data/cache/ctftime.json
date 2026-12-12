@@ -2,70 +2,6 @@
   {
     "organizers": [
       {
-        "id": 662,
-        "name": "bi0s"
-      }
-    ],
-    "ctftime_url": "https://ctftime.org/event/3480/",
-    "ctf_id": 31,
-    "weight": 79.51,
-    "duration": {
-      "hours": 12,
-      "days": 1
-    },
-    "live_feed": "",
-    "logo": "https://ctftime.org//media/events/dark-logo_1.png",
-    "id": 3480,
-    "title": "bi0sCTF 2026",
-    "start": "2026-12-05T05:00:00+00:00",
-    "participants": 215,
-    "location": "",
-    "finish": "2026-12-06T17:00:00+00:00",
-    "description": "Team bi0s invites you to our prestigious bi0sCTF 2026, a premier hacking event designed for hackers of all generations. We are dedicated to crafting challenges that incorporate the latest vulnerabilities, responsibly pushing the boundaries of innovation to ensure a delightful and enriching experience for all participants.\r\n\r\nStay tuned for official updates by following us on https://twitter.com/teambi0s.",
-    "format": "Jeopardy",
-    "is_votable_now": true,
-    "prizes": "",
-    "format_id": 1,
-    "onsite": false,
-    "restrictions": "Open",
-    "url": "https://ctf.bi0s.in/",
-    "public_votable": true
-  },
-  {
-    "organizers": [
-      {
-        "id": 454278,
-        "name": "Little Hot Peppers"
-      }
-    ],
-    "ctftime_url": "https://ctftime.org/event/3519/",
-    "ctf_id": 1773,
-    "weight": 0,
-    "duration": {
-      "hours": 12,
-      "days": 1
-    },
-    "live_feed": "https://ctftime.org/live/3519/",
-    "logo": "",
-    "id": 3519,
-    "title": "Human vs Machine 01",
-    "start": "2026-12-05T18:00:00+00:00",
-    "participants": 39,
-    "location": "",
-    "finish": "2026-12-07T06:00:00+00:00",
-    "description": "OpenPandora Arena's first public event. Story-driven jeopardy challenges built from real CTF war stories — crypto, forensics, reversing, web, pwn and misc. Teams of up to 6. New players welcome. Teams play at three levels — pure human, human-led with AI help, and fully AI-run — each level with its own records. No cash prizes this round — each level's winners take their category title, the record, and a certificate. Teams declare their level when they register so the fields stay honest. Only the house team plays outside the titles and the records. Hosted by the Little Hot Peppers on OpenPandora Arena.\r\n\r\nEvent Discord — join the OpenPandora Arena: https://discord.gg/Bw6W5kqCqC (announcements, team-finding, and support during the event).\r\n\r\nFinal results: 11,133 solves by 213 scoring teams; ten teams cleared every scored challenge at 30,900 points.",
-    "format": "Jeopardy",
-    "is_votable_now": true,
-    "prizes": "",
-    "format_id": 1,
-    "onsite": false,
-    "restrictions": "Open",
-    "url": "https://ctf.openpandora.tech/",
-    "public_votable": true
-  },
-  {
-    "organizers": [
-      {
         "id": 62713,
         "name": "Cryptonite"
       }
@@ -114,7 +50,7 @@
     "id": 3498,
     "title": "Leo's 20th Birthday Bash",
     "start": "2026-12-12T01:00:00+00:00",
-    "participants": 44,
+    "participants": 45,
     "location": "",
     "finish": "2026-12-13T01:00:00+00:00",
     "description": "Hey! You there! Do you like programming? Do you like puzzles? Do you like... money?\r\n\r\nLeo's 20th Birthday Bash is a 24-hour online team contest that's competitive-programming-ish, CTF-ish, math-olympiad-ish, and puzzle-hunt-ish, all wrapped into one.\r\n\r\nThe contest runs on DMOJ, an online judge for competitive programming, and each team shares one DMOJ account to submit from. Teams can have 1 to 10 members (6 to 8 recommended).\r\n\r\nSome problems are CTF-ish, but DMOJ itself is not part of the contest, so please do not attack, probe, or abuse it. The people at DMOJ are hosting this for free >.<\r\n\r\nThis contest has no sponsors, so all the prize money is from yours truly ;)\r\n\r\nMake sure you've read all the rules (see the contest page). In particular, interactive generative AI is not allowed, because it is stinky.\r\n\r\nSee you there!",
@@ -146,7 +82,7 @@
     "id": 3532,
     "title": "L3m0n CTF 2026 (Finals)",
     "start": "2026-12-12T04:30:00+00:00",
-    "participants": 9,
+    "participants": 10,
     "location": "Amrita Vishwa Vidhyapeetham, Ettimadai Campus, Coimbatore",
     "finish": "2026-12-13T04:30:00+00:00",
     "description": "TIFAC-CORE, Amrita Vishwa Vidyapeetham, Coimbatore, invites you to \"L3m0n CTF 2026\", our annual flagship Capture The Flag competition!\r\n\r\n- Challenges across Web, Pwn, Cryptography, AI/LLM, Forensics, OSINT and more.\r\n\r\n- Top teams have been invited to the on-campus finals at Coimbatore to be held from December 12th to 13th, 2026. \r\n(4:30 AM – 4:30 AM GMT)",
@@ -242,7 +178,7 @@
     "id": 3475,
     "title": "BSides Algiers 2026",
     "start": "2026-12-17T19:00:00+00:00",
-    "participants": 76,
+    "participants": 89,
     "location": "",
     "finish": "2026-12-19T07:00:00+00:00",
     "description": "BSides Algiers 2026 CTF, a jeopardy-style CTF featuring intermediate to extreme challenges on reverse-engineering, binary exploitation, cryptography, web security and more.\r\n\r\nOrganized by Shellmates Club.\r\n\r\nInfra sponsored by https://goo.gle/ctfsponsorship\r\n\r\nNote: The CTF will be both onsite and online, but only Algerian teams can play onsite.",
@@ -370,7 +306,7 @@
     "id": 3472,
     "title": "BackdoorCTF 2026",
     "start": "2026-12-19T12:00:00+00:00",
-    "participants": 111,
+    "participants": 115,
     "location": "",
     "finish": "2026-12-20T12:00:00+00:00",
     "description": "BackdoorCTF is the flagship event of InfoSecIITR.\r\n\r\nCategories will include Pwn, Rev, Web, Crypto, Forensics, Misc\r\n\r\nDiscord invite for the competition is https://discord.gg/chHtsSTQ2\r\n\r\nSupported by our Sponsors:\r\n\r\n<b>Diamond Sponsor:\r\n- Exabite</b> (https://exabite.ai/)\r\n\r\nPlatinum Sponsors:\r\n- Hex-Rays (https://hex-rays.com/)\r\n- Dataflow Security (https://dfsec.com/)\r\n- Netlas (https://netlas.io/)\r\n- TryHackMe (https://tryhackme.com/)\r\n- Knight Squad Academy (<a href=\"https://knightsquad.academy/\">https://knightsquad.academy/</a>)\r\n\r\nGold Sponsors:\r\n- White Knight Labs (https://whiteknightlabs.com/)\r\n- Binary Ninja (<a href=\"https://binary.ninja/\">https://binary.ninja/</a>)\r\n- Campfire Security (https://campfiresecurity.dk/)\r\n\r\nSilver Sponsor:\r\n- Altered Security (https://www.alteredsecurity.com/)\r\n\r\nInfrastructure Sponsored by:\r\n- Google Cloud (<a href=\"https://goo.gle/ctfsponsorship\">goo.gle/ctfsponsorship</a>)\r\n\r\nHappy Hacking!",
@@ -402,7 +338,7 @@
     "id": 3429,
     "title": "idktheCTF 2026",
     "start": "2026-12-26T01:00:00+00:00",
-    "participants": 35,
+    "participants": 38,
     "location": "",
     "finish": "2026-12-28T04:59:59+00:00",
     "description": "After coming together with an amazing run in 2026, the team at idktheflag is excited to announce our first, end of year CTF!\r\n\r\nCategories will include Crypto, Pwn, Rev, Forensics, OSINT and NOT Web (maybe)! \r\n\r\nWe've taken a lot of care to ensure each challenge we put out is original and not slopped with AI. Likewise, we will take a stance against fully autonomous teams in the interest of promoting human ingenuity and creativity.\r\n\r\nNo team size limit. ",
@@ -466,7 +402,7 @@
     "id": 3516,
     "title": "pothloe CTF 2026",
     "start": "2026-12-27T20:00:00+00:00",
-    "participants": 13,
+    "participants": 15,
     "location": "",
     "finish": "2026-12-29T20:00:00+00:00",
     "description": "TODO\r\n\r\n---\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship",

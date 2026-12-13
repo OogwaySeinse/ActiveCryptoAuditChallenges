@@ -1,44 +1,5 @@
 [
   {
-    "id": "d0939b60c650b2",
-    "title": "niteCTF 2026",
-    "platform": "CTFtime",
-    "source": "ctftime",
-    "url": "https://ctftime.org/event/3367/",
-    "prize": "$1.5K",
-    "prize_usd": 1500.0,
-    "prize_currency": "USD",
-    "prize_raw": "1st - $300 + IDA Pro Expert-2 Licence\r\n\r\n2nd - $200+ IDA Pro Expert-2 Licence\r\n\r\n3rd - $100\r\n\r\nHuman-only leaderboard 1st place - $100 + 1 IDA Pro Expert-2 Licence\r\n\r\nTotal Prize Pool - $1500+",
-    "start_date": "2026-12-11T12:00:00Z",
-    "end_date": "2026-12-13T12:00:00Z",
-    "days_remaining": 0,
-    "status": "ending_soon",
-    "challenge_type": "ctf",
-    "category": "Cryptography & CTF",
-    "ecosystem": "Multi-chain / General",
-    "languages": [
-      "Python"
-    ],
-    "tags": [
-      "cryptography",
-      "ctftime",
-      "jeopardy"
-    ],
-    "description": "niteCTF, hosted by Cryptonite, is designed to help students explore new & diverse areas of cybersecurity while providing a platform for experienced players to sharpen their skills. The CTF features a wide range of challenges spanning multiple domains including Hardware Security, Cryptography, Web Exploitation, Digital Forensics, Binary Exploitation, Reverse Engineering, and more! Join the official discord for update…",
-    "organizer": "Cryptonite",
-    "difficulty": "Advanced",
-    "kyc_required": null,
-    "participants_count": 360,
-    "findings_count": null,
-    "repo_url": null,
-    "logo_url": null,
-    "first_seen_at": null,
-    "is_new": false,
-    "prize_delta_usd": 0.0,
-    "days_shift": 0,
-    "scraped_at": "2026-12-12T21:13:44Z"
-  },
-  {
     "id": "2c0288989f5c8e",
     "title": "BSides Algiers 2026",
     "platform": "CTFtime",
@@ -50,7 +11,7 @@
     "prize_raw": "Prizes will be announced soon.",
     "start_date": "2026-12-17T19:00:00Z",
     "end_date": "2026-12-19T07:00:00Z",
-    "days_remaining": 6,
+    "days_remaining": 5,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -67,7 +28,7 @@
     "organizer": "sarrus",
     "difficulty": "Intermediate",
     "kyc_required": null,
-    "participants_count": 89,
+    "participants_count": 110,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -75,7 +36,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-12T21:13:44Z"
+    "scraped_at": "2026-12-13T20:34:39Z"
   },
   {
     "id": "20afc15eee919b",
@@ -83,13 +44,13 @@
     "platform": "CTFtime",
     "source": "ctftime",
     "url": "https://ctftime.org/event/3472/",
-    "prize": "Prizes (see page)",
-    "prize_usd": 0.0,
+    "prize": "$625",
+    "prize_usd": 625.0,
     "prize_currency": "USD",
-    "prize_raw": "The prize pool for BackdoorCTF 2026 will be announced soon.\r\n\r\nStay tuned for the complete prize details and special awards!",
+    "prize_raw": "Open (LLM-Assisted) Division:\r\n\r\n• 1st: $625 Cash + 1× IDA Pro Expert-4 License + 1× Binary Ninja License + 1× Netlas Business Voucher (6 months) + 1× Campfire Security Unlimited Access (1 year) + 1× TryHackMe (1 year) + 1× Knight Squad Academy kWAPTA Exam Voucher.\r\n• 2nd: $375 Cash + 1× IDA Pro Expert-4 License + 1× Binary Ninja License + 1× Netlas Business Voucher (6 months) + 1× Campfire Security Unlimited Access (1 year) + 1× TryHackMe (6 months) + 1× Knight Squad Academy kWAPTA Exam Voucher.\r\n• 3rd: $250 Cash + 1× Binary Ninja License + 1× Netlas Business Voucher (6 months) + 1× TryHackMe (1 year) + 1× Knight Squad Academy kMAPTA Exam Voucher + 1× Altered Security CRTP Voucher.\r\n• 4th: 1× TryHackMe (6 months) + 1× Knight Squad Academy kMAPTA Exam Voucher.\r\n• 5th: 1× TryHackMe (3 months) + 1× Knight Squad Academy kMAPTA Exam Voucher.\r\n• 6th: 1× TryHackMe (3 months) + 1× Knight Squad Academy kMAPTA Exam Voucher.\r\n\r\nHuman-Led (Low-LLM Usage) Division:\r\n\r\n• 1st: $500 Cash + 1× IDA Pro Expert-4 License + 1× Netlas Business Voucher (6 months) + 1× TryHackMe (1 year) + 1× WKL Academy Certification (6 months) + 1× Campfire Security Unlimited Access (1 year) + 1× Knight Squad Academy kAIPTA Exam Voucher.\r\n• 2nd: $300 Cash + 1× IDA Pro Expert-4 License + 1× Netlas Business Voucher (6 months) + 1× TryHackMe (1 year) + 1× WKL Academy Certification (6 months) + 1× Campfire Security Unlimited Access (1 year) + 1× Knight Squad Academy kWAPTA Exam Voucher.\r\n• 3rd: $200 Cash + 1× IDA Pro Expert-4 License + 1× WKL Academy Certification (6 months) + 1× Campfire Security Unlimited Access (1 year) + 1× TryHackMe (6 months) + 1× Knight Squad Academy kMAPTA Exam Voucher.\r\n• 4th: 1× TryHackMe (6 months) + 1× Knight Squad Academy kMAPTA Exam Voucher.\r\n• 5th: 1× TryHackMe (3 months) + 1× Knight Squad Academy kMAPTA Exam Voucher.\r\n• 6th: 1× TryHackMe (3 months) + 1× Knight Squad Academy kMAPTA Exam Voucher.\r\n\r\nAdditional Human-Led Division Prizes, sponsored by <a href=\"https://dfsec.com/\">Dataflow Security</a>:\r\n\r\n• Pwn: $125 Cash for the first team to successfully solve all challenges in the Pwn category.\r\n• Rev: $125 Cash for the first team to successfully solve all challenges in the Rev category.",
     "start_date": "2026-12-19T12:00:00Z",
     "end_date": "2026-12-20T12:00:00Z",
-    "days_remaining": 7,
+    "days_remaining": 6,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -102,11 +63,11 @@
       "ctftime",
       "jeopardy"
     ],
-    "description": "BackdoorCTF is the flagship event of InfoSecIITR. Categories will include Pwn, Rev, Web, Crypto, Forensics, Misc Discord invite for the competition is https://discord.gg/chHtsSTQ2 Supported by our Sponsors: Diamond Sponsor: - Exabite (https://exabite.ai/) Platinum Sponsors: - Hex-Rays (https://hex-rays.com/) - Dataflow Security (https://dfsec.com/) - Netlas (https://netlas.io/) - TryHackMe (https://tryhackme.com/) -…",
+    "description": "BackdoorCTF is the flagship event of InfoSecIITR. Categories will include Pwn, Rev, Web, Crypto, Forensics, Misc Discord invite for the competition is https://discord.gg/TFJRFCuE83 Supported by our Sponsors: Diamond Sponsor: - Exabite (https://exabite.ai/) Platinum Sponsors: - Hex-Rays (https://hex-rays.com/) - Dataflow Security (https://dfsec.com/) - Netlas (https://netlas.io/) - TryHackMe (https://tryhackme.com/) …",
     "organizer": "InfoSecIITR",
     "difficulty": "Advanced",
     "kyc_required": null,
-    "participants_count": 115,
+    "participants_count": 130,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -114,7 +75,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-12T21:13:44Z"
+    "scraped_at": "2026-12-13T20:34:39Z"
   },
   {
     "id": "28eaf5d557290c",
@@ -122,13 +83,13 @@
     "platform": "CTFtime",
     "source": "ctftime",
     "url": "https://ctftime.org/event/3429/",
-    "prize": "CASH PRIZE POOL TBA",
+    "prize": "MORE PRIZE POOL TBA",
     "prize_usd": 0.0,
     "prize_currency": "USD",
-    "prize_raw": "CASH PRIZE POOL TBA\r\n\r\n1st place - 5x .xyz domains\r\n2nd place - 4x .xyz domains\r\n3rd place - 3x .xyz domains\r\n4th place - 2x .xyz domains\r\n5th place - 1x .xyz domain\r\nMassive thanks to gen.xyz for sponsoring us!!\r\n\r\nMore prizes TBD as we reach out to other sponsors!",
+    "prize_raw": "MORE PRIZE POOL TBA\r\n\r\nCONFIRMED PRIZE POOL: 45 PRIZES AND COUNTING!\r\n\r\n1st Place\r\n• 5× .xyz domains\r\n• 2× 12-month SkillBit subscriptions\r\n• 3× 12-month Campfire Security Hacker Club licenses\r\n• 1× Knight Squad Academy kMAPTA exam voucher\r\n• 1× Knight Squad Academy kWAPTA exam voucher\r\n• 1× White Knight Labs on-demand certification course of the winner's choice, including an exam voucher\r\n\r\n2nd Place\r\n• 4× .xyz domains\r\n• 2× 9-month SkillBit subscriptions\r\n• 3× 12-month Campfire Security Hacker Club licenses\r\n• 1× Knight Squad Academy kMAPTA exam voucher\r\n• 2× 6-month White Knight Labs Academy Access Passes\r\n\r\n3rd Place\r\n• 3× .xyz domains\r\n• 2× 6-month SkillBit subscriptions\r\n• 2× 12-month Campfire Security Hacker Club licenses\r\n• 1× Knight Squad Academy kWAPTA exam voucher\r\n• 1× 6-month White Knight Labs Academy Access Pass\r\n\r\n4th Place\r\n• 2× .xyz domains\r\n• 2× 3-month SkillBit subscriptions\r\n• 1× 12-month Campfire Security Hacker Club license\r\n• 1× Knight Squad Academy kMAPTA exam voucher\r\n\r\n5th Place\r\n• 1× .xyz domain\r\n• 2× 1-month SkillBit subscriptions\r\n• 1× 12-month Campfire Security Hacker Club license\r\n• 1× Knight Squad Academy kWAPTA exam voucher\r\n\r\nACHIEVEMENT CERTIFICATES\r\n\r\n• Top 10: Top 10 Achievement Certificate\r\n• Top 50: Top 50 Achievement Certificate\r\n\r\nPRIZE RESTRICTIONS\r\n\r\nCampfire Security licenses are available to participants aged 15 or older, excluding participants from Russia, Belarus, North Korea, and Iran. Vouchers must be redeemed within 30 days of the competition ending and cannot be exchanged for cash.\r\n\r\nKnight Squad Academy exam vouchers are valid for two months. Additional eligibility and redemption requirements are pending confirmation.\r\n\r\nWhite Knight Labs prizes are available to participants aged 18 or older. Prizes are non-transferable once redeemed, certification course selection is subject to availability, and standard training terms and conditions apply.\r\n\r\nSPONSORS\r\n\r\nA massive thank you to gen.xyz, mattas.net, SkillBit, Campfire Security, Knight Squad Academy, and White Knight Labs for sponsoring idktheCTF and supporting the cybersecurity community!\r\n\r\nMore prizes TBD as we continue reaching out to additional sponsors. Stay tuned!",
     "start_date": "2026-12-26T01:00:00Z",
     "end_date": "2026-12-28T04:59:59Z",
-    "days_remaining": 15,
+    "days_remaining": 14,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -145,7 +106,7 @@
     "organizer": "idktheflag",
     "difficulty": "Beginner",
     "kyc_required": null,
-    "participants_count": 38,
+    "participants_count": 45,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -153,7 +114,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-12T21:13:44Z"
+    "scraped_at": "2026-12-13T20:34:39Z"
   },
   {
     "id": "450ec48972b333",
@@ -167,7 +128,7 @@
     "prize_raw": ".:: TBA ::.",
     "start_date": "2026-12-27T14:00:00Z",
     "end_date": "2026-12-28T14:00:00Z",
-    "days_remaining": 15,
+    "days_remaining": 14,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -192,7 +153,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-12T21:13:44Z"
+    "scraped_at": "2026-12-13T20:34:39Z"
   },
   {
     "id": "97701d8050c328",
@@ -206,7 +167,7 @@
     "prize_raw": "TBD",
     "start_date": "2026-12-27T20:00:00Z",
     "end_date": "2026-12-29T20:00:00Z",
-    "days_remaining": 16,
+    "days_remaining": 15,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -223,7 +184,7 @@
     "organizer": "pothloe cft",
     "difficulty": "Beginner",
     "kyc_required": null,
-    "participants_count": 15,
+    "participants_count": 18,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -231,7 +192,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-12T21:13:44Z"
+    "scraped_at": "2026-12-13T20:34:39Z"
   },
   {
     "id": "4dfdaa1355a20a",
@@ -245,7 +206,7 @@
     "prize_raw": "Sponsors:::::\r\n\r\nInfrastructure: Google Cloud • AlexHost • ntop • Simafri • SmartNet Group • Cloudzy • ColombiaHosting • Kilawatt Cloud • MicroDC.ai • PipeOps • Unihost • VMHeaven\r\n\r\nDiamond: Microsoft • INE • Replit • The XSS Rat • Mile2 • n8n • Agentboxd • Dahono • Netra Runtime • XYZ Registry • Sigreturn Labs • Hack The Box • OffSec • PortSwigger\r\n\r\nGold: Antisyphon Training • SEKTOR7 Institute • Exegol • Netlas • Vulners • CTI Academy • ThinkCyber Group • O-Range Cybersecurity • Crypto Forensic Technology • Xploit Academy • RxCloud CyberLab • GiveMyCertificate • White Knight Labs • Arsenal Recon • Wingware • HackTheKnowledge • Campfire Security • Hopper Disassembler • VisioForge • PlayCISO • CTFROOM • Whitespots • CertLabz • Maximo AI • BlackPerl DFIR • CertiGhost Academy • Ilaria • InfoSec4TC • Amnezia VPN • Caido • CINPAA • GASQ • GetBlock • Hanzo AI • ILFAL • Mindtech Alliance • OpenDefenders Technologies • Ping Identity • Top Billing • CertiProf • CyberSecure Academy / HackMeFirst • CYRIN • CySec Academy • EC-Council • EEVSEC CyberRange • EXIN • HackFury • Hackinetix Academy • Hex-Rays • inference.sh • Marblism • MeasureUp • Retell AI • Sixpon Akademi • SWL Global Cyber Security Academy • TheXero • WhoisXML API • Grafana Labs\r\n\r\nSilver: Altered Security • HackerDNA • CyberHELP Asia • CyberHX • Aklera • BlueTeam Academy • Scrimba • Paraben • 010 Editor • Qualflare • Vorant • Jsmon Security • XHack AI • IteraCompute • OpenOSINT • ROCK KOREA • NakodaX • BlockReq • TrustStack Academy • Redproof • Erkab Skills • MyCyberWay • VoxiHost • CoralBricks • Veltrix IT Solutions • Netanix Lab • CertiGRC • Uptimely • GuardianX • KS DB Merge Tools • Academia de Ciberseguridad México • Advanced Installer • Banana Pi • Belkasoft • Blockchain Council • Browserbase • DFRobot • EasyEDA / JLCPCB • Evolution5 • LetsBot • Penetrify • Software Verify • TraceBash • True Masters • Hackviser • Pioneers • Rapid Risk Radar • CyberMindSpace • Cyberwave.network • CYBRIXEN • DBeaver • Defcraft LLC • Dursikshya • Entrim • EVRIZ • HackHalt • HCL Studio • INCRIS • Krafo Systems • Lampyre / SNTT • PDFluent • ReyanLabs • Sec-Llama • SYLink Technologie • Toolartisan • Trinity Technology • TrusterLabs • Wiro AI • Dodo Payments\r\n\r\nMedia Partner: Team Cymru\r\n\r\nCommunity & Technical Partners: Airintha • DS Tech Namibia • Kebra • SecurityBoat • CyberDune • CraftedSignal • MCS Cyber Academy • Praksha • Covert Security • PCYBOX • Rechazo AI • Flaem / VulCode • Cyber Security Agency of Singapore • Cyber Threat Intelligence LATAM • Instituto Superior de Inteligencia • ITSA Rwanda • Nazli Tech School • NCSE Network • UNbreakable Romania • Zulfah Academy • XSec Solutions",
     "start_date": "2026-12-29T12:00:00Z",
     "end_date": "2026-12-31T12:00:00Z",
-    "days_remaining": 18,
+    "days_remaining": 17,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -262,7 +223,7 @@
     "organizer": "OxV01D",
     "difficulty": "Beginner",
     "kyc_required": null,
-    "participants_count": 40,
+    "participants_count": 42,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -270,6 +231,45 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-12T21:13:44Z"
+    "scraped_at": "2026-12-13T20:34:39Z"
+  },
+  {
+    "id": "fbbe4168029890",
+    "title": "GaianSpace Perihelion CTF 2027",
+    "platform": "CTFtime",
+    "source": "ctftime",
+    "url": "https://ctftime.org/event/3492/",
+    "prize": "Prizes (see page)",
+    "prize_usd": 0.0,
+    "prize_currency": "USD",
+    "prize_raw": "The top three teams and the best write-up will receive the following prizes:\r\n1st Place: 40,000 SATS\r\n2nd Place: 30,000 SATS\r\n3rd Place: 25,000 SATS\r\n\r\nBest Write-Up: 25,000 SATS (awarded to the team with the most detailed and insightful post-event write-up, as judged by GaianSpace)",
+    "start_date": "2027-01-02T18:00:00Z",
+    "end_date": "2027-01-03T18:00:00Z",
+    "days_remaining": 20,
+    "status": "upcoming",
+    "challenge_type": "ctf",
+    "category": "Cryptography & CTF",
+    "ecosystem": "Multi-chain / General",
+    "languages": [
+      "Python"
+    ],
+    "tags": [
+      "cryptography",
+      "ctftime",
+      "jeopardy"
+    ],
+    "description": "GaianSpace CTF, hosted by GaianSpace! Challenges to secure ground and space systems through Web, Pwn, Forensics, Reverse, Network, Crypto and more. Varied difficulties ensure fun for all skill levels. Hack the cosmos with us! Location: Online Event format: Jeopardy Event start datetime: 2027.01.02 6:00pm (UTC) Event finish datetime: 2027.01.03 6:00pm (UTC) Duration: 24 hours Prizes: 1st Place, 2nd Place, 3rd Place, …",
+    "organizer": "GaianSpace",
+    "difficulty": "Intermediate",
+    "kyc_required": null,
+    "participants_count": 6,
+    "findings_count": null,
+    "repo_url": null,
+    "logo_url": null,
+    "first_seen_at": null,
+    "is_new": false,
+    "prize_delta_usd": 0.0,
+    "days_shift": 0,
+    "scraped_at": "2026-12-13T20:34:39Z"
   }
 ]

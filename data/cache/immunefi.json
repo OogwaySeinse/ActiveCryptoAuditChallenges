@@ -528,8 +528,8 @@
         ],
         "programType": [
           "Smart Contract",
-          "Blockchain/DLT",
-          "Websites and Applications"
+          "Websites and Applications",
+          "Blockchain/DLT"
         ],
         "projectType": [
           "Defi",
@@ -3444,7 +3444,8 @@
           "KYC Required",
           "Paid Submissions",
           "PoC Required",
-          "Primacy of Impact"
+          "Primacy of Impact",
+          "Premium Program"
         ],
         "featured": [
           "Launched Recently",
@@ -4833,8 +4834,7 @@
           "Premium Program"
         ],
         "featured": [
-          "Launched Recently",
-          "Paid Recently"
+          "Launched Recently"
         ]
       },
       "url": "/bug-bounty/aleo/information/",

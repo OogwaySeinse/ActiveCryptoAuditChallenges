@@ -1229,7 +1229,7 @@
     "initial_end_date": "2026-12-31T12:00:00Z",
     "initial_prize_usd": 0.0,
     "last_end_date": "2026-12-31T12:00:00Z",
-    "last_prize_usd": 0.0,
+    "last_prize_usd": 14052.58,
     "last_seen_at": "2026-12-16",
     "platform": "CTFtime",
     "title": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS"
@@ -1285,6 +1285,19 @@
     "last_seen_at": "2026-12-06",
     "platform": "CTFtime",
     "title": "Human vs Machine 01"
+  },
+  "https://ctftime.org/event/3543": {
+    "bootstrap": false,
+    "challenge_type": "ctf",
+    "first_seen_at": "2026-12-16",
+    "id": "1e2148fdc07d73",
+    "initial_end_date": "2026-12-20T16:30:00Z",
+    "initial_prize_usd": 0.0,
+    "last_end_date": "2026-12-20T16:30:00Z",
+    "last_prize_usd": 0.0,
+    "last_seen_at": "2026-12-16",
+    "platform": "CTFtime",
+    "title": "Sherlock'd CTF 2026 Qualifiers"
   },
   "https://dakar-bitcoin-hack-2026.devpost.com/": {
     "bootstrap": false,
@@ -2451,7 +2464,7 @@
     "initial_end_date": null,
     "initial_prize_usd": 250000.0,
     "last_end_date": null,
-    "last_prize_usd": 250000.0,
+    "last_prize_usd": 50000.0,
     "last_seen_at": "2026-12-16",
     "platform": "Immunefi",
     "title": "Kelp DAO Bug Bounty"

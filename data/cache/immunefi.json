@@ -2203,38 +2203,6 @@
       "pausedAt": null
     },
     {
-      "slug": "kelp-dao",
-      "project": "Kelp DAO",
-      "maxBounty": 250000,
-      "launchDate": "2024-08-02T00:00:00.000Z",
-      "kyc": true,
-      "tags": {
-        "language": null,
-        "ecosystem": null,
-        "productType": [
-          "Liquid Restaking"
-        ],
-        "programType": [
-          "Smart Contract",
-          "Websites and Applications"
-        ],
-        "projectType": [
-          "Defi"
-        ],
-        "general": [
-          "Immunefi Standard",
-          "KYC Required",
-          "Arbitration",
-          "PoC Required"
-        ],
-        "featured": [
-          "Launched Recently"
-        ]
-      },
-      "url": "/bug-bounty/kelp-dao/information/",
-      "pausedAt": null
-    },
-    {
       "slug": "avail",
       "project": "Avail",
       "maxBounty": 250000,
@@ -3624,7 +3592,8 @@
           "Immunefi Standard",
           "KYC Required",
           "Paid Submissions",
-          "PoC Required"
+          "PoC Required",
+          "Premium Program"
         ],
         "featured": [
           "Launched Recently",
@@ -4235,6 +4204,39 @@
         ]
       },
       "url": "/bug-bounty/twyne/information/",
+      "pausedAt": null
+    },
+    {
+      "slug": "kelp-dao",
+      "project": "Kelp DAO",
+      "maxBounty": 50000,
+      "launchDate": "2024-08-02T00:00:00.000Z",
+      "kyc": true,
+      "tags": {
+        "language": [],
+        "ecosystem": [],
+        "productType": [
+          "Liquid Restaking"
+        ],
+        "programType": [
+          "Smart Contract",
+          "Websites and Applications"
+        ],
+        "projectType": [
+          "Defi"
+        ],
+        "general": [
+          "Immunefi Standard",
+          "KYC Required",
+          "Arbitration",
+          "Paid Submissions",
+          "PoC Required"
+        ],
+        "featured": [
+          "Launched Recently"
+        ]
+      },
+      "url": "/bug-bounty/kelp-dao/information/",
       "pausedAt": null
     },
     {
@@ -5010,8 +5012,7 @@
           "PoC Required"
         ],
         "featured": [
-          "Launched Recently",
-          "Paid Recently"
+          "Launched Recently"
         ]
       },
       "url": "/bug-bounty/zerion/information/",

@@ -223,8 +223,7 @@
           "Primacy of Impact"
         ],
         "featured": [
-          "Launched Recently",
-          "Paid Recently"
+          "Launched Recently"
         ]
       },
       "url": "/bug-bounty/stargate/information/",
@@ -5738,48 +5737,6 @@
         ]
       },
       "url": "/bug-bounty/mtpelerin/information/",
-      "pausedAt": null
-    },
-    {
-      "slug": "bobanetwork",
-      "project": "Boba Network",
-      "maxBounty": 3000,
-      "launchDate": "2023-01-13T21:00:00.000Z",
-      "kyc": true,
-      "tags": {
-        "language": [
-          "Go",
-          "JavaScript",
-          "Solidity"
-        ],
-        "ecosystem": [
-          "Avalanche",
-          "BSC",
-          "ETH"
-        ],
-        "productType": [
-          "Bridge",
-          "L2",
-          "Staking"
-        ],
-        "programType": [
-          "Websites and Applications"
-        ],
-        "projectType": [
-          "Blockchain",
-          "Defi"
-        ],
-        "general": [
-          "Immunefi Standard",
-          "KYC Required",
-          "Paid Submissions",
-          "PoC Required"
-        ],
-        "featured": [
-          "Launched Recently"
-        ]
-      },
-      "url": "/bug-bounty/bobanetwork/information/",
       "pausedAt": null
     },
     {

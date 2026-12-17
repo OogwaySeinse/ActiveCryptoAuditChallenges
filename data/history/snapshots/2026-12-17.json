@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-17",
+  "total_active": 191,
+  "by_type": {
+    "bug_bounty": 167,
+    "audit_contest": 2,
+    "hackathon": 6,
+    "ctf": 8,
+    "practice": 8
+  },
+  "contest_prize_usd": 73928.98,
+  "new_count": 1,
+  "prize_changes": 0,
+  "deadline_changes": 0
+}

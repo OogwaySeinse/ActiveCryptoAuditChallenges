@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "generated_at": "2026-12-17T12:01:57Z",
-    "total_active": 191,
-    "contest_prize_usd": 73928.98,
+    "generated_at": "2026-12-18T11:44:17Z",
+    "total_active": 192,
+    "contest_prize_usd": 101686.69,
     "max_bounty_usd": 15500000.0,
-    "bounty_pool_usd": 138210597.0,
-    "ending_soon_count": 2,
+    "bounty_pool_usd": 138410597.0,
+    "ending_soon_count": 3,
     "platforms_count": 13,
     "by_type": {
       "bug_bounty": 167,
-      "ctf": 8,
+      "ctf": 9,
       "practice": 8,
       "hackathon": 6,
       "audit_contest": 2
@@ -17,7 +17,7 @@
     "platforms": {
       "Immunefi": 132,
       "Cantina": 37,
-      "CTFtime": 8,
+      "CTFtime": 9,
       "ETHGlobal": 4,
       "Devpost": 2,
       "CryptoHack": 1,
@@ -30,14 +30,14 @@
       "Cryptopals": 1
     },
     "categories": {
-      "DeFi (General)": 46,
+      "DeFi (General)": 45,
       "Staking & Restaking": 33,
-      "Bridges & Cross-chain": 22,
+      "Bridges & Cross-chain": 23,
       "Lending & Credit": 19,
       "L1 / L2 Infrastructure": 17,
       "Stablecoins & RWA": 12,
       "DEX & AMM": 11,
-      "Cryptography & CTF": 8,
+      "Cryptography & CTF": 9,
       "Web3 Building (General)": 5,
       "ZK & Cryptography": 4,
       "Perps & Derivatives": 3,
@@ -49,36 +49,21 @@
       "NFTs, Gaming & Social": 1
     },
     "ecosystems": {
-      "EVM": 154,
-      "Solana": 16,
-      "Multi-chain / General": 12,
+      "EVM": 153,
+      "Solana": 17,
+      "Multi-chain / General": 13,
       "Cosmos": 4,
       "Bitcoin": 3,
       "Hyperliquid": 1,
       "Polkadot / Substrate": 1
     },
     "history": {
-      "new_challenges": 1,
-      "prize_changes": 0,
+      "new_challenges": 3,
+      "prize_changes": 1,
       "deadline_changes": 0,
-      "tracked_total": 265
+      "tracked_total": 267
     },
     "trend": [
-      {
-        "date": "2026-10-17",
-        "total_active": 211,
-        "by_type": {
-          "audit_contest": 1,
-          "bug_bounty": 188,
-          "hackathon": 3,
-          "ctf": 11,
-          "practice": 8
-        },
-        "contest_prize_usd": 214857.71,
-        "new_count": 0,
-        "prize_changes": 0,
-        "deadline_changes": 0
-      },
       {
         "date": "2026-10-18",
         "total_active": 213,
@@ -956,6 +941,21 @@
         "new_count": 1,
         "prize_changes": 0,
         "deadline_changes": 0
+      },
+      {
+        "date": "2026-12-18",
+        "total_active": 192,
+        "by_type": {
+          "bug_bounty": 167,
+          "audit_contest": 2,
+          "hackathon": 6,
+          "ctf": 9,
+          "practice": 8
+        },
+        "contest_prize_usd": 101686.69,
+        "new_count": 3,
+        "prize_changes": 1,
+        "deadline_changes": 0
       }
     ],
     "sources": [
@@ -963,65 +963,65 @@
         "name": "code4rena",
         "status": "ok",
         "count": 0,
-        "duration_ms": 655,
+        "duration_ms": 2879,
         "error": "No live challenges right now",
-        "updated_at": "2026-12-17T12:01:57Z"
+        "updated_at": "2026-12-18T11:44:17Z"
       },
       {
         "name": "sherlock",
         "status": "ok",
         "count": 0,
-        "duration_ms": 14416,
+        "duration_ms": 13287,
         "error": "No live challenges right now",
-        "updated_at": "2026-12-17T12:01:57Z"
+        "updated_at": "2026-12-18T11:44:17Z"
       },
       {
         "name": "cantina",
         "status": "ok",
         "count": 38,
-        "duration_ms": 1004,
+        "duration_ms": 1157,
         "error": null,
-        "updated_at": "2026-12-17T12:01:57Z"
+        "updated_at": "2026-12-18T11:44:17Z"
       },
       {
         "name": "codehawks",
         "status": "ok",
         "count": 0,
-        "duration_ms": 3978,
+        "duration_ms": 3985,
         "error": "No live challenges right now",
-        "updated_at": "2026-12-17T12:01:57Z"
+        "updated_at": "2026-12-18T11:44:17Z"
       },
       {
         "name": "immunefi",
         "status": "ok",
         "count": 137,
-        "duration_ms": 1093,
+        "duration_ms": 1094,
         "error": null,
-        "updated_at": "2026-12-17T12:01:57Z"
+        "updated_at": "2026-12-18T11:44:17Z"
       },
       {
         "name": "ethglobal",
         "status": "ok",
         "count": 4,
-        "duration_ms": 2353,
+        "duration_ms": 1785,
         "error": null,
-        "updated_at": "2026-12-17T12:01:57Z"
+        "updated_at": "2026-12-18T11:44:17Z"
       },
       {
         "name": "devpost",
         "status": "ok",
         "count": 2,
-        "duration_ms": 427,
+        "duration_ms": 415,
         "error": null,
-        "updated_at": "2026-12-17T12:01:57Z"
+        "updated_at": "2026-12-18T11:44:17Z"
       },
       {
         "name": "ctftime",
         "status": "ok",
-        "count": 8,
-        "duration_ms": 803,
+        "count": 9,
+        "duration_ms": 670,
         "error": null,
-        "updated_at": "2026-12-17T12:01:57Z"
+        "updated_at": "2026-12-18T11:44:17Z"
       },
       {
         "name": "curated",
@@ -1029,7 +1029,7 @@
         "count": 8,
         "duration_ms": 0,
         "error": null,
-        "updated_at": "2026-12-17T12:01:58Z"
+        "updated_at": "2026-12-18T11:44:18Z"
       }
     ]
   },
@@ -1046,7 +1046,7 @@
       "prize_raw": "25000.0",
       "start_date": "2026-12-08T10:00:00Z",
       "end_date": "2026-12-20T23:00:00Z",
-      "days_remaining": 3,
+      "days_remaining": 2,
       "status": "ending_soon",
       "challenge_type": "audit_contest",
       "category": "Bridges & Cross-chain",
@@ -1070,7 +1070,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "21adb5ed726eec",
@@ -1084,7 +1084,7 @@
       "prize_raw": "21000.0",
       "start_date": "2026-12-07T10:00:00Z",
       "end_date": "2026-12-20T23:00:00Z",
-      "days_remaining": 3,
+      "days_remaining": 2,
       "status": "ending_soon",
       "challenge_type": "audit_contest",
       "category": "L1 / L2 Infrastructure",
@@ -1109,7 +1109,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "2c0288989f5c8e",
@@ -1123,8 +1123,8 @@
       "prize_raw": "Prizes (exclusive for onsite players)\r\n\r\n1st place :\r\n\r\n    5x physical prizes\r\n    3x pro labs hack the box\r\n    1x Certified Red Team Professional (CRTP) Voucher by Altered Security\r\n    1x Certified Crimeware Defender (CCWD) Voucher by Hack Defender Academy\r\n\r\n\r\n2nd place :\r\n\r\n    5x physical prizes\r\n    4x pro labs hack the box\r\n    1x Certified Azure Red Team Professional (CRTP) Voucher by Altered Security\r\n\r\n\r\n3rd place :\r\n\r\n    5x physical prizes\r\n    5x pro labs\r\n\r\n\r\n\r\nWrite-up Prize (3 winners):\r\n\r\n    3x pro labs hack the box",
       "start_date": "2026-12-17T19:00:00Z",
       "end_date": "2026-12-19T07:00:00Z",
-      "days_remaining": 1,
-      "status": "upcoming",
+      "days_remaining": 0,
+      "status": "ending_soon",
       "challenge_type": "ctf",
       "category": "Cryptography & CTF",
       "ecosystem": "Multi-chain / General",
@@ -1140,7 +1140,7 @@
       "organizer": "sarrus",
       "difficulty": "Intermediate",
       "kyc_required": null,
-      "participants_count": 209,
+      "participants_count": 227,
       "findings_count": null,
       "repo_url": null,
       "logo_url": null,
@@ -1148,7 +1148,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "20afc15eee919b",
@@ -1179,7 +1179,7 @@
       "organizer": "InfoSecIITR",
       "difficulty": "Advanced",
       "kyc_required": null,
-      "participants_count": 196,
+      "participants_count": 220,
       "findings_count": null,
       "repo_url": null,
       "logo_url": null,
@@ -1187,7 +1187,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "1e2148fdc07d73",
@@ -1195,13 +1195,13 @@
       "platform": "CTFtime",
       "source": "ctftime",
       "url": "https://ctftime.org/event/3543/",
-      "prize": "Will be announced soon™",
-      "prize_usd": 0.0,
-      "prize_currency": "USD",
-      "prize_raw": "Will be announced soon™",
+      "prize": "15,000 INR",
+      "prize_usd": 157.71,
+      "prize_currency": "INR",
+      "prize_raw": "₹15,000 prize pool, with more rewards up for grabs!",
       "start_date": "2026-12-20T04:30:00Z",
       "end_date": "2026-12-20T16:30:00Z",
-      "days_remaining": 3,
+      "days_remaining": 2,
       "status": "upcoming",
       "challenge_type": "ctf",
       "category": "Cryptography & CTF",
@@ -1218,7 +1218,7 @@
       "organizer": "GDG RVCE",
       "difficulty": "Beginner",
       "kyc_required": null,
-      "participants_count": 8,
+      "participants_count": 10,
       "findings_count": null,
       "repo_url": null,
       "logo_url": null,
@@ -1226,7 +1226,7 @@
       "is_new": true,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "28eaf5d557290c",
@@ -1234,13 +1234,13 @@
       "platform": "CTFtime",
       "source": "ctftime",
       "url": "https://ctftime.org/event/3429/",
-      "prize": "$12K",
-      "prize_usd": 12200.0,
+      "prize": "$40K",
+      "prize_usd": 39800.0,
       "prize_currency": "USD",
-      "prize_raw": "\r\n# MORE PRIZES TBA\r\n\r\n## CONFIRMED PRIZE POOL: OVER $12,200 IN ESTIMATED RETAIL VALUE!\r\n\r\n**1st Place**\r\n\r\n- 5× .xyz domains\r\n- 2× 12-month SkillBit subscriptions\r\n- 3× 12-month Campfire Security Hacker Club licenses\r\n- 1× Knight Squad Academy kMAPTA exam voucher\r\n- 1× Knight Squad Academy kWAPTA exam voucher\r\n- 5× No Starch Press cybersecurity ebook bundles\r\n- 2× 12-month Scrimba Pro subscriptions\r\n- 1× 010 Editor Home/Academic license with 3 years of updates\r\n- 1× White Knight Labs on-demand course + exam voucher (18+)\r\n\r\n**2nd Place**\r\n\r\n- 4× .xyz domains\r\n- 2× 9-month SkillBit subscriptions\r\n- 3× 12-month Campfire Security Hacker Club licenses\r\n- 1× Knight Squad Academy kMAPTA exam voucher\r\n- 3× No Starch Press cybersecurity ebook bundles\r\n- 2× 12-month Scrimba Pro subscriptions\r\n- 1× 010 Editor Home/Academic license with 3 years of updates\r\n- 2× 6-month White Knight Labs Academy Access Passes (18+)\r\n\r\n**3rd Place**\r\n\r\n- 3× .xyz domains\r\n- 2× 6-month SkillBit subscriptions\r\n- 2× 12-month Campfire Security Hacker Club licenses\r\n- 1× Knight Squad Academy kWAPTA exam voucher\r\n- 2× No Starch Press cybersecurity ebook bundles\r\n- 2× 12-month Scrimba Pro subscriptions\r\n- 1× 010 Editor Home/Academic license with 3 years of updates\r\n- 1× 6-month White Knight Labs Academy Access Pass (18+)\r\n\r\n**4th Place**\r\n\r\n- 2× .xyz domains\r\n- 2× 3-month SkillBit subscriptions\r\n- 1× 12-month Campfire Security Hacker Club license\r\n- 1× Knight Squad Academy kMAPTA exam voucher\r\n- 2× 12-month Scrimba Pro subscriptions\r\n\r\n**5th Place**\r\n\r\n- 1× .xyz domain\r\n- 2× 1-month SkillBit subscriptions\r\n- 1× 12-month Campfire Security Hacker Club license\r\n- 1× Knight Squad Academy kWAPTA exam voucher\r\n- 2× 12-month Scrimba Pro subscriptions\r\n\r\n## CERTIFICATES\r\n\r\n- Top 10 Team Certificates\r\n- Top 50 Team Certificates\r\n\r\n## PRIZE CONDITIONS\r\n\r\nAll prizes are subject to the respective sponsors' eligibility requirements, redemption deadlines, geographical restrictions, and terms of service.\r\n\r\nPrize valuations represent estimated retail equivalents and are not cash awards.\r\n\r\n**Additional prizes and sponsorships will be announced as they are confirmed.**\r\n",
+      "prize_raw": "OVER $39,800 IN ESTIMATED EQUIVALENT PRIZE VALUE!\r\n\r\n1st Place:\r\n\r\n* 5× .xyz domains\r\n* 2× 12-month SkillBit subscriptions\r\n* 3× 12-month Campfire Security Hacker Club licenses\r\n* 1× kMAPTA exam voucher\r\n* 1× kWAPTA exam voucher\r\n* 5× No Starch Press ebook bundles\r\n* 2× 12-month Scrimba Pro subscriptions\r\n* 1× 010 Editor Home/Academic license (3 years of updates)\r\n* 1× White Knight Labs on-demand course + exam voucher (18+)\r\n* 2× 12-month Vulners Research Licenses\r\n\r\n2nd Place:\r\n\r\n* 4× .xyz domains\r\n* 2× 9-month SkillBit subscriptions\r\n* 3× 12-month Campfire Security Hacker Club licenses\r\n* 1× kMAPTA exam voucher\r\n* 3× No Starch Press ebook bundles\r\n* 2× 12-month Scrimba Pro subscriptions\r\n* 1× 010 Editor Home/Academic license (3 years of updates)\r\n* 2× 6-month White Knight Labs Academy Access Passes (18+)\r\n* 2× 6-month Vulners Research Licenses\r\n\r\n3rd Place:\r\n\r\n* 3× .xyz domains\r\n* 2× 6-month SkillBit subscriptions\r\n* 2× 12-month Campfire Security Hacker Club licenses\r\n* 1× kWAPTA exam voucher\r\n* 2× No Starch Press ebook bundles\r\n* 2× 12-month Scrimba Pro subscriptions\r\n* 1× 010 Editor Home/Academic license (3 years of updates)\r\n* 1× 6-month White Knight Labs Academy Access Pass (18+)\r\n* 2× 3-month Vulners Research Licenses\r\n\r\n4th Place:\r\n\r\n* 2× .xyz domains\r\n* 2× 3-month SkillBit subscriptions\r\n* 1× 12-month Campfire Security Hacker Club license\r\n* 1× kMAPTA exam voucher\r\n* 2× 12-month Scrimba Pro subscriptions\r\n* 2× 1-month Vulners Research Licenses\r\n\r\n5th Place:\r\n\r\n* 1× .xyz domain\r\n* 2× 1-month SkillBit subscriptions\r\n* 1× 12-month Campfire Security Hacker Club license\r\n* 1× kWAPTA exam voucher\r\n* 2× 12-month Scrimba Pro subscriptions\r\n* 2× 1-month Vulners Research Licenses\r\n\r\nCertificates:\r\n\r\n* Top 10 teams\r\n* Top 50 teams\r\n\r\n78 confirmed individual prizes, with additional prizes TBA!\r\n\r\nSponsor-specific eligibility, geographical and redemption restrictions apply. Prize values are estimated using retail prices and comparable commercial offerings, not cash prizes.\r\n\r\nFull details: https://ctf.idktheflag.sh/prizes/",
       "start_date": "2026-12-26T01:00:00Z",
       "end_date": "2026-12-28T04:59:59Z",
-      "days_remaining": 10,
+      "days_remaining": 9,
       "status": "upcoming",
       "challenge_type": "ctf",
       "category": "Cryptography & CTF",
@@ -1253,19 +1253,19 @@
         "ctftime",
         "jeopardy"
       ],
-      "description": "After coming together with an amazing run in 2026, the team at idktheflag is excited to announce our first, end of year CTF! Categories will include Crypto, Pwn, Rev, Forensics, OSINT and NOT Web (maybe)! We've taken a lot of care to ensure each challenge we put out is original and not slopped with AI. Likewise, we will take a stance against fully autonomous teams in the interest of promoting human ingenuity and cre…",
+      "description": "Having had an EPIC run in 2026, idktheflag is proud to present our first CTF to wrap up the year! idktheCTF 2026 is an international, online Jeopardy-style cybersecurity competition open to participants of all skill levels, with no team size limit. OVER $39,800 IN ESTIMATED PRIZE VALUE! Compete across a variety of cybersecurity categories, including: Binary Exploitation Reverse Engineering Web Cryptography Forensics…",
       "organizer": "idktheflag",
       "difficulty": "Beginner",
       "kyc_required": null,
-      "participants_count": 63,
+      "participants_count": 65,
       "findings_count": null,
       "repo_url": null,
       "logo_url": null,
       "first_seen_at": "2026-12-07",
       "is_new": false,
-      "prize_delta_usd": 0.0,
+      "prize_delta_usd": 27600.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "450ec48972b333",
@@ -1279,7 +1279,7 @@
       "prize_raw": ".:: TBA ::.",
       "start_date": "2026-12-27T14:00:00Z",
       "end_date": "2026-12-28T14:00:00Z",
-      "days_remaining": 11,
+      "days_remaining": 10,
       "status": "upcoming",
       "challenge_type": "ctf",
       "category": "Cryptography & CTF",
@@ -1304,7 +1304,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "97701d8050c328",
@@ -1318,7 +1318,7 @@
       "prize_raw": "TBD",
       "start_date": "2026-12-27T20:00:00Z",
       "end_date": "2026-12-29T20:00:00Z",
-      "days_remaining": 12,
+      "days_remaining": 11,
       "status": "upcoming",
       "challenge_type": "ctf",
       "category": "Cryptography & CTF",
@@ -1343,7 +1343,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "4dfdaa1355a20a",
@@ -1374,7 +1374,7 @@
       "organizer": "OxV01D",
       "difficulty": "Beginner",
       "kyc_required": null,
-      "participants_count": 56,
+      "participants_count": 59,
       "findings_count": null,
       "repo_url": null,
       "logo_url": null,
@@ -1382,7 +1382,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "fbbe4168029890",
@@ -1396,7 +1396,7 @@
       "prize_raw": "The top three teams and the best write-up will receive the following prizes:\r\n1st Place: 40,000 SATS\r\n2nd Place: 30,000 SATS\r\n3rd Place: 25,000 SATS\r\n\r\nBest Write-Up: 25,000 SATS (awarded to the team with the most detailed and insightful post-event write-up, as judged by GaianSpace)",
       "start_date": "2027-01-02T18:00:00Z",
       "end_date": "2027-01-03T18:00:00Z",
-      "days_remaining": 17,
+      "days_remaining": 16,
       "status": "upcoming",
       "challenge_type": "ctf",
       "category": "Cryptography & CTF",
@@ -1413,7 +1413,7 @@
       "organizer": "GaianSpace",
       "difficulty": "Intermediate",
       "kyc_required": null,
-      "participants_count": 6,
+      "participants_count": 7,
       "findings_count": null,
       "repo_url": null,
       "logo_url": null,
@@ -1421,7 +1421,46 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
+    },
+    {
+      "id": "7208e33b5b8dab",
+      "title": "BearcatCTF 2027",
+      "platform": "CTFtime",
+      "source": "ctftime",
+      "url": "https://ctftime.org/event/3542/",
+      "prize": "Prizes (see page)",
+      "prize_usd": 0.0,
+      "prize_currency": "USD",
+      "prize_raw": "Prizes are only available to in person participants, see the website for more information.",
+      "start_date": "2027-01-06T17:00:00Z",
+      "end_date": "2027-01-07T17:00:00Z",
+      "days_remaining": 20,
+      "status": "upcoming",
+      "challenge_type": "ctf",
+      "category": "Cryptography & CTF",
+      "ecosystem": "Multi-chain / General",
+      "languages": [
+        "Python"
+      ],
+      "tags": [
+        "cryptography",
+        "ctftime",
+        "jeopardy"
+      ],
+      "description": "This is Cyber@UC's fourth year running this cybersecurity CTF competition and we are excited for what is planned this year. We have a range of challenges suitable for all skill levels. We encourage beginners as well as hardcore competitors to participate. The event is held online, but you can choose to participate in-person as well, there will be prizes only for those participating in person. See our site for more i…",
+      "organizer": "Cyber@UC",
+      "difficulty": "Beginner",
+      "kyc_required": null,
+      "participants_count": null,
+      "findings_count": null,
+      "repo_url": null,
+      "logo_url": null,
+      "first_seen_at": "2026-12-18",
+      "is_new": true,
+      "prize_delta_usd": 0.0,
+      "days_shift": 0,
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "f65d69c5e01ae5",
@@ -1435,7 +1474,7 @@
       "prize_raw": "₹ <span data-currency-value>100,000</span>",
       "start_date": "2027-01-08T00:00:00Z",
       "end_date": "2027-01-10T23:59:00Z",
-      "days_remaining": 24,
+      "days_remaining": 23,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Web3 Building (General)",
@@ -1453,7 +1492,7 @@
       "organizer": "VIT Chennai",
       "difficulty": "Beginner",
       "kyc_required": null,
-      "participants_count": 28,
+      "participants_count": 30,
       "findings_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/123/048/datas/medium_square.png",
@@ -1461,7 +1500,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "24c6d8e8d531e1",
@@ -1475,7 +1514,7 @@
       "prize_raw": "$CAD <span data-currency-value>2,223</span>",
       "start_date": "2027-02-21T00:00:00Z",
       "end_date": "2027-02-28T23:59:00Z",
-      "days_remaining": 73,
+      "days_remaining": 72,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "AI & Agents",
@@ -1501,7 +1540,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "efd8684e6890ad",
@@ -1515,7 +1554,7 @@
       "prize_raw": "Sponsor prize pool",
       "start_date": "2027-04-14T10:36:00Z",
       "end_date": "2027-04-16T10:36:00Z",
-      "days_remaining": 119,
+      "days_remaining": 118,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Web3 Building (General)",
@@ -1542,7 +1581,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:02:00Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "ce0a10c9ee020a",
@@ -1556,7 +1595,7 @@
       "prize_raw": "Sponsor prize pool",
       "start_date": "2027-06-14T11:07:00Z",
       "end_date": "2027-06-16T11:07:00Z",
-      "days_remaining": 180,
+      "days_remaining": 179,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Web3 Building (General)",
@@ -1583,7 +1622,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:02:00Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "90d12f3c79f62c",
@@ -1597,7 +1636,7 @@
       "prize_raw": "Sponsor prize pool",
       "start_date": "2027-08-23T10:19:00Z",
       "end_date": "2027-08-25T10:19:00Z",
-      "days_remaining": 250,
+      "days_remaining": 249,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Web3 Building (General)",
@@ -1624,7 +1663,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:02:00Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "c0a42abf771d0a",
@@ -1638,7 +1677,7 @@
       "prize_raw": "Sponsor prize pool",
       "start_date": "2027-10-14T10:24:00Z",
       "end_date": "2027-10-16T10:24:00Z",
-      "days_remaining": 302,
+      "days_remaining": 301,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Web3 Building (General)",
@@ -1665,7 +1704,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:02:00Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "c5d211e71156f2",
@@ -1697,14 +1736,14 @@
       "difficulty": "Expert",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 1213,
+      "findings_count": 1215,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/996f66ba-85cb-426e-8735-30c8cd8a6300/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "ecb9c7ec31ec46",
@@ -1743,7 +1782,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "4ff1aa3074ef63",
@@ -1783,7 +1822,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "1140f95f570587",
@@ -1824,7 +1863,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "76b295fdd6df66",
@@ -1856,14 +1895,14 @@
       "difficulty": "Expert",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 2303,
+      "findings_count": 2308,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/32f837aa-461f-42b4-5c99-2aa6599cf500/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "a7b42f365719ca",
@@ -1904,7 +1943,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "ce2a60fb5b5ee1",
@@ -1936,14 +1975,14 @@
       "difficulty": "Expert",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 1165,
+      "findings_count": 1167,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/d2ebe2eb-7c5e-474b-f255-82266f1eb800/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "22af94be465f9b",
@@ -1983,7 +2022,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "ede44d3cea7b78",
@@ -2025,7 +2064,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "3e5c31a16e3ff6",
@@ -2065,7 +2104,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "f9ec4599a9f5b2",
@@ -2105,7 +2144,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "7dac536256e841",
@@ -2149,7 +2188,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "c96031d316e011",
@@ -2190,7 +2229,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "f7b0c61b45cc72",
@@ -2232,7 +2271,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "5e8b811c42f3b0",
@@ -2264,14 +2303,14 @@
       "difficulty": "Expert",
       "kyc_required": false,
       "participants_count": null,
-      "findings_count": 1726,
+      "findings_count": 1727,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/56103ebb-f81c-409e-c60b-5eb6e9bb7900/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "1d2fedf4e6ffed",
@@ -2316,7 +2355,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "b7bd9b2b6580d8",
@@ -2356,7 +2395,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "f32110f5bd993f",
@@ -2395,7 +2434,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "24fa0f356c1058",
@@ -2437,7 +2476,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "47f43d99665e39",
@@ -2476,7 +2515,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "91c8261592028b",
@@ -2515,7 +2554,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "eef7b8e2256b4a",
@@ -2554,7 +2593,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "95ca2444a0b535",
@@ -2593,7 +2632,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "ab3d8d7ecda990",
@@ -2634,7 +2673,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "b2fea0ae112834",
@@ -2674,7 +2713,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "4267e2c8557ae3",
@@ -2715,7 +2754,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "06614874d87f3b",
@@ -2756,7 +2795,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "34befcbab1ee7f",
@@ -2797,7 +2836,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "17069a606ded86",
@@ -2829,14 +2868,14 @@
       "difficulty": "Expert",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 1506,
+      "findings_count": 1517,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/736d6bf0-efaa-473a-cf43-3aefa9f53e00/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "2c7e0dda7618d9",
@@ -2876,7 +2915,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "c17dad6ed1cfe4",
@@ -2915,7 +2954,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "9e7e39f17a2bb3",
@@ -2954,7 +2993,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "8cd8effb2957c9",
@@ -2994,7 +3033,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "547cf655a7cc10",
@@ -3026,14 +3065,14 @@
       "difficulty": "Expert",
       "kyc_required": false,
       "participants_count": null,
-      "findings_count": 381,
+      "findings_count": 382,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/6cd87a82-9b94-46ae-bff5-65f4969d7e00/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "8849c38e8d9992",
@@ -3065,14 +3104,14 @@
       "difficulty": "Expert",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 701,
+      "findings_count": 702,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/19c1e9af-24f6-492d-ce33-22d3b8708800/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "73eb7af18d1893",
@@ -3113,7 +3152,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "11bd179d164342",
@@ -3155,7 +3194,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "230e3a2fffcd09",
@@ -3195,7 +3234,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "6c364f011d6b57",
@@ -3227,14 +3266,14 @@
       "difficulty": "Expert",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 173,
+      "findings_count": 174,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/3b133e64-b63e-46a8-f714-ec35aaaa8800/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "948e18d81d5e17",
@@ -3273,7 +3312,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "fb981950a2ba9f",
@@ -3312,7 +3351,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "821403676eb31c",
@@ -3351,7 +3390,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "f0f502cb1456f1",
@@ -3391,7 +3430,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "c1051290fd216d",
@@ -3431,7 +3470,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "3584c7c630fdb7",
@@ -3472,7 +3511,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "c7bb81bf2b8a54",
@@ -3515,7 +3554,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "cefc3f27c7add7",
@@ -3556,7 +3595,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "1b135ac1a760eb",
@@ -3598,7 +3637,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "c12dcf0a5418df",
@@ -3640,7 +3679,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "50411c39306d01",
@@ -3679,7 +3718,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "18fac71f3c067b",
@@ -3712,14 +3751,14 @@
       "difficulty": "Advanced",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 866,
+      "findings_count": 867,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/91b00f2f-c2ce-468a-f6b1-13298dd51200/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "ec4924658e598b",
@@ -3760,7 +3799,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "e0bdc4e69a5a74",
@@ -3792,14 +3831,14 @@
       "difficulty": "Advanced",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 331,
+      "findings_count": 332,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/faceb1cf-6d27-4718-4623-387405d69000/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "169b7b7249289f",
@@ -3838,7 +3877,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "0252a905f4c221",
@@ -3877,7 +3916,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "b246a4ce7293d5",
@@ -3909,14 +3948,14 @@
       "difficulty": "Advanced",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 223,
+      "findings_count": 224,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/09b8bf7d-cf98-44f2-27fc-b9037aadb700/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "2f39dfc724561d",
@@ -3957,7 +3996,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "4472707561fc03",
@@ -3996,7 +4035,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "1176ec2f5daee2",
@@ -4035,7 +4074,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "2096cd2aa6d651",
@@ -4067,14 +4106,14 @@
       "difficulty": "Advanced",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 449,
+      "findings_count": 451,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/8c52cded-ce40-486f-0034-9ddbc9595600/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "018de9c3ed3227",
@@ -4114,7 +4153,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "8c0a8fa3f1a678",
@@ -4146,14 +4185,14 @@
       "difficulty": "Advanced",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 1151,
+      "findings_count": 1155,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/02f892de-566d-4e57-522d-838879c79200/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "5c8610f7f20bad",
@@ -4194,7 +4233,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "4265d59baed981",
@@ -4233,7 +4272,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "938b9a8f7147cd",
@@ -4273,7 +4312,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "eb48a477b8a465",
@@ -4315,7 +4354,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "6733dcef7a8317",
@@ -4354,7 +4393,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "750cf582059e1f",
@@ -4387,14 +4426,14 @@
       "difficulty": "Advanced",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 861,
+      "findings_count": 863,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/972937de-e6ee-4072-bb58-f92703b7df00/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "44ed6ffcdfb5b6",
@@ -4435,7 +4474,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "e085eb46db54f2",
@@ -4474,7 +4513,48 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
+    },
+    {
+      "id": "30caccea500140",
+      "title": "Derive v3 Bug Bounty",
+      "platform": "Immunefi",
+      "source": "immunefi",
+      "url": "https://immunefi.com/bug-bounty/derive-v3/information/",
+      "prize": "$250K",
+      "prize_usd": 250000.0,
+      "prize_currency": "USD",
+      "prize_raw": "250000.0",
+      "start_date": "2026-12-17T12:38:00Z",
+      "end_date": null,
+      "days_remaining": null,
+      "status": "ongoing",
+      "challenge_type": "bug_bounty",
+      "category": "Bridges & Cross-chain",
+      "ecosystem": "Solana",
+      "languages": [
+        "Solidity",
+        "Rust"
+      ],
+      "tags": [
+        "immunefi",
+        "kyc required",
+        "poc required",
+        "smart contract"
+      ],
+      "description": "Up to $250,000 for critical findings. Scope: Smart Contract. PoC required.",
+      "organizer": "Derive v3",
+      "difficulty": "Advanced",
+      "kyc_required": true,
+      "participants_count": null,
+      "findings_count": null,
+      "repo_url": null,
+      "logo_url": "https://qn5bmgziiocgawpp.public.blob.vercel-storage.com/13945-Ea75qnppQvi3ekNKcA1cp.png",
+      "first_seen_at": "2026-12-18",
+      "is_new": true,
+      "prize_delta_usd": 0.0,
+      "days_shift": 0,
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "f6cc36f955dbb8",
@@ -4516,7 +4596,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "6877403a39e768",
@@ -4555,7 +4635,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "5d4d09fe8e8f52",
@@ -4597,7 +4677,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "8ecd0e0fb7ee11",
@@ -4638,7 +4718,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "b3b6795db9da03",
@@ -4680,7 +4760,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "d8eeb12ce8acc9",
@@ -4723,7 +4803,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "dcd0b90ffebcf9",
@@ -4763,7 +4843,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "b66058b0a78ae1",
@@ -4806,7 +4886,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "19ed40886158e4",
@@ -4846,7 +4926,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "106986885796ed",
@@ -4886,7 +4966,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "7e1a8deb88f940",
@@ -4926,7 +5006,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "d4ec024946f079",
@@ -4966,7 +5046,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "455c2d0acf0c8d",
@@ -5005,7 +5085,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "ffe0c3f509b564",
@@ -5047,7 +5127,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "b696c019fe0796",
@@ -5071,12 +5151,13 @@
       ],
       "tags": [
         "immunefi",
+        "kyc required",
         "smart contract"
       ],
       "description": "Up to $200,000 for critical findings. Scope: Smart Contract. PoC required.",
       "organizer": "deBridge",
       "difficulty": "Advanced",
-      "kyc_required": false,
+      "kyc_required": true,
       "participants_count": null,
       "findings_count": null,
       "repo_url": null,
@@ -5085,7 +5166,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "28ccb5c8448b24",
@@ -5125,7 +5206,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "913c7105e45a8d",
@@ -5165,7 +5246,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "da8b7ad0f69f65",
@@ -5207,7 +5288,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "bcb74362a1ce72",
@@ -5249,7 +5330,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "7c1b1f25169ca7",
@@ -5288,7 +5369,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "3aa736230e7b13",
@@ -5328,7 +5409,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "016f85ced02421",
@@ -5367,7 +5448,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "d2b5c4c79f0934",
@@ -5407,7 +5488,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "44f42c81a1bd99",
@@ -5447,7 +5528,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "9cedebf17dbfde",
@@ -5486,7 +5567,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "a6e53f3d377bc8",
@@ -5527,7 +5608,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "252c8f508096f4",
@@ -5567,7 +5648,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "2a34f152fd6b0d",
@@ -5607,7 +5688,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "2a18c085d482af",
@@ -5647,7 +5728,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "9e024445f14187",
@@ -5687,7 +5768,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "6c6cd7dee7b333",
@@ -5726,7 +5807,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "a1204b62d00780",
@@ -5765,7 +5846,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "a7a940beea380c",
@@ -5805,7 +5886,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "408bee08b05fd5",
@@ -5843,7 +5924,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "87035080d5f10e",
@@ -5884,7 +5965,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "9e38db84b3c68c",
@@ -5925,7 +6006,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "aeb0ed9f36d654",
@@ -5964,7 +6045,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "c9602185547973",
@@ -6004,7 +6085,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "2b23a9019e36e2",
@@ -6043,7 +6124,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "1b770324837fcc",
@@ -6082,7 +6163,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "415dcf1503a66f",
@@ -6122,7 +6203,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "46db655a78709c",
@@ -6154,14 +6235,14 @@
       "difficulty": "Advanced",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 323,
+      "findings_count": 325,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/b6fd462c-4d69-4dda-1ec5-0ee1db626c00/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "287961b466cf9d",
@@ -6200,7 +6281,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "7a3fda7fad187a",
@@ -6240,7 +6321,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "d22588b2099f8c",
@@ -6279,7 +6360,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "d6cd6ba79ed9ab",
@@ -6318,7 +6399,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "3086b000c2d0a5",
@@ -6359,7 +6440,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "5f0778fd10b4d7",
@@ -6400,7 +6481,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "3e85f08c51afc7",
@@ -6431,14 +6512,14 @@
       "difficulty": "Advanced",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 1198,
+      "findings_count": 1204,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/d76cdfeb-fb43-4aba-dc7c-f4171ea0ae00/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "fb24e3012c1845",
@@ -6479,7 +6560,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "49afc8f30b7911",
@@ -6518,7 +6599,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "c4f5445a80df8c",
@@ -6559,7 +6640,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "9ad134bf672515",
@@ -6599,7 +6680,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "aa9ae11d5bea89",
@@ -6639,7 +6720,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "7e1dfe7b7aa928",
@@ -6678,7 +6759,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "4ef29930915b43",
@@ -6717,7 +6798,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "98ce7d473aa0d5",
@@ -6757,7 +6838,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "9e9069c71beb83",
@@ -6796,7 +6877,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "2ab97de69175fe",
@@ -6839,7 +6920,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "ee1d1ad03ee33c",
@@ -6880,7 +6961,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "c72aa8c07b4252",
@@ -6918,7 +6999,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "d0e4d7bff5d823",
@@ -6959,7 +7040,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "a01eecdd46caec",
@@ -6998,7 +7079,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "b8f51803351062",
@@ -7036,7 +7117,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "b6697f382bbfd1",
@@ -7074,7 +7155,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "337bb6ca81ed45",
@@ -7116,7 +7197,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "dd8669f26ae4ff",
@@ -7155,7 +7236,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "b5a3e0521dbbb8",
@@ -7196,47 +7277,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
-    },
-    {
-      "id": "b9d9b508b298ee",
-      "title": "Kleidi Bug Bounty",
-      "platform": "Immunefi",
-      "source": "immunefi",
-      "url": "https://immunefi.com/bug-bounty/kleidi/information/",
-      "prize": "$50K",
-      "prize_usd": 50000.0,
-      "prize_currency": "USD",
-      "prize_raw": "50000.0",
-      "start_date": "2026-02-13T19:09:05Z",
-      "end_date": null,
-      "days_remaining": null,
-      "status": "ongoing",
-      "challenge_type": "bug_bounty",
-      "category": "DeFi (General)",
-      "ecosystem": "EVM",
-      "languages": [
-        "Solidity"
-      ],
-      "tags": [
-        "immunefi",
-        "kyc required",
-        "poc required",
-        "smart contract"
-      ],
-      "description": "Up to $50,000 for critical findings. Scope: Smart Contract. PoC required.",
-      "organizer": "Kleidi",
-      "difficulty": "Intermediate",
-      "kyc_required": true,
-      "participants_count": null,
-      "findings_count": null,
-      "repo_url": null,
-      "logo_url": "https://qn5bmgziiocgawpp.public.blob.vercel-storage.com/program-logos/phuongn%40immunefi.com-8B83Ue-aQ-fSvpU2qSF8m.png",
-      "first_seen_at": "2026-10-17",
-      "is_new": false,
-      "prize_delta_usd": 0.0,
-      "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "703cab55f57426",
@@ -7277,7 +7318,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "5ef3f89b306682",
@@ -7316,7 +7357,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "3d4f2dcf5caaa6",
@@ -7359,7 +7400,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "8e5cefc40f55fd",
@@ -7398,7 +7439,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "33c8526e5e6b93",
@@ -7437,7 +7478,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "775122f1226586",
@@ -7478,7 +7519,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "495d4d81aebef5",
@@ -7518,7 +7559,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "6d74c90e66bde4",
@@ -7559,7 +7600,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "bd8eda9a473afe",
@@ -7598,7 +7639,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "e6ecce3f892c93",
@@ -7638,7 +7679,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "4a4120c1e3dd9c",
@@ -7678,7 +7719,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "23cd5c79383edb",
@@ -7709,14 +7750,14 @@
       "difficulty": "Intermediate",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 136,
+      "findings_count": 140,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/c1f933ad-6648-4bad-fa77-cf7059bfb700/public",
       "first_seen_at": "2026-11-14",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "686e9b0f270378",
@@ -7755,7 +7796,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "86d3d3103e6dd4",
@@ -7796,7 +7837,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "320d723d16eda5",
@@ -7835,7 +7876,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "8846620c8f99f2",
@@ -7875,7 +7916,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "54f277d721eeed",
@@ -7915,7 +7956,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "61002ccf02a4aa",
@@ -7956,7 +7997,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "1f8d20a4f26daa",
@@ -7996,7 +8037,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "26fa8666bfccd3",
@@ -8035,7 +8076,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "9261042d889241",
@@ -8079,7 +8120,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "99f2d269d1a359",
@@ -8119,7 +8160,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "fc2f1293c5cd1b",
@@ -8161,7 +8202,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "fffd0741cfb272",
@@ -8204,7 +8245,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "9669671d0447da",
@@ -8244,7 +8285,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "59c0c6954d3e4b",
@@ -8285,7 +8326,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "4c638a3f061ae9",
@@ -8317,14 +8358,14 @@
       "difficulty": "Intermediate",
       "kyc_required": true,
       "participants_count": null,
-      "findings_count": 764,
+      "findings_count": 769,
       "repo_url": null,
       "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/f09ac833-d918-4611-a85d-14a1aed50900/public",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "9fb648f2e9dcb6",
@@ -8363,7 +8404,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:19Z"
     },
     {
       "id": "d81113c08556aa",
@@ -8405,7 +8446,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "569be6d7b3facb",
@@ -8448,7 +8489,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "6d75ecc14260fe",
@@ -8490,7 +8531,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "267a81d10e05a7",
@@ -8531,7 +8572,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "dfd5aad5fa36e6",
@@ -8572,7 +8613,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "68ff53fcba952a",
@@ -8613,7 +8654,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "6cb8b7b3059301",
@@ -8655,7 +8696,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     },
     {
       "id": "213edcdb54bd00",
@@ -8696,7 +8737,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-17T12:01:58Z"
+      "scraped_at": "2026-12-18T11:44:18Z"
     }
   ]
 }

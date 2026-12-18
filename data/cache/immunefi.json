@@ -1272,8 +1272,8 @@
           "Triaged by Immunefi",
           "Immunefi Standard",
           "KYC Not Required",
-          "Paid Submissions",
-          "PoC Required"
+          "PoC Required",
+          "Premium Program"
         ],
         "featured": [
           "Launched Recently",
@@ -1989,6 +1989,56 @@
       "pausedAt": null
     },
     {
+      "slug": "derive-v3",
+      "project": "Derive v3",
+      "maxBounty": 250000,
+      "launchDate": "2026-12-17T12:38:00.000Z",
+      "kyc": true,
+      "tags": {
+        "language": [
+          "Solidity",
+          "Rust"
+        ],
+        "ecosystem": [
+          "ETH",
+          "Base",
+          "Solana",
+          "Arbitrum",
+          "LayerZero",
+          "Optimism"
+        ],
+        "productType": [
+          "Derivatives",
+          "DEX",
+          "Options",
+          "Perpetuals",
+          "Bridge",
+          "Zero-Knowledge Proofs",
+          "Staking",
+          "Token"
+        ],
+        "programType": [
+          "Smart Contract"
+        ],
+        "projectType": [
+          "Defi",
+          "Exchange",
+          "Infrastructure"
+        ],
+        "general": [
+          "KYC Required",
+          "Paid Submissions",
+          "PoC Required",
+          "Premium Program"
+        ],
+        "featured": [
+          "Launched Recently"
+        ]
+      },
+      "url": "/bug-bounty/derive-v3/information/",
+      "pausedAt": null
+    },
+    {
       "slug": "zama",
       "project": "Zama",
       "maxBounty": 250000,
@@ -2664,7 +2714,7 @@
       "project": "deBridge",
       "maxBounty": 200000,
       "launchDate": "2022-01-21T13:00:00.000Z",
-      "kyc": false,
+      "kyc": true,
       "tags": {
         "language": [
           "Solidity"
@@ -2692,7 +2742,7 @@
         ],
         "general": [
           "Immunefi Standard",
-          "KYC Not Required",
+          "KYC Required",
           "Paid Submissions",
           "PoC Not Required"
         ],
@@ -3570,39 +3620,6 @@
       "pausedAt": null
     },
     {
-      "slug": "avalanche",
-      "project": "Ava Labs Avalanche",
-      "maxBounty": 100000,
-      "launchDate": "2023-12-03T22:00:00.000Z",
-      "kyc": true,
-      "tags": {
-        "language": [],
-        "ecosystem": [],
-        "productType": [
-          "L1",
-          "Services"
-        ],
-        "programType": [
-          "Smart Contract",
-          "Blockchain/DLT"
-        ],
-        "projectType": [],
-        "general": [
-          "Immunefi Standard",
-          "KYC Required",
-          "Paid Submissions",
-          "PoC Required",
-          "Premium Program"
-        ],
-        "featured": [
-          "Launched Recently",
-          "Paid Recently"
-        ]
-      },
-      "url": "/bug-bounty/avalanche/information/",
-      "pausedAt": "2026-10-07T08:14:03.843Z"
-    },
-    {
       "slug": "extrafinance",
       "project": "Extra Finance",
       "maxBounty": 100000,
@@ -4143,33 +4160,6 @@
       "pausedAt": "2026-12-02T12:10:14.615Z"
     },
     {
-      "slug": "kleidi",
-      "project": "Kleidi",
-      "maxBounty": 50000,
-      "launchDate": "2026-02-13T19:09:05.000Z",
-      "kyc": true,
-      "tags": {
-        "language": [],
-        "ecosystem": [],
-        "productType": [],
-        "programType": [
-          "Smart Contract"
-        ],
-        "projectType": [],
-        "general": [
-          "KYC Required",
-          "Paid Submissions",
-          "PoC Required",
-          "Primacy of Impact"
-        ],
-        "featured": [
-          "Launched Recently"
-        ]
-      },
-      "url": "/bug-bounty/kleidi/information/",
-      "pausedAt": null
-    },
-    {
       "slug": "twyne",
       "project": "Twyne",
       "maxBounty": 50000,
@@ -4470,45 +4460,6 @@
       },
       "url": "/bug-bounty/gamma/information/",
       "pausedAt": null
-    },
-    {
-      "slug": "derive",
-      "project": "Derive",
-      "maxBounty": 50000,
-      "launchDate": "2021-08-23T14:00:00.000Z",
-      "kyc": false,
-      "tags": {
-        "language": [
-          "Solidity"
-        ],
-        "ecosystem": [
-          "Optimism"
-        ],
-        "productType": [
-          "DEX",
-          "Options",
-          "Perpetuals"
-        ],
-        "programType": [
-          "Smart Contract"
-        ],
-        "projectType": [
-          "Defi"
-        ],
-        "general": [
-          "Immunefi Standard",
-          "KYC Not Required",
-          "Paid Submissions",
-          "PoC Required",
-          "Premium Program"
-        ],
-        "featured": [
-          "Launched Recently",
-          "Paid Recently"
-        ]
-      },
-      "url": "/bug-bounty/derive/information/",
-      "pausedAt": "2026-10-08T22:31:56.127Z"
     },
     {
       "slug": "thegraph",
@@ -4872,6 +4823,40 @@
       },
       "url": "/bug-bounty/hedera/information/",
       "pausedAt": null
+    },
+    {
+      "slug": "avalanche",
+      "project": "Ava Labs Avalanche",
+      "maxBounty": 30000,
+      "launchDate": "2023-12-03T22:00:00.000Z",
+      "kyc": true,
+      "tags": {
+        "language": [],
+        "ecosystem": [],
+        "productType": [
+          "L1",
+          "Services"
+        ],
+        "programType": [
+          "Smart Contract",
+          "Blockchain/DLT"
+        ],
+        "projectType": [],
+        "general": [
+          "Triaged by Immunefi",
+          "Immunefi Standard",
+          "KYC Required",
+          "Paid Submissions",
+          "PoC Required",
+          "Premium Program"
+        ],
+        "featured": [
+          "Launched Recently",
+          "Paid Recently"
+        ]
+      },
+      "url": "/bug-bounty/avalanche/information/",
+      "pausedAt": "2026-10-07T08:14:03.843Z"
     },
     {
       "slug": "serai",

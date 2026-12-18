@@ -11,8 +11,8 @@
     "prize_raw": "Prizes (exclusive for onsite players)\r\n\r\n1st place :\r\n\r\n    5x physical prizes\r\n    3x pro labs hack the box\r\n    1x Certified Red Team Professional (CRTP) Voucher by Altered Security\r\n    1x Certified Crimeware Defender (CCWD) Voucher by Hack Defender Academy\r\n\r\n\r\n2nd place :\r\n\r\n    5x physical prizes\r\n    4x pro labs hack the box\r\n    1x Certified Azure Red Team Professional (CRTP) Voucher by Altered Security\r\n\r\n\r\n3rd place :\r\n\r\n    5x physical prizes\r\n    5x pro labs\r\n\r\n\r\n\r\nWrite-up Prize (3 winners):\r\n\r\n    3x pro labs hack the box",
     "start_date": "2026-12-17T19:00:00Z",
     "end_date": "2026-12-19T07:00:00Z",
-    "days_remaining": 1,
-    "status": "upcoming",
+    "days_remaining": 0,
+    "status": "ending_soon",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
     "ecosystem": "Multi-chain / General",
@@ -28,7 +28,7 @@
     "organizer": "sarrus",
     "difficulty": "Intermediate",
     "kyc_required": null,
-    "participants_count": 209,
+    "participants_count": 227,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -36,7 +36,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-17T12:01:58Z"
+    "scraped_at": "2026-12-18T11:44:18Z"
   },
   {
     "id": "20afc15eee919b",
@@ -67,7 +67,7 @@
     "organizer": "InfoSecIITR",
     "difficulty": "Advanced",
     "kyc_required": null,
-    "participants_count": 196,
+    "participants_count": 220,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -75,7 +75,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-17T12:01:58Z"
+    "scraped_at": "2026-12-18T11:44:18Z"
   },
   {
     "id": "1e2148fdc07d73",
@@ -83,13 +83,13 @@
     "platform": "CTFtime",
     "source": "ctftime",
     "url": "https://ctftime.org/event/3543/",
-    "prize": "Will be announced soon™",
-    "prize_usd": 0.0,
-    "prize_currency": "USD",
-    "prize_raw": "Will be announced soon™",
+    "prize": "15,000 INR",
+    "prize_usd": 157.71,
+    "prize_currency": "INR",
+    "prize_raw": "₹15,000 prize pool, with more rewards up for grabs!",
     "start_date": "2026-12-20T04:30:00Z",
     "end_date": "2026-12-20T16:30:00Z",
-    "days_remaining": 3,
+    "days_remaining": 2,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -106,7 +106,7 @@
     "organizer": "GDG RVCE",
     "difficulty": "Beginner",
     "kyc_required": null,
-    "participants_count": 8,
+    "participants_count": 10,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -114,7 +114,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-17T12:01:58Z"
+    "scraped_at": "2026-12-18T11:44:18Z"
   },
   {
     "id": "28eaf5d557290c",
@@ -122,13 +122,13 @@
     "platform": "CTFtime",
     "source": "ctftime",
     "url": "https://ctftime.org/event/3429/",
-    "prize": "$12K",
-    "prize_usd": 12200.0,
+    "prize": "$40K",
+    "prize_usd": 39800.0,
     "prize_currency": "USD",
-    "prize_raw": "\r\n# MORE PRIZES TBA\r\n\r\n## CONFIRMED PRIZE POOL: OVER $12,200 IN ESTIMATED RETAIL VALUE!\r\n\r\n**1st Place**\r\n\r\n- 5× .xyz domains\r\n- 2× 12-month SkillBit subscriptions\r\n- 3× 12-month Campfire Security Hacker Club licenses\r\n- 1× Knight Squad Academy kMAPTA exam voucher\r\n- 1× Knight Squad Academy kWAPTA exam voucher\r\n- 5× No Starch Press cybersecurity ebook bundles\r\n- 2× 12-month Scrimba Pro subscriptions\r\n- 1× 010 Editor Home/Academic license with 3 years of updates\r\n- 1× White Knight Labs on-demand course + exam voucher (18+)\r\n\r\n**2nd Place**\r\n\r\n- 4× .xyz domains\r\n- 2× 9-month SkillBit subscriptions\r\n- 3× 12-month Campfire Security Hacker Club licenses\r\n- 1× Knight Squad Academy kMAPTA exam voucher\r\n- 3× No Starch Press cybersecurity ebook bundles\r\n- 2× 12-month Scrimba Pro subscriptions\r\n- 1× 010 Editor Home/Academic license with 3 years of updates\r\n- 2× 6-month White Knight Labs Academy Access Passes (18+)\r\n\r\n**3rd Place**\r\n\r\n- 3× .xyz domains\r\n- 2× 6-month SkillBit subscriptions\r\n- 2× 12-month Campfire Security Hacker Club licenses\r\n- 1× Knight Squad Academy kWAPTA exam voucher\r\n- 2× No Starch Press cybersecurity ebook bundles\r\n- 2× 12-month Scrimba Pro subscriptions\r\n- 1× 010 Editor Home/Academic license with 3 years of updates\r\n- 1× 6-month White Knight Labs Academy Access Pass (18+)\r\n\r\n**4th Place**\r\n\r\n- 2× .xyz domains\r\n- 2× 3-month SkillBit subscriptions\r\n- 1× 12-month Campfire Security Hacker Club license\r\n- 1× Knight Squad Academy kMAPTA exam voucher\r\n- 2× 12-month Scrimba Pro subscriptions\r\n\r\n**5th Place**\r\n\r\n- 1× .xyz domain\r\n- 2× 1-month SkillBit subscriptions\r\n- 1× 12-month Campfire Security Hacker Club license\r\n- 1× Knight Squad Academy kWAPTA exam voucher\r\n- 2× 12-month Scrimba Pro subscriptions\r\n\r\n## CERTIFICATES\r\n\r\n- Top 10 Team Certificates\r\n- Top 50 Team Certificates\r\n\r\n## PRIZE CONDITIONS\r\n\r\nAll prizes are subject to the respective sponsors' eligibility requirements, redemption deadlines, geographical restrictions, and terms of service.\r\n\r\nPrize valuations represent estimated retail equivalents and are not cash awards.\r\n\r\n**Additional prizes and sponsorships will be announced as they are confirmed.**\r\n",
+    "prize_raw": "OVER $39,800 IN ESTIMATED EQUIVALENT PRIZE VALUE!\r\n\r\n1st Place:\r\n\r\n* 5× .xyz domains\r\n* 2× 12-month SkillBit subscriptions\r\n* 3× 12-month Campfire Security Hacker Club licenses\r\n* 1× kMAPTA exam voucher\r\n* 1× kWAPTA exam voucher\r\n* 5× No Starch Press ebook bundles\r\n* 2× 12-month Scrimba Pro subscriptions\r\n* 1× 010 Editor Home/Academic license (3 years of updates)\r\n* 1× White Knight Labs on-demand course + exam voucher (18+)\r\n* 2× 12-month Vulners Research Licenses\r\n\r\n2nd Place:\r\n\r\n* 4× .xyz domains\r\n* 2× 9-month SkillBit subscriptions\r\n* 3× 12-month Campfire Security Hacker Club licenses\r\n* 1× kMAPTA exam voucher\r\n* 3× No Starch Press ebook bundles\r\n* 2× 12-month Scrimba Pro subscriptions\r\n* 1× 010 Editor Home/Academic license (3 years of updates)\r\n* 2× 6-month White Knight Labs Academy Access Passes (18+)\r\n* 2× 6-month Vulners Research Licenses\r\n\r\n3rd Place:\r\n\r\n* 3× .xyz domains\r\n* 2× 6-month SkillBit subscriptions\r\n* 2× 12-month Campfire Security Hacker Club licenses\r\n* 1× kWAPTA exam voucher\r\n* 2× No Starch Press ebook bundles\r\n* 2× 12-month Scrimba Pro subscriptions\r\n* 1× 010 Editor Home/Academic license (3 years of updates)\r\n* 1× 6-month White Knight Labs Academy Access Pass (18+)\r\n* 2× 3-month Vulners Research Licenses\r\n\r\n4th Place:\r\n\r\n* 2× .xyz domains\r\n* 2× 3-month SkillBit subscriptions\r\n* 1× 12-month Campfire Security Hacker Club license\r\n* 1× kMAPTA exam voucher\r\n* 2× 12-month Scrimba Pro subscriptions\r\n* 2× 1-month Vulners Research Licenses\r\n\r\n5th Place:\r\n\r\n* 1× .xyz domain\r\n* 2× 1-month SkillBit subscriptions\r\n* 1× 12-month Campfire Security Hacker Club license\r\n* 1× kWAPTA exam voucher\r\n* 2× 12-month Scrimba Pro subscriptions\r\n* 2× 1-month Vulners Research Licenses\r\n\r\nCertificates:\r\n\r\n* Top 10 teams\r\n* Top 50 teams\r\n\r\n78 confirmed individual prizes, with additional prizes TBA!\r\n\r\nSponsor-specific eligibility, geographical and redemption restrictions apply. Prize values are estimated using retail prices and comparable commercial offerings, not cash prizes.\r\n\r\nFull details: https://ctf.idktheflag.sh/prizes/",
     "start_date": "2026-12-26T01:00:00Z",
     "end_date": "2026-12-28T04:59:59Z",
-    "days_remaining": 10,
+    "days_remaining": 9,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -141,11 +141,11 @@
       "ctftime",
       "jeopardy"
     ],
-    "description": "After coming together with an amazing run in 2026, the team at idktheflag is excited to announce our first, end of year CTF! Categories will include Crypto, Pwn, Rev, Forensics, OSINT and NOT Web (maybe)! We've taken a lot of care to ensure each challenge we put out is original and not slopped with AI. Likewise, we will take a stance against fully autonomous teams in the interest of promoting human ingenuity and cre…",
+    "description": "Having had an EPIC run in 2026, idktheflag is proud to present our first CTF to wrap up the year! idktheCTF 2026 is an international, online Jeopardy-style cybersecurity competition open to participants of all skill levels, with no team size limit. OVER $39,800 IN ESTIMATED PRIZE VALUE! Compete across a variety of cybersecurity categories, including: Binary Exploitation Reverse Engineering Web Cryptography Forensics…",
     "organizer": "idktheflag",
     "difficulty": "Beginner",
     "kyc_required": null,
-    "participants_count": 63,
+    "participants_count": 65,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -153,7 +153,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-17T12:01:58Z"
+    "scraped_at": "2026-12-18T11:44:18Z"
   },
   {
     "id": "450ec48972b333",
@@ -167,7 +167,7 @@
     "prize_raw": ".:: TBA ::.",
     "start_date": "2026-12-27T14:00:00Z",
     "end_date": "2026-12-28T14:00:00Z",
-    "days_remaining": 11,
+    "days_remaining": 10,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -192,7 +192,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-17T12:01:58Z"
+    "scraped_at": "2026-12-18T11:44:18Z"
   },
   {
     "id": "97701d8050c328",
@@ -206,7 +206,7 @@
     "prize_raw": "TBD",
     "start_date": "2026-12-27T20:00:00Z",
     "end_date": "2026-12-29T20:00:00Z",
-    "days_remaining": 12,
+    "days_remaining": 11,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -231,7 +231,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-17T12:01:58Z"
+    "scraped_at": "2026-12-18T11:44:18Z"
   },
   {
     "id": "4dfdaa1355a20a",
@@ -262,7 +262,7 @@
     "organizer": "OxV01D",
     "difficulty": "Beginner",
     "kyc_required": null,
-    "participants_count": 56,
+    "participants_count": 59,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -270,7 +270,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-17T12:01:58Z"
+    "scraped_at": "2026-12-18T11:44:18Z"
   },
   {
     "id": "fbbe4168029890",
@@ -284,7 +284,7 @@
     "prize_raw": "The top three teams and the best write-up will receive the following prizes:\r\n1st Place: 40,000 SATS\r\n2nd Place: 30,000 SATS\r\n3rd Place: 25,000 SATS\r\n\r\nBest Write-Up: 25,000 SATS (awarded to the team with the most detailed and insightful post-event write-up, as judged by GaianSpace)",
     "start_date": "2027-01-02T18:00:00Z",
     "end_date": "2027-01-03T18:00:00Z",
-    "days_remaining": 17,
+    "days_remaining": 16,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -301,7 +301,7 @@
     "organizer": "GaianSpace",
     "difficulty": "Intermediate",
     "kyc_required": null,
-    "participants_count": 6,
+    "participants_count": 7,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -309,6 +309,45 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-17T12:01:58Z"
+    "scraped_at": "2026-12-18T11:44:18Z"
+  },
+  {
+    "id": "7208e33b5b8dab",
+    "title": "BearcatCTF 2027",
+    "platform": "CTFtime",
+    "source": "ctftime",
+    "url": "https://ctftime.org/event/3542/",
+    "prize": "Prizes (see page)",
+    "prize_usd": 0.0,
+    "prize_currency": "USD",
+    "prize_raw": "Prizes are only available to in person participants, see the website for more information.",
+    "start_date": "2027-01-06T17:00:00Z",
+    "end_date": "2027-01-07T17:00:00Z",
+    "days_remaining": 20,
+    "status": "upcoming",
+    "challenge_type": "ctf",
+    "category": "Cryptography & CTF",
+    "ecosystem": "Multi-chain / General",
+    "languages": [
+      "Python"
+    ],
+    "tags": [
+      "cryptography",
+      "ctftime",
+      "jeopardy"
+    ],
+    "description": "This is Cyber@UC's fourth year running this cybersecurity CTF competition and we are excited for what is planned this year. We have a range of challenges suitable for all skill levels. We encourage beginners as well as hardcore competitors to participate. The event is held online, but you can choose to participate in-person as well, there will be prizes only for those participating in person. See our site for more i…",
+    "organizer": "Cyber@UC",
+    "difficulty": "Beginner",
+    "kyc_required": null,
+    "participants_count": null,
+    "findings_count": null,
+    "repo_url": null,
+    "logo_url": null,
+    "first_seen_at": null,
+    "is_new": false,
+    "prize_delta_usd": 0.0,
+    "days_shift": 0,
+    "scraped_at": "2026-12-18T11:44:18Z"
   }
 ]

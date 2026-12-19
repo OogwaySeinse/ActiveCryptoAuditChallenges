@@ -29,14 +29,14 @@
     "difficulty": "Expert",
     "kyc_required": true,
     "participants_count": null,
-    "findings_count": 1215,
+    "findings_count": 1218,
     "repo_url": null,
     "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/996f66ba-85cb-426e-8735-30c8cd8a6300/public",
     "first_seen_at": null,
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "ecb9c7ec31ec46",
@@ -75,7 +75,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "76b295fdd6df66",
@@ -107,14 +107,14 @@
     "difficulty": "Expert",
     "kyc_required": true,
     "participants_count": null,
-    "findings_count": 2308,
+    "findings_count": 2315,
     "repo_url": null,
     "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/32f837aa-461f-42b4-5c99-2aa6599cf500/public",
     "first_seen_at": null,
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "ce2a60fb5b5ee1",
@@ -146,14 +146,14 @@
     "difficulty": "Expert",
     "kyc_required": true,
     "participants_count": null,
-    "findings_count": 1167,
+    "findings_count": 1168,
     "repo_url": null,
     "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/d2ebe2eb-7c5e-474b-f255-82266f1eb800/public",
     "first_seen_at": null,
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "5e8b811c42f3b0",
@@ -185,14 +185,14 @@
     "difficulty": "Expert",
     "kyc_required": false,
     "participants_count": null,
-    "findings_count": 1727,
+    "findings_count": 1728,
     "repo_url": null,
     "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/56103ebb-f81c-409e-c60b-5eb6e9bb7900/public",
     "first_seen_at": null,
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "47f43d99665e39",
@@ -231,7 +231,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "eef7b8e2256b4a",
@@ -270,7 +270,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "95ca2444a0b535",
@@ -309,7 +309,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "c17dad6ed1cfe4",
@@ -348,46 +348,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
-  },
-  {
-    "id": "9e7e39f17a2bb3",
-    "title": "kinetiq-contracts Bug Bounty",
-    "platform": "Cantina",
-    "source": "cantina",
-    "url": "https://cantina.xyz/bounties/a98129d7-dd15-4c16-b2cb-d8cc42f87de4",
-    "prize": "$1M USDC",
-    "prize_usd": 1000000.0,
-    "prize_currency": "USDC",
-    "prize_raw": "1000000.0 USDC",
-    "start_date": "2025-09-15T20:00:00Z",
-    "end_date": null,
-    "days_remaining": null,
-    "status": "ongoing",
-    "challenge_type": "bug_bounty",
-    "category": "Staking & Restaking",
-    "ecosystem": "Hyperliquid",
-    "languages": [
-      "Solidity"
-    ],
-    "tags": [
-      "cantina",
-      "cantina-triaged",
-      "public_bounty"
-    ],
-    "description": "Kinetiq is a liquid staking protocol built natively on Hyperliquid, enabling users to stake the native token of the Hyperliquid blockchain (HYPE) and receive Kinetiq Staked HYPE (kHYPE) in return. kHYPE enables staking participation while retaining full liquidity and capital efficiency — earning staking rewards while staying active across DeFi. Behind the scenes, all staked HYPE is automatically delegated to the top…",
-    "organizer": "Kinetiq",
-    "difficulty": "Expert",
-    "kyc_required": true,
-    "participants_count": null,
-    "findings_count": 438,
-    "repo_url": null,
-    "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/ce9571e0-d903-4bea-76e4-72feb148fc00/public",
-    "first_seen_at": null,
-    "is_new": false,
-    "prize_delta_usd": 0.0,
-    "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "547cf655a7cc10",
@@ -419,14 +380,14 @@
     "difficulty": "Expert",
     "kyc_required": false,
     "participants_count": null,
-    "findings_count": 382,
+    "findings_count": 386,
     "repo_url": null,
     "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/6cd87a82-9b94-46ae-bff5-65f4969d7e00/public",
     "first_seen_at": null,
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "8849c38e8d9992",
@@ -458,14 +419,14 @@
     "difficulty": "Expert",
     "kyc_required": true,
     "participants_count": null,
-    "findings_count": 702,
+    "findings_count": 705,
     "repo_url": null,
     "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/19c1e9af-24f6-492d-ce33-22d3b8708800/public",
     "first_seen_at": null,
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "9fb648f2e9dcb6",
@@ -504,7 +465,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "17069a606ded86",
@@ -536,14 +497,14 @@
     "difficulty": "Expert",
     "kyc_required": true,
     "participants_count": null,
-    "findings_count": 1517,
+    "findings_count": 1545,
     "repo_url": null,
     "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/736d6bf0-efaa-473a-cf43-3aefa9f53e00/public",
     "first_seen_at": null,
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "6c364f011d6b57",
@@ -575,14 +536,14 @@
     "difficulty": "Expert",
     "kyc_required": true,
     "participants_count": null,
-    "findings_count": 174,
+    "findings_count": 175,
     "repo_url": null,
     "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/3b133e64-b63e-46a8-f714-ec35aaaa8800/public",
     "first_seen_at": null,
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "169b7b7249289f",
@@ -621,7 +582,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "e0bdc4e69a5a74",
@@ -660,7 +621,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "8c0a8fa3f1a678",
@@ -692,14 +653,14 @@
     "difficulty": "Advanced",
     "kyc_required": true,
     "participants_count": null,
-    "findings_count": 1155,
+    "findings_count": 1157,
     "repo_url": null,
     "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/02f892de-566d-4e57-522d-838879c79200/public",
     "first_seen_at": null,
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "45102554420437",
@@ -738,7 +699,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "b246a4ce7293d5",
@@ -770,14 +731,14 @@
     "difficulty": "Advanced",
     "kyc_required": true,
     "participants_count": null,
-    "findings_count": 224,
+    "findings_count": 225,
     "repo_url": null,
     "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/09b8bf7d-cf98-44f2-27fc-b9037aadb700/public",
     "first_seen_at": null,
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "2096cd2aa6d651",
@@ -816,7 +777,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "18fac71f3c067b",
@@ -849,14 +810,14 @@
     "difficulty": "Advanced",
     "kyc_required": true,
     "participants_count": null,
-    "findings_count": 867,
+    "findings_count": 870,
     "repo_url": null,
     "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/91b00f2f-c2ce-468a-f6b1-13298dd51200/public",
     "first_seen_at": null,
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "e085eb46db54f2",
@@ -895,7 +856,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "750cf582059e1f",
@@ -928,14 +889,14 @@
     "difficulty": "Advanced",
     "kyc_required": true,
     "participants_count": null,
-    "findings_count": 863,
+    "findings_count": 865,
     "repo_url": null,
     "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/972937de-e6ee-4072-bb58-f92703b7df00/public",
     "first_seen_at": null,
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "6733dcef7a8317",
@@ -974,7 +935,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "4c638a3f061ae9",
@@ -1006,14 +967,14 @@
     "difficulty": "Intermediate",
     "kyc_required": true,
     "participants_count": null,
-    "findings_count": 769,
+    "findings_count": 775,
     "repo_url": null,
     "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/f09ac833-d918-4611-a85d-14a1aed50900/public",
     "first_seen_at": null,
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "1b770324837fcc",
@@ -1052,45 +1013,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
-  },
-  {
-    "id": "3e85f08c51afc7",
-    "title": "USDai Bug Bounty",
-    "platform": "Cantina",
-    "source": "cantina",
-    "url": "https://cantina.xyz/bounties/32e64f2e-5f01-4a0b-bbe3-76f32c17b99f",
-    "prize": "$100K USDC",
-    "prize_usd": 100000.0,
-    "prize_currency": "USDC",
-    "prize_raw": "100000.0 USDC",
-    "start_date": "2025-06-25T20:30:00Z",
-    "end_date": null,
-    "days_remaining": null,
-    "status": "ongoing",
-    "challenge_type": "bug_bounty",
-    "category": "Stablecoins & RWA",
-    "ecosystem": "EVM",
-    "languages": [
-      "Solidity"
-    ],
-    "tags": [
-      "cantina",
-      "public_bounty"
-    ],
-    "description": "USDai is an \\$PYUSD-backed stablecoin. Staked USDai (sUSDai) is a yield-bearing vault token backed by USDai \\$PYUSD yield from PayPal's incentives and loans against GPUs. Prohibited Actions - No Unauthorized Testing on Production Environments: Do not test vulnerabilities on mainnet or public testnet deployments without prior authorization. Use local test environments or private test setups. - No Public Disclosure Wi…",
-    "organizer": "USDAI",
-    "difficulty": "Advanced",
-    "kyc_required": true,
-    "participants_count": null,
-    "findings_count": 1204,
-    "repo_url": null,
-    "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/d76cdfeb-fb43-4aba-dc7c-f4171ea0ae00/public",
-    "first_seen_at": null,
-    "is_new": false,
-    "prize_delta_usd": 0.0,
-    "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "2b23a9019e36e2",
@@ -1129,7 +1052,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "46db655a78709c",
@@ -1161,14 +1084,14 @@
     "difficulty": "Advanced",
     "kyc_required": true,
     "participants_count": null,
-    "findings_count": 325,
+    "findings_count": 328,
     "repo_url": null,
     "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/b6fd462c-4d69-4dda-1ec5-0ee1db626c00/public",
     "first_seen_at": null,
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "287961b466cf9d",
@@ -1207,7 +1130,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "7e1dfe7b7aa928",
@@ -1246,7 +1169,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "4ef29930915b43",
@@ -1285,7 +1208,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "9e9069c71beb83",
@@ -1317,14 +1240,14 @@
     "difficulty": "Expert",
     "kyc_required": true,
     "participants_count": null,
-    "findings_count": 178,
+    "findings_count": 179,
     "repo_url": null,
     "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/55e2b469-c922-48d2-08d9-eab28bdf0a00/public",
     "first_seen_at": null,
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "bd8eda9a473afe",
@@ -1356,14 +1279,14 @@
     "difficulty": "Intermediate",
     "kyc_required": false,
     "participants_count": null,
-    "findings_count": 207,
+    "findings_count": 208,
     "repo_url": null,
     "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/6cd87a82-9b94-46ae-bff5-65f4969d7e00/public",
     "first_seen_at": null,
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "23cd5c79383edb",
@@ -1394,14 +1317,14 @@
     "difficulty": "Intermediate",
     "kyc_required": true,
     "participants_count": null,
-    "findings_count": 140,
+    "findings_count": 141,
     "repo_url": null,
     "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/c1f933ad-6648-4bad-fa77-cf7059bfb700/public",
     "first_seen_at": null,
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "320d723d16eda5",
@@ -1433,14 +1356,14 @@
     "difficulty": "Intermediate",
     "kyc_required": false,
     "participants_count": null,
-    "findings_count": 23,
+    "findings_count": 25,
     "repo_url": null,
     "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/eb90eb4f-0f78-4be5-0c64-8d543fcc2d00/public",
     "first_seen_at": null,
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   },
   {
     "id": "26fa8666bfccd3",
@@ -1472,13 +1395,13 @@
     "difficulty": "Intermediate",
     "kyc_required": true,
     "participants_count": null,
-    "findings_count": 597,
+    "findings_count": 600,
     "repo_url": null,
     "logo_url": "https://imagedelivery.net/wtv4_V7VzVsxpAFaxzmpbw/bd199b10-21e1-4a18-2936-96b20e3a2d00/public",
     "first_seen_at": null,
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-18T11:44:19Z"
+    "scraped_at": "2026-12-19T11:12:36Z"
   }
 ]

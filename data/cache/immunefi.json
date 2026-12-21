@@ -2838,7 +2838,8 @@
           "PoC Required"
         ],
         "featured": [
-          "Launched Recently"
+          "Launched Recently",
+          "Paid Recently"
         ]
       },
       "url": "/bug-bounty/yearnfinance/information/",
@@ -2875,8 +2876,7 @@
           "PoC Required"
         ],
         "featured": [
-          "Launched Recently",
-          "Paid Recently"
+          "Launched Recently"
         ]
       },
       "url": "/bug-bounty/enzymefinance/information/",
@@ -4610,8 +4610,7 @@
           "Vaults"
         ],
         "featured": [
-          "Launched Recently",
-          "Paid Recently"
+          "Launched Recently"
         ]
       },
       "url": "/bug-bounty/immunefi/information/",
@@ -4757,8 +4756,7 @@
           "PoC Required"
         ],
         "featured": [
-          "Launched Recently",
-          "Paid Recently"
+          "Launched Recently"
         ]
       },
       "url": "/bug-bounty/livepeer/information/",
@@ -5726,6 +5724,36 @@
       "pausedAt": null
     },
     {
+      "slug": "plyra",
+      "project": "Plyra",
+      "maxBounty": 1000,
+      "launchDate": "2026-12-21T13:30:00.000Z",
+      "kyc": true,
+      "tags": {
+        "language": [
+          "Solidity"
+        ],
+        "ecosystem": [
+          "Avalanche"
+        ],
+        "productType": [],
+        "programType": [
+          "Smart Contract"
+        ],
+        "projectType": [],
+        "general": [
+          "KYC Required",
+          "Paid Submissions",
+          "PoC Required"
+        ],
+        "featured": [
+          "Launched Recently"
+        ]
+      },
+      "url": "/bug-bounty/plyra/information/",
+      "pausedAt": null
+    },
+    {
       "slug": "ipor",
       "project": "IPOR",
       "maxBounty": 1000,
@@ -5813,7 +5841,7 @@
       "rewardsPool": 25000,
       "launchDate": "2026-12-08T10:00:00.000Z",
       "endDate": "2026-12-20T23:00:00.000Z",
-      "auditCompetitionStatus": "LIVE",
+      "auditCompetitionStatus": "EVALUATING",
       "url": "/audit-competition/audit-comp-polyester/information/"
     },
     {
@@ -5822,7 +5850,7 @@
       "rewardsPool": 21000,
       "launchDate": "2026-12-07T10:00:00.000Z",
       "endDate": "2026-12-20T23:00:00.000Z",
-      "auditCompetitionStatus": "LIVE",
+      "auditCompetitionStatus": "EVALUATING",
       "url": "/audit-competition/audit-comp-intmax-v3/information/"
     },
     {

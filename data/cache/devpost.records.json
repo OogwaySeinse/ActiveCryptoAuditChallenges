@@ -11,7 +11,7 @@
     "prize_raw": "₹ <span data-currency-value>100,000</span>",
     "start_date": "2027-01-08T00:00:00Z",
     "end_date": "2027-01-10T23:59:00Z",
-    "days_remaining": 20,
+    "days_remaining": 19,
     "status": "upcoming",
     "challenge_type": "hackathon",
     "category": "Web3 Building (General)",
@@ -29,7 +29,7 @@
     "organizer": "VIT Chennai",
     "difficulty": "Beginner",
     "kyc_required": null,
-    "participants_count": 41,
+    "participants_count": 43,
     "findings_count": null,
     "repo_url": null,
     "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/123/048/datas/medium_square.png",
@@ -37,7 +37,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-21T13:45:47Z"
+    "scraped_at": "2026-12-22T13:08:52Z"
   },
   {
     "id": "24c6d8e8d531e1",
@@ -51,7 +51,7 @@
     "prize_raw": "$CAD <span data-currency-value>2,223</span>",
     "start_date": "2027-02-21T00:00:00Z",
     "end_date": "2027-02-28T23:59:00Z",
-    "days_remaining": 69,
+    "days_remaining": 68,
     "status": "upcoming",
     "challenge_type": "hackathon",
     "category": "AI & Agents",
@@ -77,6 +77,6 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-21T13:45:47Z"
+    "scraped_at": "2026-12-22T13:08:52Z"
   }
 ]

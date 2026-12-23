@@ -42,8 +42,8 @@
       "pausedAt": null
     },
     {
-      "slug": "usdt0",
-      "project": "USDT0",
+      "slug": "tenet",
+      "project": "TENET",
       "maxBounty": 6000000,
       "launchDate": "2025-01-30T14:58:00.000Z",
       "kyc": true,
@@ -77,7 +77,7 @@
           "Launched Recently"
         ]
       },
-      "url": "/bug-bounty/usdt0/information/",
+      "url": "/bug-bounty/tenet/information/",
       "pausedAt": null
     },
     {
@@ -841,8 +841,7 @@
           "Premium Program"
         ],
         "featured": [
-          "Launched Recently",
-          "Paid Recently"
+          "Launched Recently"
         ]
       },
       "url": "/bug-bounty/compoundfinance/information/",
@@ -3280,10 +3279,12 @@
       "kyc": true,
       "tags": {
         "language": [
-          "Rust"
+          "Rust",
+          "Solidity"
         ],
         "ecosystem": [
-          "Solana"
+          "Solana",
+          "ETH"
         ],
         "productType": [
           "Insurance"
@@ -4686,46 +4687,6 @@
       "pausedAt": "2026-10-05T10:14:39.959Z"
     },
     {
-      "slug": "gammaswap",
-      "project": "GammaSwap",
-      "maxBounty": 40000,
-      "launchDate": "2023-09-29T20:00:00.000Z",
-      "kyc": false,
-      "tags": {
-        "language": [
-          "Solidity"
-        ],
-        "ecosystem": [
-          "Arbitrum"
-        ],
-        "productType": [
-          "AMM",
-          "DEX",
-          "Derivatives",
-          "Lending",
-          "Options",
-          "Perpetuals"
-        ],
-        "programType": [
-          "Smart Contract"
-        ],
-        "projectType": [
-          "Defi"
-        ],
-        "general": [
-          "Immunefi Standard",
-          "KYC Not Required",
-          "Paid Submissions",
-          "PoC Required"
-        ],
-        "featured": [
-          "Launched Recently"
-        ]
-      },
-      "url": "/bug-bounty/gammaswap/information/",
-      "pausedAt": null
-    },
-    {
       "slug": "livepeer",
       "project": "Livepeer",
       "maxBounty": 40000,
@@ -5342,8 +5303,7 @@
           "Primacy of Impact"
         ],
         "featured": [
-          "Launched Recently",
-          "Paid Recently"
+          "Launched Recently"
         ]
       },
       "url": "/bug-bounty/yo-protocol/information/",

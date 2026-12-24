@@ -11,7 +11,7 @@
     "prize_raw": "OVER $39,800 IN ESTIMATED EQUIVALENT PRIZE VALUE!\r\n\r\n1st Place:\r\n\r\n* 5× .xyz domains\r\n* 2× 12-month SkillBit subscriptions\r\n* 3× 12-month Campfire Security Hacker Club licenses\r\n* 1× kMAPTA exam voucher\r\n* 1× kWAPTA exam voucher\r\n* 5× No Starch Press ebook bundles\r\n* 2× 12-month Scrimba Pro subscriptions\r\n* 1× 010 Editor Home/Academic license (3 years of updates)\r\n* 1× White Knight Labs on-demand course + exam voucher (18+)\r\n* 2× 12-month Vulners Research Licenses\r\n\r\n2nd Place:\r\n\r\n* 4× .xyz domains\r\n* 2× 9-month SkillBit subscriptions\r\n* 3× 12-month Campfire Security Hacker Club licenses\r\n* 1× kMAPTA exam voucher\r\n* 3× No Starch Press ebook bundles\r\n* 2× 12-month Scrimba Pro subscriptions\r\n* 1× 010 Editor Home/Academic license (3 years of updates)\r\n* 2× 6-month White Knight Labs Academy Access Passes (18+)\r\n* 2× 6-month Vulners Research Licenses\r\n\r\n3rd Place:\r\n\r\n* 3× .xyz domains\r\n* 2× 6-month SkillBit subscriptions\r\n* 2× 12-month Campfire Security Hacker Club licenses\r\n* 1× kWAPTA exam voucher\r\n* 2× No Starch Press ebook bundles\r\n* 2× 12-month Scrimba Pro subscriptions\r\n* 1× 010 Editor Home/Academic license (3 years of updates)\r\n* 1× 6-month White Knight Labs Academy Access Pass (18+)\r\n* 2× 3-month Vulners Research Licenses\r\n\r\n4th Place:\r\n\r\n* 2× .xyz domains\r\n* 2× 3-month SkillBit subscriptions\r\n* 1× 12-month Campfire Security Hacker Club license\r\n* 1× kMAPTA exam voucher\r\n* 2× 12-month Scrimba Pro subscriptions\r\n* 2× 1-month Vulners Research Licenses\r\n\r\n5th Place:\r\n\r\n* 1× .xyz domain\r\n* 2× 1-month SkillBit subscriptions\r\n* 1× 12-month Campfire Security Hacker Club license\r\n* 1× kWAPTA exam voucher\r\n* 2× 12-month Scrimba Pro subscriptions\r\n* 2× 1-month Vulners Research Licenses\r\n\r\nCertificates:\r\n\r\n* Top 10 teams\r\n* Top 50 teams\r\n\r\n78 confirmed individual prizes, with additional prizes TBA!\r\n\r\nSponsor-specific eligibility, geographical and redemption restrictions apply. Prize values are estimated using retail prices and comparable commercial offerings, not cash prizes.\r\n\r\nFull details: https://ctf.idktheflag.sh/prizes/",
     "start_date": "2026-12-26T01:00:00Z",
     "end_date": "2026-12-28T04:59:59Z",
-    "days_remaining": 4,
+    "days_remaining": 3,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -28,7 +28,7 @@
     "organizer": "idktheflag",
     "difficulty": "Beginner",
     "kyc_required": null,
-    "participants_count": 145,
+    "participants_count": 161,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -36,7 +36,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-23T12:51:36Z"
+    "scraped_at": "2026-12-24T12:56:01Z"
   },
   {
     "id": "88896cb1ac07e4",
@@ -50,7 +50,7 @@
     "prize_raw": "Total prizes worth INR 250,000 (event-wide). Grand finale: 1st INR 40,000; 2nd INR 30,000; 3rd INR 20,000. Finalist perks and merit certificates worth INR 160,000; participation certificates.",
     "start_date": "2026-12-26T05:00:00Z",
     "end_date": "2026-12-27T17:00:00Z",
-    "days_remaining": 4,
+    "days_remaining": 3,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -67,7 +67,7 @@
     "organizer": "ISDF AIT",
     "difficulty": "Beginner",
     "kyc_required": null,
-    "participants_count": 24,
+    "participants_count": 28,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -75,7 +75,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-23T12:51:36Z"
+    "scraped_at": "2026-12-24T12:56:01Z"
   },
   {
     "id": "97701d8050c328",
@@ -89,7 +89,7 @@
     "prize_raw": "TBD",
     "start_date": "2026-12-27T20:00:00Z",
     "end_date": "2026-12-29T20:00:00Z",
-    "days_remaining": 6,
+    "days_remaining": 5,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -106,7 +106,7 @@
     "organizer": "pothloe cft",
     "difficulty": "Beginner",
     "kyc_required": null,
-    "participants_count": 40,
+    "participants_count": 43,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -114,7 +114,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-23T12:51:36Z"
+    "scraped_at": "2026-12-24T12:56:01Z"
   },
   {
     "id": "4dfdaa1355a20a",
@@ -128,7 +128,7 @@
     "prize_raw": "# THE FINAL EXPLOIT 2026 — ONLINE PRIZES\r\n\r\n**TOP 100 TEAMS • 103 PROFESSIONAL CERTIFICATION VOUCHERS • UP TO 253.1 BILLION AI TOKENS • UP TO 145 BILLION API REQUESTS • THOUSANDS OF REWARDS**\r\n\r\n# 1st Place — GLOBAL CHAMPION\r\n\r\n- 4× INE Certification Exam + 3-Month Premium\r\n- 4× Mile2 Ultimate Certification Exam & Training\r\n- 4× CertiProf CSFPC Certification Exam\r\n- 4× CertiGRC Professional Certification Program\r\n- 4× CertiGRC EHPC Certification Exam\r\n- 4× Ping Identity Professional Certification Exam\r\n- 4× BlackPerl DFIR BCSA Certification & Training\r\n- 1× CyberHX CAPT Certification Exam\r\n- 1× CyberHELP Asia CPTE Certification Exam\r\n- 1× CertLabz Professional Certification Exam\r\n- 1× GASQ A4Q Security Essentials Certification Exam\r\n- 1× Akrela / Sturtle Security Certification Exam\r\n- The XSS Rat Endless Updates Bundle for every team member — All Current & Future Courses and Certifications\r\n- 4× CTI Academy Premium — 3 Months\r\n- 2× ThinkCyber Cyberium Training\r\n- 2× Xploit Academy XFSA — 1 Year\r\n- 4× Xploit Academy PRO — 1 Year\r\n- 1× White Knight Labs Academy — 6 Months\r\n- 2× Scrimba Pro — 1 Year\r\n- 4× HackTheKnowledge Ultimate — 30 Days\r\n- 1× HackTheKnowledge Pro — 30 Days\r\n- 4× Campfire Security Hacker Club — 1 Year\r\n- 4× TrustStack Academy DFIR Training\r\n- 1× Erkab Skills Web Security Training — 30 Hours\r\n- 1× MyCyberWay MCWBTA Training\r\n- 2× PlayCISO Pro — 1 Year\r\n- 4× Veltrix Training & Internship — 3 Months\r\n- 1× Netanix Lab Full Training Scholarship\r\n- 4× Crypto Forensic Technology DFIR Training\r\n- 4× CTFROOM Premium — 3 Months\r\n- 2× BlueTeam Academy Incident Response with AI Training\r\n- 1× SEKTOR7 Maldev Essentials Training\r\n- 1× Antisyphon John Strand Professional Training\r\n- 1× Antisyphon $100 Store Voucher\r\n- 1× Backdoors & Breaches Core Deck\r\n- 1× ROCK KOREA Professional Webinar & Consultation\r\n- 2× InfoSec4TC Gold — 1 Year\r\n- 4× Ilaria Digital School Full Diploma Scholarships\r\n- 4× Ilaria Digital School Training Scholarships\r\n- 1× CINPAA Full Training Scholarship\r\n- 2× TrusterLabs Training Packages — 10 Courses\r\n- 2× OpenDefenders Lab Access — 6 Months\r\n- 2× OpenDefenders EDR Access — 10 Days\r\n- 1× Instituto Superior de Inteligencia Training Scholarship\r\n- 4× CYRIN Cybersecurity Training — 30 Days\r\n- 1× ILFAL All-Access — 2 Months\r\n- 1× Zulfah Academy Full Training Scholarship\r\n- 4× Exegol Pro Licenses — 1 Year\r\n- 4× Arsenal Recon Licenses — 1 Year\r\n- 4× VisioForge Licenses — 1 Year\r\n- 12 Total Months of HackerDNA Pro\r\n- 1× Vulners Research License — 1 Year\r\n- 1× ntopng Enterprise XL License — 6 Months\r\n- 1× Netlas Business License — 6 Months\r\n- 2× Qualflare Licenses — 1 Year\r\n- 4× NakodaX Document Protection Licenses — 1 Year\r\n- 1× NakodaX GovernorAI Studio — 3 Months\r\n- 1× Hopper Disassembler License\r\n- 4× Whitespots Educational Licenses — 6 Months\r\n- 1× Paraben Annual Membership & Training\r\n- 1× 010 Editor License — 3 Years of Updates\r\n- 4× Vorant Analyst — 6 Months\r\n- 4× Uptimely Pro — 3 Months\r\n- 2× Lampyre Annual Licenses\r\n- 1× Lampyre Monthly License\r\n- 1× Jsmon Security Pro — 2 Months\r\n- 1× LetsBot Team Plan — 3 Months\r\n- 1× Redproof Launch Audit\r\n- 1× Agentboxd Team — 6 Months\r\n- 4× CoralBricks $50 AI Credits — $200 Total\r\n- 2× Maximo AI Kydanet Plus — 1 Month\r\n- 1× XHack AI — 1 Month\r\n- 1 BILLION Dahono Router AI Tokens — Standard Models\r\n- Up to 2 BILLION Netra Runtime DeepSeek V4.1 Flash Tokens for four selected eligible adult members\r\n- Up to 3 BILLION Combined AI Tokens\r\n- 400 MILLION BlockReq Professional RPC API Requests\r\n\r\n**+ ALL APPLICABLE TOP 50 & TOP 100 REWARDS**\r\n\r\n---\r\n\r\n# 2nd Place\r\n\r\n- 1× INE Certification Exam + 3-Month Premium\r\n- 2× Mile2 Ultimate Certification Exam & Training\r\n- 3× CertiProf CSFPC Certification Exam\r\n- 2× CertiGRC Professional Certification Program\r\n- 2× CertiGRC EHPC Certification Exam\r\n- 3× Ping Identity Professional Certification Exam\r\n- 2× BlackPerl DFIR BCSA Certification & Training\r\n- 1× CyberHX CAPT Certification Exam\r\n- 1× CertLabz Professional Certification Exam\r\n- 1× GASQ A4Q Security Essentials Exam\r\n- The XSS Rat CWAP Exam & Training or Bug Bounty Hunter's Path for every team member\r\n- 3× CTI Academy Premium\r\n- 2× ThinkCyber Cyberium Training\r\n- 1× Xploit Academy XFSA\r\n- 2× Xploit Academy PRO\r\n- 1× White Knight Labs Academy\r\n- 1× Scrimba Pro — 1 Year\r\n- 3× HackTheKnowledge Pro\r\n- 2× Campfire Security Hacker Club\r\n- 4× TrustStack Academy DFIR Training\r\n- 1× Erkab Skills Web Security Training\r\n- 1× PlayCISO Pro\r\n- 3× Veltrix Training & Internship\r\n- 4× Crypto Forensic Technology DFIR Training\r\n- 4× CTFROOM Premium — 2 Months\r\n- 1× BlueTeam Academy Training\r\n- 1× SEKTOR7 Maldev Essentials Training\r\n- 1× Antisyphon John Strand Training\r\n- 1× Antisyphon $100 Store Voucher\r\n- 1× Backdoors & Breaches Core Deck\r\n- 1× ROCK KOREA Webinar\r\n- 1× InfoSec4TC Gold\r\n- 2× Ilaria Full Diploma Scholarships\r\n- 4× Ilaria Training Scholarships\r\n- 1× CINPAA Training Scholarship\r\n- 2× TrusterLabs Training Packages — 10 Courses\r\n- 1× OpenDefenders Lab Access\r\n- 1× OpenDefenders EDR Access\r\n- 4× CYRIN Cybersecurity Training\r\n- 1× ILFAL All-Access\r\n- 1× Zulfah Academy Training Scholarship\r\n- 2× Arsenal Recon Annual Licenses\r\n- 4× VisioForge Annual Licenses\r\n- 1× Vulners Research — 6 Months\r\n- 1× ntopng Enterprise XL\r\n- 1× Netlas Business\r\n- 1× Qualflare Annual License\r\n- 2× NakodaX Document Protection Licenses\r\n- 1× NakodaX GovernorAI Studio\r\n- 2× Whitespots Educational Licenses\r\n- 3× Vorant Analyst\r\n- 3× Uptimely Pro\r\n- 1× Lampyre Annual License\r\n- 1× Lampyre Monthly License\r\n- 1× Jsmon Pro — 2 Months\r\n- 1× LetsBot Team Plan — 3 Months\r\n- 1× Redproof Launch Audit\r\n- 1× Agentboxd Team — 6 Months\r\n- 3× CoralBricks $50 AI Credits — $150 Total\r\n- 1× Kydanet Plus\r\n- 1× XHack AI\r\n- 1 BILLION Dahono Router AI Tokens\r\n- Up to 2 BILLION Netra Runtime DeepSeek V4.1 Flash Tokens for four selected eligible adult members\r\n- 400 MILLION BlockReq Professional RPC API Requests\r\n\r\n**+ ALL APPLICABLE TOP 50 & TOP 100 REWARDS**\r\n\r\n---\r\n\r\n# 3rd Place\r\n\r\n- 1× INE Certification Exam + 3-Month Premium\r\n- 1× Mile2 Certification Exam & Training\r\n- 2× CertiProf CSFPC Certification Exam\r\n- 1× CertiGRC Professional Certification Program\r\n- 1× CertiGRC EHPC Certification Exam\r\n- 2× Ping Identity Professional Certification Exam\r\n- 1× BlackPerl DFIR BCSA Certification & Training\r\n- 1× CyberHX CAPT Certification Exam\r\n- The XSS Rat CWAP Exam & Training or Bug Bounty Hunter's Path for every team member\r\n- 2× CTI Academy Premium\r\n- 1× ThinkCyber Cyberium Training\r\n- 1× Xploit Academy XFSA\r\n- 2× Xploit Academy PRO\r\n- 1× White Knight Labs Academy\r\n- 1× Scrimba Pro — 1 Year\r\n- 2× HackTheKnowledge Pro\r\n- 1× Campfire Security Hacker Club\r\n- 4× TrustStack Academy DFIR Training\r\n- 3× Veltrix Training & Internship\r\n- 4× Crypto Forensic Technology DFIR Training\r\n- 4× CTFROOM Premium — 1 Month\r\n- 1× BlueTeam Academy Training\r\n- 1× SEKTOR7 Maldev Essentials Training\r\n- 1× Antisyphon John Strand Training\r\n- 1× InfoSec4TC Gold\r\n- 1× Ilaria Full Diploma Scholarship\r\n- 3× Ilaria Training Scholarships\r\n- 1× CINPAA Training Scholarship\r\n- 2× TrusterLabs Training Packages — 10 Courses\r\n- 1× OpenDefenders Lab Access\r\n- 1× OpenDefenders EDR Access\r\n- 4× CYRIN Cybersecurity Training\r\n- 1× ILFAL All-Access\r\n- 1× Zulfah Academy Training Scholarship\r\n- 1× Arsenal Recon Annual License\r\n- 4× VisioForge Annual Licenses\r\n- 1× Vulners Research — 3 Months\r\n- 1× ntopng Enterprise XL\r\n- 1× Netlas Business\r\n- 1× Qualflare Annual License\r\n- 1× NakodaX Document Protection License\r\n- 2× Whitespots Educational Licenses\r\n- 2× Vorant Analyst\r\n- 2× Uptimely Pro\r\n- 1× Lampyre Annual License\r\n- 1× Lampyre Monthly License\r\n- 1× Jsmon Pro — 2 Months\r\n- 1× LetsBot Team Plan — 3 Months\r\n- 1× Redproof Launch Audit\r\n- 1× Agentboxd Team — 6 Months\r\n- 2× CoralBricks $50 AI Credits — $100 Total\r\n- 1× Kydanet Plus\r\n- 1 BILLION Dahono Router AI Tokens\r\n- Up to 2 BILLION Netra Runtime DeepSeek V4.1 Flash Tokens for four selected eligible adult members\r\n- 400 MILLION BlockReq Professional RPC API Requests\r\n\r\n**+ ALL APPLICABLE TOP 50 & TOP 100 REWARDS**\r\n\r\n---\r\n\r\n# 4th–10th Place — DIAMOND TEAMS\r\n\r\n- 7× ntopng Enterprise XL Licenses — 6 Months\r\n- 1× Mile2 Certification Exam & Training\r\n- 3× CertiProf Certification Exams\r\n- 1× CertiGRC Professional Certification Program\r\n- 1× CertiGRC EHPC Certification Exam\r\n- 2× Ping Identity Professional Certification Exams\r\n- 1× BlackPerl DFIR BCSA Certification & Training\r\n- 3× CTI Academy Premium\r\n- 1× ThinkCyber Cyberium Training\r\n- 2× Xploit Academy PRO\r\n- 1× Scrimba Pro\r\n- 3× HackTheKnowledge Pro\r\n- 1× Campfire Security Hacker Club\r\n- 8× TrustStack Academy DFIR Training\r\n- 1× PlayCISO Pro\r\n- 3× Veltrix Training & Internship\r\n- 1× BlueTeam Academy Training\r\n- 1× ROCK KOREA Webinar\r\n- 1× InfoSec4TC Gold\r\n- 1× Ilaria Full Diploma Scholarship\r\n- 6× Ilaria Training Scholarships\r\n- 4× TrusterLabs Training Packages — 20 Courses\r\n- 8× CYRIN Cybersecurity Training Passes for 4th–5th Place\r\n- 1× OpenDefenders Lab Access\r\n- 1× OpenDefenders EDR Access\r\n- 1× Netlas Business\r\n- 2× Qualflare Annual Licenses\r\n- 1× Arsenal Recon Annual License\r\n- 1× NakodaX Document Protection License\r\n- 2× Whitespots Educational Licenses\r\n- 4× Vorant Analyst\r\n- 3× Uptimely Pro\r\n- 1× Lampyre Monthly License\r\n- 3× CoralBricks $50 AI Credits\r\n- 4× Jsmon Pro — 1 Month\r\n- 28× Crypto Forensic Technology 80% Scholarships\r\n- 2.8 BILLION BlockReq Professional RPC API Requests\r\n\r\n**+ ALL APPLICABLE TOP 50 & TOP 100 REWARDS**\r\n\r\n---\r\n\r\n# 11th–50th Place — GOLD TEAMS\r\n\r\n- 2× CertiProf CSFPC Certification Exams\r\n- 3× CTI Academy Premium\r\n- 1× ThinkCyber Cyberium Training\r\n- 2× Xploit Academy PRO\r\n- 1× Scrimba Pro\r\n- 3× HackTheKnowledge Pro\r\n- 10× TrustStack Academy DFIR Training\r\n- 3× Veltrix Training & Internship\r\n- 1× BlueTeam Academy Training\r\n- 1× InfoSec4TC Gold\r\n- 7× Ilaria Training Scholarships\r\n- 4× TrusterLabs Training Packages — 20 Courses\r\n- 1× OpenDefenders Lab Access\r\n- 1× OpenDefenders EDR Access\r\n- 2× Qualflare Annual Licenses\r\n- 4× Vorant Analyst\r\n- 2× Uptimely Pro\r\n- 2× CoralBricks $50 AI Credits\r\n- 2× Jsmon Pro — 1 Month\r\n- 20× Crypto Forensic Technology 80% Scholarships for ranks 11–15\r\n- 9 BILLION BlockReq Professional RPC API Requests\r\n\r\n**+ ALL APPLICABLE TOP 50 & TOP 100 REWARDS**\r\n\r\n---\r\n\r\n# 51st–100th Place — SILVER TEAMS\r\n\r\n- 50× BlockReq Professional Packs — 100 MILLION RPC API Requests per team\r\n- 5 BILLION BlockReq Professional RPC API Requests in Total\r\n- 1× HackTheKnowledge Pro\r\n- 4× TrustStack Academy DFIR Training\r\n- 4× Ilaria Training Scholarships\r\n- 2× Vorant Analyst\r\n- 1× Uptimely Pro\r\n\r\n**+ ALL APPLICABLE TOP 100 REWARDS**\r\n\r\n---\r\n\r\n# TOP 50 TEAMS — EXCLUSIVE REWARDS\r\n\r\n- 50× Replit $100 Credits — $5,000 Total (Pending Final Confirmation)\r\n- 50× Redproof Professional Security Services — 5 Launch Audits + 45 Launch Scans\r\n- 50× LetsBot Team Plans — $8,344 Total Value\r\n- Up to 300× The XSS Rat Ultimate Bug Bounty Guide\r\n- Up to 200× RxCloud CyberLab Permanent Achievement Entitlements — Finalist Eligibility Applies\r\n- Software Verify Developer Suite Licenses — Subject to Finalist Eligibility Approval\r\n- Up to 200× Wingware Wing Pro Perpetual Licenses\r\n- Up to 200× RatCTF Premium — 1 Month\r\n- Up to 200× BlockReq Growth Packs\r\n- Up to 5 BILLION BlockReq Growth RPC API Requests\r\n- Up to 200× Agentboxd Builder — 30 Days\r\n- Up to 200× n8n Cloud Pro — 1 Month\r\n- Up to 100 BILLION Netra Runtime DeepSeek V4.1 Flash Tokens across selected eligible adult members\r\n- 100,000 WhoisXML API Credits across 10 eligible teams — Subject to Online Allocation Approval\r\n\r\n**+ ALL APPLICABLE TOP 100 REWARDS**\r\n\r\n---\r\n\r\n# TOP 100 TEAMS — MASSIVE REWARDS\r\n\r\n- 100× ntopng Enterprise M Licenses — 6 Months\r\n- 100× Amnezia VPN Premium — 1 Year\r\n- 180× BlockReq Professional Packs across the global ranking\r\n- 18 BILLION BlockReq Professional RPC API Requests\r\n- Up to 400× Wingware Wing Pro Perpetual Software Licenses\r\n- Up to 400× The XSS Rat RatCTF Premium — 1 Month\r\n- Up to 400× BlockReq Growth Packs\r\n- Up to 10 BILLION BlockReq Growth RPC API Requests\r\n- Up to 400× Agentboxd Builder — 30 Days\r\n- Up to 400× n8n Cloud Pro — 1 Month\r\n- Up to 350× Free .xyz Domain Registrations — 1 Year\r\n- Up to 75× Maximo AI Kydanet Waitlist-Skip Invitations\r\n- Up to 200 BILLION Netra Runtime DeepSeek V4.1 Flash Tokens across 400 selected eligible adult members\r\n- CySec Academy MITRE ATT&CK Training Courses\r\n- CySec Academy Premium Hands-On Labs — 6 Weeks\r\n- The XSS Rat CAPIJ Certification Exams — Pending Code Delivery\r\n- The XSS Rat Cybersecurity Introduction Bundles — Pending Code Delivery\r\n- The XSS Rat Live Cybersecurity Workshop\r\n- Mile2 BCAA Conference Access\r\n- Mile2 Educational Webinar\r\n- Zulfah Academy Cybersecurity Masterclass\r\n\r\n**EXTENDED REWARD INVENTORY AVAILABLE BEYOND THE TOP 100**\r\n\r\n- Up to 5,000× Wingware Wing Pro Perpetual Software Licenses\r\n- Up to 5,000× RatCTF Premium Subscriptions\r\n- Up to 5,000× BlockReq Growth Packs\r\n- 125 BILLION BlockReq Growth RPC API Requests\r\n- Up to 500× Netra Runtime DeepSeek V4.1 Flash Allocations\r\n- 500 MILLION AI Tokens per selected eligible adult recipient\r\n- Up to 250 BILLION Netra Runtime AI Tokens\r\n- Up to 500× Agentboxd Builder Subscriptions\r\n- Up to 500× n8n Cloud Pro Subscriptions\r\n- CySec Academy Training & Premium Labs for all eligible participants\r\n\r\n---\r\n\r\n# JORDANIAN UNIVERSITY DIVISION\r\n\r\n## 1st Place\r\n\r\n- 1× INE Certification Exam + 3-Month Premium\r\n- 1× Mile2 Certification Exam & Training\r\n- 1× CertiProf Certification Exam\r\n- 1× CertiGRC Professional Certification Program\r\n- 1× CertiGRC EHPC Certification Exam\r\n- 1× Ping Identity Professional Certification Exam\r\n- 2× CyberHELP Asia CPTE Certification Exams\r\n- 1× CertLabz Certification Exam\r\n- 1× GASQ A4Q Certification Exam\r\n- 2× CTI Academy Premium\r\n- 1× ThinkCyber Cyberium Training\r\n- 1× Xploit Academy PRO\r\n- 1× Scrimba Pro\r\n- 1× HackTheKnowledge Pro\r\n- 1× Campfire Security Hacker Club\r\n- 3× TrustStack Academy DFIR Training\r\n- 1× Erkab Skills Training\r\n- 1× Veltrix Training & Internship\r\n- 1× BlueTeam Academy Training\r\n- 1× ROCK KOREA Webinar\r\n- 1× InfoSec4TC Gold\r\n- 1× Ilaria Full Diploma Scholarship\r\n- 1× Ilaria Training Scholarship\r\n- 1× TrusterLabs Training Package\r\n- 1× OpenDefenders Lab Access\r\n- 1× OpenDefenders EDR Access\r\n- 1× Zulfah Academy Training Scholarship\r\n- 1× Qualflare Annual License\r\n- 1× NakodaX Document Protection\r\n- 1× Whitespots Educational License\r\n- 1× Vorant Analyst\r\n- 1× Uptimely Pro\r\n- 1× CoralBricks $50 AI Credits\r\n- 1× Kydanet Plus\r\n- 400 MILLION BlockReq Professional RPC API Requests\r\n\r\n## 2nd Place\r\n\r\n- 1× CertiProf Certification Exam\r\n- 1× Ping Identity Professional Certification Exam\r\n- 1× CyberHELP Asia CPTE Certification Exam\r\n- 2× TrustStack Academy DFIR Training\r\n- 1× Veltrix Training & Internship\r\n- 1× Ilaria Training Scholarship\r\n- 1× TrusterLabs Training Package\r\n- 1× Uptimely Pro\r\n- 1× CoralBricks $50 AI Credits\r\n- 200 MILLION BlockReq Professional RPC API Requests\r\n\r\n## 3rd Place\r\n\r\n- 1× CyberHELP Asia CPTE Certification Exam\r\n- 1× TrustStack Academy DFIR Training\r\n- 1× Ilaria Training Scholarship\r\n- 100 MILLION BlockReq Professional RPC API Requests\r\n\r\n---\r\n\r\n# JORDANIAN SCHOOL DIVISION\r\n\r\n## 1st Place\r\n\r\n- 1× CertiProf CSFPC Certification Exam\r\n- 1× CTI Academy Premium\r\n- 1× ThinkCyber Cyberium Training\r\n- 1× Xploit Academy PRO\r\n- 1× Scrimba Pro — 1 Year\r\n- 1× HackTheKnowledge Pro\r\n- 1× InfoSec4TC Gold\r\n- 1× Ilaria Training Scholarship\r\n- 1× TrusterLabs Training Package — 5 Courses\r\n- 1× Uptimely Pro\r\n- 200 MILLION BlockReq Professional RPC API Requests\r\n\r\n## 2nd Place\r\n\r\n- 1× CertiProf CSFPC Certification Exam\r\n- 1× Scrimba Pro — 1 Year\r\n- 1× Ilaria Training Scholarship\r\n- 1× TrusterLabs Training Package — 5 Courses\r\n- 100 MILLION BlockReq Professional RPC API Requests\r\n\r\n## 3rd Place\r\n\r\n- Wingware Wing Pro Perpetual Licenses for eligible members\r\n- RatCTF Premium for eligible members\r\n- BlockReq Growth API Packs for eligible members\r\n- CySec Academy Training & Labs\r\n\r\n---\r\n\r\n# WOMEN-ONLY DIVISION\r\n\r\n## 1st Place\r\n\r\n- 1× Mile2 Certification Exam & Training\r\n- 1× CertiProf Certification Exam\r\n- 1× CertiGRC Professional Certification Program\r\n- 1× CertiGRC EHPC Certification Exam\r\n- 1× Ping Identity Professional Certification Exam\r\n- 1× BlackPerl DFIR BCSA Certification & Training\r\n- 1× CyberHX CAPT Certification Exam\r\n- 1× CertLabz Certification Exam\r\n- 1× GASQ A4Q Certification Exam\r\n- 1× Akrela Certification Exam\r\n- 1× CTI Academy Premium\r\n- 1× ThinkCyber Cyberium Training\r\n- 1× Xploit Academy XFSA\r\n- 1× Xploit Academy PRO\r\n- 1× Scrimba Pro\r\n- 1× HackTheKnowledge Pro\r\n- 1× Campfire Security Hacker Club\r\n- 2× TrustStack Academy DFIR Training\r\n- 1× Erkab Skills Training\r\n- 1× PlayCISO Pro\r\n- 1× Veltrix Training & Internship\r\n- 1× BlueTeam Academy Training\r\n- 1× Antisyphon Professional Training\r\n- 1× ROCK KOREA Webinar\r\n- 1× InfoSec4TC Gold\r\n- 1× Ilaria Full Diploma Scholarship\r\n- 1× Ilaria Training Scholarship\r\n- 1× TrusterLabs Training Package\r\n- 1× OpenDefenders Lab Access\r\n- 1× OpenDefenders EDR Access\r\n- 1× ILFAL All-Access\r\n- 1× Zulfah Academy Training Scholarship\r\n- 1× Arsenal Recon Annual License\r\n- 1× NakodaX Document Protection\r\n- 1× NakodaX GovernorAI Studio\r\n- 1× Whitespots Educational License\r\n- 1× Vorant Analyst\r\n- 1× Uptimely Pro\r\n- 1× CoralBricks $50 AI Credits\r\n- 1× Kydanet Plus\r\n- 1× XHack AI\r\n- 400 MILLION BlockReq Professional RPC API Requests\r\n\r\n## 2nd Place\r\n\r\n- 1× CertiProf Certification Exam\r\n- 1× Ping Identity Professional Certification Exam\r\n- 1× CTI Academy Premium\r\n- 1× TrustStack Academy DFIR Training\r\n- 1× Veltrix Training & Internship\r\n- 1× InfoSec4TC Gold\r\n- 1× Ilaria Training Scholarship\r\n- 1× TrusterLabs Training Package\r\n- 1× Uptimely Pro\r\n- 1× CoralBricks $50 AI Credits\r\n- 200 MILLION BlockReq Professional RPC API Requests\r\n\r\n## 3rd Place\r\n\r\n- 1× TrustStack Academy DFIR Training\r\n- Wingware Wing Pro Perpetual Licenses for eligible members\r\n- RatCTF Premium for eligible members\r\n- CySec Academy Training & Labs\r\n- 100 MILLION BlockReq Professional RPC API Requests\r\n\r\n---\r\n\r\n# SPECIAL CATEGORY AWARDS\r\n\r\n## AI Security\r\n\r\n- 5× IteraCompute Auto — 20 MILLION AI Tokens per verified eligible winner\r\n- 100 MILLION IteraCompute Auto Tokens — 30 Days\r\n- 2× NakodaX GovernorAI Studio — 3 Months\r\n- 2× Maximo AI Kydanet Plus\r\n- 1× ILFAL All-Access\r\n- 1× XHack AI\r\n- 2× CoralBricks $50 AI Credits\r\n- 100 MILLION BlockReq Professional RPC API Requests\r\n\r\n## Reverse Engineering & Malware Analysis\r\n\r\n- 4× Sigreturn Labs Professional Training Scholarships — €5,960 Total Value\r\n- 2× SEKTOR7 Maldev Essentials Training\r\n- 1× Hopper Disassembler License\r\n- 1× 010 Editor License\r\n\r\n## Digital Forensics & Incident Response\r\n\r\n- 1× BlackPerl DFIR BCSA Certification & Training\r\n- 6× TrustStack Academy DFIR Training\r\n- 2× BlueTeam Academy Incident Response with AI Training\r\n- 1× Arsenal Recon Annual License\r\n- 2× OpenDefenders Lab Access\r\n- 2× OpenDefenders EDR Access\r\n\r\n## OSINT\r\n\r\n- 3× OpenOSINT Investigator Board Credit Packs — 60 Credits Total\r\n- 10× UserSearch Standard — 1 Month\r\n- 1× Lampyre Annual License\r\n- 1× Lampyre Monthly License\r\n- 4× Vorant Analyst — 6 Months\r\n- 1× Instituto Superior de Inteligencia Training Scholarship\r\n\r\n## Web Security\r\n\r\n- 1× Akrela Professional Certification Exam\r\n- 1× CyberHX CAPT Certification Exam\r\n- 1× MyCyberWay MCWBTA Training\r\n- 1× White Knight Labs Academy\r\n- 1× Qualflare Annual License\r\n- 100 MILLION BlockReq Professional RPC API Requests\r\n\r\n## Best Write-ups\r\n\r\n- 2× Maximo AI Kydanet Plus\r\n- 1× Netlas Business License\r\n- 100 MILLION BlockReq Professional RPC API Requests\r\n\r\n---\r\n\r\n# ADDITIONAL ONLINE PRIZES — PENDING FINAL CONFIRMATION\r\n\r\n- 50× Replit $100 Credits — $5,000 Total, allocated to the Top 50\r\n- 5× EXIN ISFS Certification Exams\r\n- 3× EXIN AISP Certification Exams\r\n- 3× CYBRIXEN CCSA Certification Exams\r\n- 7× CYBRIXEN CCCD Certification Exams\r\n- 10× HackMeFirst Professional Training & Certification Exam Packages\r\n- 5× CertiGhost Academy Full Scholarships — €12,500 Proposed Value\r\n- 3× GuardianX Full Training Scholarships\r\n- 5× Evolution5 Training Scholarships\r\n- 20× O-Range Cybersecurity Training Scholarships\r\n- 20× KS DB Merge Tools Perpetual Software Licenses\r\n- 10× OSINT Search Engine Premium Licenses — 1 Year\r\n- 3× Arab Data Hub Full Training Scholarships\r\n- 20× Top Billing ₹2,000 API Credits\r\n- 120× Top Billing ₹500 API Credits\r\n- ₹100,000 Total Top Billing API Credits\r\n- 950 VoxiHost Credits — Unit & Allocation Pending\r\n- 1× Trinity Technology Professional Security Assessment — $3,000 Indicative Value\r\n- Up to $1,200 Caido Software Sponsorship\r\n- Up to 10 Additional PlayCISO Annual Memberships\r\n- Potential 50–100 Additional TrusterLabs Training Packages\r\n- 12× Whitespots License Extensions from 6 Months to 1 Year\r\n- EasyEDA / JLCPCB PCB Manufacturing Vouchers\r\n- EasyEDA / JLCPCB 3D Printing Vouchers\r\n- EasyEDA / JLCPCB CNC Manufacturing Vouchers\r\n- EasyEDA / JLCPCB Electronic Component Vouchers\r\n- Penetrify Security Assessment Credits for Top 3 Teams\r\n- inference.sh AI Credits\r\n- OpenRoot Developer Rewards\r\n- Hanzo AI Rewards\r\n- Flaem Rewards\r\n- VulCode Rewards\r\n- TraceBash Software Rewards\r\n- True Masters Qalam Masters Software Vouchers\r\n- Academia de Ciberseguridad México Training Vouchers\r\n\r\n---\r\n\r\n# EXCLUSIVE DISCOUNTS & PARTIAL SCHOLARSHIPS\r\n\r\n- 5,000× SmartNet 20% VPS Discount Vouchers\r\n- 5,000× SmartNet 30% VPS Discount Vouchers\r\n- 60× Banana Pi $6 M5 Purchase Discount Vouchers\r\n- 40× Banana Pi $6 M8A Purchase Discount Vouchers\r\n- 48× Crypto Forensic Technology 80% Training Scholarships for ranks 4–15\r\n- Crypto Forensic Technology 50% Training Scholarships for other eligible participants\r\n- 4× Netanix Lab 80% Training Scholarships\r\n- 15× Blockchain Council 50% Scholarships — Pending\r\n- 5× Zulfah Academy 50% Tuition Scholarships\r\n- Zulfah Academy 20% Community Training Discount\r\n- INE 30% Subscription Discount\r\n- SEKTOR7 Institute 15% Training Discount\r\n- CyberHELP Asia 50% Training Discount\r\n- Instituto Superior de Inteligencia 20% Training Discount\r\n- EXIN 20% Certification Discount — Pending\r\n- GuardianX 70% Training Discount — Pending\r\n- Arab Data Hub 40% Training Discount — Pending\r\n- CYBRIXEN 40% Training Discount for eligible warm-up participants — Pending\r\n- Algoverse AI Research 15% Participant Scholarships — Pending\r\n- Algoverse AI Research 30% Winner Scholarships — Pending\r\n- Hackinetix Exclusive Cybersecurity Training Discounts — Terms Pending\r\n- HackTheKnowledge Training Discounts — Terms Pending\r\n- PlayCISO Subscription Discounts\r\n- Redproof Security Service Discounts — Terms Pending\r\n- BlackPerl DFIR Training Discounts — Terms Pending\r\n- CySec Academy CompTIA Certification Discounts\r\n- CySec Academy PECB Certification Discounts\r\n\r\n---\r\n\r\n**MORE PRIZES TBA.**\r\n\r\nRank-range prizes are shared allocations unless explicitly stated per team. Top 50, Top 100 and extended participant allocations overlap and are counted only once. All rewards are subject to sponsor approval, age and academic eligibility, availability and redemption terms. Pending offers are not guaranteed. AI credits are for eligible post-competition educational use.\r\n\r\n**THE FINAL EXPLOIT 2026**\r\n\r\nDecember 29–31, 2026 | 48 Hours | Free Registration\r\n\r\nhttps://ctf.voidteamjo.com/\r\n\r\n**0xV01D — BEYOND BORDERS.**",
     "start_date": "2026-12-29T12:00:00Z",
     "end_date": "2026-12-31T12:00:00Z",
-    "days_remaining": 7,
+    "days_remaining": 6,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -145,7 +145,7 @@
     "organizer": "OxV01D",
     "difficulty": "Beginner",
     "kyc_required": null,
-    "participants_count": 77,
+    "participants_count": 79,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -153,7 +153,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-23T12:51:36Z"
+    "scraped_at": "2026-12-24T12:56:01Z"
   },
   {
     "id": "fbbe4168029890",
@@ -167,7 +167,7 @@
     "prize_raw": "The top three teams and the best write-up will receive the following prizes:\r\n1st Place: 40,000 SATS\r\n2nd Place: 30,000 SATS\r\n3rd Place: 25,000 SATS\r\n\r\nBest Write-Up: 25,000 SATS (awarded to the team with the most detailed and insightful post-event write-up, as judged by GaianSpace)",
     "start_date": "2027-01-02T18:00:00Z",
     "end_date": "2027-01-03T18:00:00Z",
-    "days_remaining": 11,
+    "days_remaining": 10,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -184,7 +184,7 @@
     "organizer": "GaianSpace",
     "difficulty": "Intermediate",
     "kyc_required": null,
-    "participants_count": 11,
+    "participants_count": 13,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -192,46 +192,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-23T12:51:36Z"
-  },
-  {
-    "id": "7208e33b5b8dab",
-    "title": "BearcatCTF 2027",
-    "platform": "CTFtime",
-    "source": "ctftime",
-    "url": "https://ctftime.org/event/3542/",
-    "prize": "Prizes (see page)",
-    "prize_usd": 0.0,
-    "prize_currency": "USD",
-    "prize_raw": "Prizes are only available to in person participants, see the website for more information.",
-    "start_date": "2027-01-06T17:00:00Z",
-    "end_date": "2027-01-07T17:00:00Z",
-    "days_remaining": 15,
-    "status": "upcoming",
-    "challenge_type": "ctf",
-    "category": "Cryptography & CTF",
-    "ecosystem": "Multi-chain / General",
-    "languages": [
-      "Python"
-    ],
-    "tags": [
-      "cryptography",
-      "ctftime",
-      "jeopardy"
-    ],
-    "description": "This is Cyber@UC's fourth year running this cybersecurity CTF competition and we are excited for what is planned this year. We have a range of challenges suitable for all skill levels. We encourage beginners as well as hardcore competitors to participate. The event is held online, but you can choose to participate in-person as well, there will be prizes only for those participating in person. See our site for more i…",
-    "organizer": "Cyber@UC",
-    "difficulty": "Beginner",
-    "kyc_required": null,
-    "participants_count": null,
-    "findings_count": null,
-    "repo_url": null,
-    "logo_url": null,
-    "first_seen_at": null,
-    "is_new": false,
-    "prize_delta_usd": 0.0,
-    "days_shift": 0,
-    "scraped_at": "2026-12-23T12:51:36Z"
+    "scraped_at": "2026-12-24T12:56:01Z"
   },
   {
     "id": "be4322edf40490",
@@ -245,7 +206,7 @@
     "prize_raw": "To be announced.",
     "start_date": "2027-01-09T00:00:00Z",
     "end_date": "2027-01-11T00:00:00Z",
-    "days_remaining": 18,
+    "days_remaining": 17,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -258,11 +219,11 @@
       "ctftime",
       "jeopardy"
     ],
-    "description": "UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year’s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopardy-style CTF with classic categories like web, pwn, crypto, rev, forensics, and misc. Join the event discord server: https://discord.gg/4mQP8Tk3JE Infra sponsored by goo.gle/ctfsponsorship",
+    "description": "UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year’s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopardy-style CTF with classic categories like web, pwn, crypto, rev, forensics, and misc. LLM assistance will not be allowed. Join the event discord server: https://discord.gg/4mQP8Tk3JE Infra sponsored…",
     "organizer": "UofTCTF",
     "difficulty": "Advanced",
     "kyc_required": null,
-    "participants_count": 10,
+    "participants_count": 11,
     "findings_count": null,
     "repo_url": null,
     "logo_url": null,
@@ -270,7 +231,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-23T12:51:36Z"
+    "scraped_at": "2026-12-24T12:56:01Z"
   },
   {
     "id": "0eb8e0e4882de2",
@@ -284,7 +245,7 @@
     "prize_raw": "",
     "start_date": "2027-01-09T09:00:00Z",
     "end_date": "2027-01-10T09:00:00Z",
-    "days_remaining": 17,
+    "days_remaining": 16,
     "status": "upcoming",
     "challenge_type": "ctf",
     "category": "Cryptography & CTF",
@@ -309,6 +270,6 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-23T12:51:36Z"
+    "scraped_at": "2026-12-24T12:56:01Z"
   }
 ]

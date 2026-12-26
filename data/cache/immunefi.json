@@ -2746,8 +2746,7 @@
           "PoC Not Required"
         ],
         "featured": [
-          "Launched Recently",
-          "Paid Recently"
+          "Launched Recently"
         ]
       },
       "url": "/bug-bounty/debridge/information/",
@@ -5818,7 +5817,7 @@
       "rewardsPool": 250000,
       "launchDate": "2026-11-19T17:00:00.000Z",
       "endDate": "2026-12-03T23:59:00.000Z",
-      "auditCompetitionStatus": "EVALUATING",
+      "auditCompetitionStatus": "FINISHED",
       "url": "/audit-competition/audit-comp-base-everest/information/"
     },
     {

@@ -1,5 +1,45 @@
 [
   {
+    "id": "b9dc4ac05335fc",
+    "title": "UEC BuildFest",
+    "platform": "Devpost",
+    "source": "devpost",
+    "url": "https://uec-buildfest.devpost.com/",
+    "prize": "₹ 0",
+    "prize_usd": 0.0,
+    "prize_currency": "USD",
+    "prize_raw": "₹ <span data-currency-value>0</span>",
+    "start_date": "2026-12-27T00:00:00Z",
+    "end_date": "2027-01-03T23:59:00Z",
+    "days_remaining": 7,
+    "status": "ending_soon",
+    "challenge_type": "hackathon",
+    "category": "AI & Agents",
+    "ecosystem": "Multi-chain / General",
+    "languages": [],
+    "tags": [
+      "blockchain",
+      "cybersecurity",
+      "devpost",
+      "hackathon",
+      "machine learning/ai",
+      "online"
+    ],
+    "description": "not yet hackathon · Online · themes: Blockchain, Cybersecurity, Machine Learning/AI.",
+    "organizer": "not yet",
+    "difficulty": "Intermediate",
+    "kyc_required": null,
+    "participants_count": 2,
+    "findings_count": null,
+    "repo_url": null,
+    "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/315/053/datas/medium_square.jpeg",
+    "first_seen_at": null,
+    "is_new": false,
+    "prize_delta_usd": 0.0,
+    "days_shift": 0,
+    "scraped_at": "2026-12-27T12:18:41Z"
+  },
+  {
     "id": "f65d69c5e01ae5",
     "title": "DeFy'27",
     "platform": "Devpost",
@@ -11,7 +51,7 @@
     "prize_raw": "₹ <span data-currency-value>100,000</span>",
     "start_date": "2027-01-08T00:00:00Z",
     "end_date": "2027-01-10T23:59:00Z",
-    "days_remaining": 15,
+    "days_remaining": 14,
     "status": "upcoming",
     "challenge_type": "hackathon",
     "category": "Web3 Building (General)",
@@ -37,7 +77,7 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-26T12:05:08Z"
+    "scraped_at": "2026-12-27T12:18:41Z"
   },
   {
     "id": "24c6d8e8d531e1",
@@ -51,7 +91,7 @@
     "prize_raw": "$CAD <span data-currency-value>2,223</span>",
     "start_date": "2027-02-21T00:00:00Z",
     "end_date": "2027-02-28T23:59:00Z",
-    "days_remaining": 64,
+    "days_remaining": 63,
     "status": "upcoming",
     "challenge_type": "hackathon",
     "category": "AI & Agents",
@@ -69,7 +109,7 @@
     "organizer": "Caitlin Carter",
     "difficulty": "Intermediate",
     "kyc_required": null,
-    "participants_count": 21,
+    "participants_count": 22,
     "findings_count": null,
     "repo_url": null,
     "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/066/716/datas/medium_square.png",
@@ -77,6 +117,6 @@
     "is_new": false,
     "prize_delta_usd": 0.0,
     "days_shift": 0,
-    "scraped_at": "2026-12-26T12:05:08Z"
+    "scraped_at": "2026-12-27T12:18:41Z"
   }
 ]

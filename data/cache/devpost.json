@@ -1,5 +1,47 @@
 [
   {
+    "id": 32483,
+    "title": "UEC BuildFest",
+    "displayed_location": {
+      "icon": "globe",
+      "location": "Online"
+    },
+    "open_state": "open",
+    "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/315/053/datas/medium_square.jpeg",
+    "analytics_identifier": "UEC BuildFest (32483)",
+    "url": "https://uec-buildfest.devpost.com/",
+    "time_left_to_submission": "7 days left",
+    "submission_period_dates": "Dec 27, 2026 - Jan 03, 2027",
+    "themes": [
+      {
+        "id": 1,
+        "name": "Blockchain"
+      },
+      {
+        "id": 9,
+        "name": "Cybersecurity"
+      },
+      {
+        "id": 6,
+        "name": "Machine Learning/AI"
+      }
+    ],
+    "prize_amount": "₹ <span data-currency-value>0</span>",
+    "prizes_counts": {
+      "cash": 0,
+      "other": 1
+    },
+    "registrations_count": 2,
+    "featured": false,
+    "organization_name": "not yet",
+    "winners_announced": false,
+    "submission_gallery_url": "https://uec-buildfest.devpost.com/project-gallery",
+    "start_a_submission_url": "https://uec-buildfest.devpost.com/challenges/start_a_submission",
+    "invite_only": false,
+    "eligibility_requirement_invite_only_description": null,
+    "managed_by_devpost_badge": false
+  },
+  {
     "id": 32346,
     "title": "DeFy'27",
     "displayed_location": {
@@ -73,7 +115,7 @@
       "cash": 3,
       "other": 0
     },
-    "registrations_count": 21,
+    "registrations_count": 22,
     "featured": false,
     "organization_name": "Caitlin Carter",
     "winners_announced": false,

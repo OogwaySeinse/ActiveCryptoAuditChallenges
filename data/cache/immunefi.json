@@ -2637,7 +2637,7 @@
         ]
       },
       "url": "/bug-bounty/ostium/information/",
-      "pausedAt": null
+      "pausedAt": "2026-12-28T11:40:05.539Z"
     },
     {
       "slug": "aster",
@@ -2923,8 +2923,7 @@
           "PoC Required"
         ],
         "featured": [
-          "Launched Recently",
-          "Paid Recently"
+          "Launched Recently"
         ]
       },
       "url": "/bug-bounty/sushiswap/information/",

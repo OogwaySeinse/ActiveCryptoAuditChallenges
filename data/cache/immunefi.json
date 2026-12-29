@@ -395,8 +395,7 @@
           "Vaults"
         ],
         "featured": [
-          "Launched Recently",
-          "Paid Recently"
+          "Launched Recently"
         ]
       },
       "url": "/bug-bounty/ethena/information/",
@@ -1928,7 +1927,6 @@
           "Asset Management"
         ],
         "programType": [
-          "Websites and Applications",
           "Smart Contract"
         ],
         "projectType": [
@@ -2637,7 +2635,7 @@
         ]
       },
       "url": "/bug-bounty/ostium/information/",
-      "pausedAt": "2026-12-28T11:40:05.539Z"
+      "pausedAt": "2026-12-28T15:35:16.491Z"
     },
     {
       "slug": "aster",

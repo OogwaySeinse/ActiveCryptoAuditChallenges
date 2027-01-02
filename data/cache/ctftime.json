@@ -2,70 +2,6 @@
   {
     "organizers": [
       {
-        "id": 419270,
-        "name": "idktheflag"
-      }
-    ],
-    "ctftime_url": "https://ctftime.org/event/3429/",
-    "ctf_id": 1607,
-    "weight": 24.77,
-    "duration": {
-      "hours": 3,
-      "days": 2
-    },
-    "live_feed": "",
-    "logo": "https://ctftime.org//media/events/f80d057ee038a0fa050cfbe48060411f_1.png",
-    "id": 3429,
-    "title": "idktheCTF 2026 [$40,000 in prizes!]",
-    "start": "2026-12-26T01:00:00+00:00",
-    "participants": 197,
-    "location": "",
-    "finish": "2026-12-28T04:59:59+00:00",
-    "description": "Having had an EPIC run in 2026, idktheflag is proud to present our first CTF to wrap up the year!\r\n\r\nidktheCTF 2026 is an international, online Jeopardy-style cybersecurity competition open to participants of all skill levels, with no team size limit.\r\n\r\nOVER $39,800 IN ESTIMATED PRIZE VALUE!\r\n\r\nCompete across a variety of cybersecurity categories, including:\r\n\r\n* Binary Exploitation\r\n* Reverse Engineering\r\n* Web\r\n* Cryptography\r\n* Forensics\r\n* OSINT\r\n* Programming (maybe)",
-    "format": "Jeopardy",
-    "is_votable_now": false,
-    "prizes": "OVER $39,800 IN ESTIMATED EQUIVALENT PRIZE VALUE!\r\n\r\n1st Place:\r\n\r\n* 5× .xyz domains\r\n* 2× 12-month SkillBit subscriptions\r\n* 3× 12-month Campfire Security Hacker Club licenses\r\n* 1× kMAPTA exam voucher\r\n* 1× kWAPTA exam voucher\r\n* 5× No Starch Press ebook bundles\r\n* 2× 12-month Scrimba Pro subscriptions\r\n* 1× 010 Editor Home/Academic license (3 years of updates)\r\n* 1× White Knight Labs on-demand course + exam voucher (18+)\r\n* 2× 12-month Vulners Research Licenses\r\n\r\n2nd Place:\r\n\r\n* 4× .xyz domains\r\n* 2× 9-month SkillBit subscriptions\r\n* 3× 12-month Campfire Security Hacker Club licenses\r\n* 1× kMAPTA exam voucher\r\n* 3× No Starch Press ebook bundles\r\n* 2× 12-month Scrimba Pro subscriptions\r\n* 1× 010 Editor Home/Academic license (3 years of updates)\r\n* 2× 6-month White Knight Labs Academy Access Passes (18+)\r\n* 2× 6-month Vulners Research Licenses\r\n\r\n3rd Place:\r\n\r\n* 3× .xyz domains\r\n* 2× 6-month SkillBit subscriptions\r\n* 2× 12-month Campfire Security Hacker Club licenses\r\n* 1× kWAPTA exam voucher\r\n* 2× No Starch Press ebook bundles\r\n* 2× 12-month Scrimba Pro subscriptions\r\n* 1× 010 Editor Home/Academic license (3 years of updates)\r\n* 1× 6-month White Knight Labs Academy Access Pass (18+)\r\n* 2× 3-month Vulners Research Licenses\r\n\r\n4th Place:\r\n\r\n* 2× .xyz domains\r\n* 2× 3-month SkillBit subscriptions\r\n* 1× 12-month Campfire Security Hacker Club license\r\n* 1× kMAPTA exam voucher\r\n* 2× 12-month Scrimba Pro subscriptions\r\n* 2× 1-month Vulners Research Licenses\r\n\r\n5th Place:\r\n\r\n* 1× .xyz domain\r\n* 2× 1-month SkillBit subscriptions\r\n* 1× 12-month Campfire Security Hacker Club license\r\n* 1× kWAPTA exam voucher\r\n* 2× 12-month Scrimba Pro subscriptions\r\n* 2× 1-month Vulners Research Licenses\r\n\r\nCertificates:\r\n\r\n* Top 10 teams\r\n* Top 50 teams\r\n\r\n78 confirmed individual prizes, with additional prizes TBA!\r\n\r\nSponsor-specific eligibility, geographical and redemption restrictions apply. Prize values are estimated using retail prices and comparable commercial offerings, not cash prizes.\r\n\r\nFull details: https://ctf.idktheflag.sh/prizes",
-    "format_id": 1,
-    "onsite": false,
-    "restrictions": "Open",
-    "url": "http://ctf.idktheflag.sh/",
-    "public_votable": true
-  },
-  {
-    "organizers": [
-      {
-        "id": 418683,
-        "name": "ISDF AIT"
-      }
-    ],
-    "ctftime_url": "https://ctftime.org/event/3548/",
-    "ctf_id": 1471,
-    "weight": 24.08,
-    "duration": {
-      "hours": 12,
-      "days": 1
-    },
-    "live_feed": "",
-    "logo": "https://ctftime.org//media/events/uploadedManual-6b1839b434816_2.png",
-    "id": 3548,
-    "title": "BYPASS CTF 2026–27 Qualifiers",
-    "start": "2026-12-26T05:00:00+00:00",
-    "participants": 41,
-    "location": "",
-    "finish": "2026-12-27T17:00:00+00:00",
-    "description": "BYPASS CTF 2026–27 is a cybersecurity Capture the Flag competition hosted by Army Institute of Technology (AIT), Pune, India.\r\n\r\nRound 1: Online qualifier — 36 hours, 26–27 December 2026. Worldwide online participation for solo competitors or teams of up to two. Jeopardy-style categories include web security, cryptography, digital forensics, steganography, reverse engineering, OSINT and miscellaneous challenges.\r\n\r\nThe top 30 teams qualify for the onsite grand finale at AIT Pune, on 23–24 January 2027, featuring workshops, networking and a live CTF competition. Any one can take part in this CTF.\r\n\r\nRegister on Unstop before 25 December 2026, 23:30 IST (18:00 UTC). Competition access details will be shared by email. See the official Unstop listing for the rulebook, eligibility, prizes and updates: https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647\r\n\r\nNo flag sharing or collusion is permitted. Participants must follow the organizers’ fair-play rules.\r\n\r\nWhatsapp: https://chat.whatsapp.com/GMFy9UkfbLkIEo87S003ap",
-    "format": "Jeopardy",
-    "is_votable_now": false,
-    "prizes": "Total prizes worth INR 250,000 (event-wide). Grand finale: 1st INR 40,000; 2nd INR 30,000; 3rd INR 20,000. Finalist perks and merit certificates worth INR 160,000; participation certificates.",
-    "format_id": 1,
-    "onsite": false,
-    "restrictions": "Open",
-    "url": "https://bypassctf.isdf.tech/",
-    "public_votable": true
-  },
-  {
-    "organizers": [
-      {
         "id": 454659,
         "name": "pothloe cft"
       }
@@ -210,7 +146,7 @@
     "id": 3492,
     "title": "GaianSpace Perihelion CTF 2027",
     "start": "2027-01-02T18:00:00+00:00",
-    "participants": 73,
+    "participants": 98,
     "location": "",
     "finish": "2027-01-03T18:00:00+00:00",
     "description": "GaianSpace CTF, hosted by GaianSpace!\r\nChallenges to secure ground and space systems through Web, Pwn, Forensics, Reverse, Network, Crypto and more.\r\nVaried difficulties ensure fun for all skill levels. Hack the cosmos with us!\r\n\r\nLocation: Online\r\nEvent format: Jeopardy\r\n\r\nEvent start datetime: 2027.01.02 6:00pm (UTC)\r\nEvent finish datetime: 2027.01.03 6:00pm (UTC)\r\nDuration: 24 hours\r\n\r\nPrizes: 1st Place, 2nd Place, 3rd Place, Write-up Prizes",
@@ -242,7 +178,7 @@
     "id": 3508,
     "title": "UofTCTF 2027",
     "start": "2027-01-09T00:00:00+00:00",
-    "participants": 56,
+    "participants": 69,
     "location": "",
     "finish": "2027-01-11T00:00:00+00:00",
     "description": "UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year’s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopardy-style CTF with classic categories like web, pwn, crypto, rev, forensics, and misc.\r\n\r\nLLM assistance will not be allowed.\r\n\r\nJoin the event discord server: https://discord.gg/4mQP8Tk3JE\r\n\r\nThank you to our generous sponsors, without whom we could not run this event:\r\n\r\nDataflow Security (dfsec) is a pioneering firm specializing in vulnerability research and exploit\r\ndevelopment. We are pleased to welcome dfsec back as a Gold Sponsor of UofTCTF 2027,\r\nsupporting us for the third year in a row.\r\nWebsite: https://dfsec.com\r\nCareer opportunities: https://dfsec.com/careers\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship",
@@ -274,7 +210,7 @@
     "id": 3549,
     "title": "New Year CTF 2027",
     "start": "2027-01-09T09:00:00+00:00",
-    "participants": 40,
+    "participants": 45,
     "location": "",
     "finish": "2027-01-10T09:00:00+00:00",
     "description": "The New Year's CTF 2027, organized by the Beavers0 team from Grodno State University in Belarus, is a competition that has already become a tradition for many.\r\n\r\nThis year, for the first time, the competition will consist of two stages: the Jeopardy CTF (qualifying stage) and an offline incident response competition (final stage).\r\n\r\nThe qualifying stage will include: Cryptography, Web, Reverse, OSINT, Forensics, Steganography and PWN.\r\n\r\nTeams of 1 to 5 people are eligible to participate.\r\n\r\nPlease register at our website\r\nhttp://ctf-spcs.mf.grsu.by\r\n",
@@ -306,7 +242,7 @@
     "id": 3514,
     "title": "JordanSec CTF 2027",
     "start": "2027-01-15T12:00:00+00:00",
-    "participants": 21,
+    "participants": 26,
     "location": "",
     "finish": "2027-01-16T12:00:00+00:00",
     "description": "JordanSec CTF 2027 | Online Qualifiers\r\n\r\nGet ready for JordanSec CTF, an international cybersecurity competition organized by JordanSec, Jordan's #1 cybersecurity team.\r\n\r\nExperience challenging real-world scenarios, realistic attack simulations, and advanced challenges designed to push your skills to the limit.\r\n\r\nCompete against teams worldwide for massive cash prizes and valuable physical rewards.\r\n\r\nThe top teams from the online qualifiers will advance to the on-site Grand Finals in Jordan.\r\n\r\nReal Scenarios. Real Challenges. Real Competition.\r\n\r\nEvent Url : https://labs.rsec.uk/events/jordansec-ctf\r\n\r\nTeam website : https://jordansec.org",
@@ -338,7 +274,7 @@
     "id": 3544,
     "title": "Entropy CTF",
     "start": "2027-01-16T12:00:00+00:00",
-    "participants": 11,
+    "participants": 14,
     "location": "",
     "finish": "2027-01-17T12:00:00+00:00",
     "description": "Entropy CTF is a Jeopardy-style, team-based Capture The Flag competition organized by Rare Byte Hub. It features challenges in web exploitation, cryptography, reverse engineering, forensics, miscellaneous and more, with difficulty levels ranging from beginner-friendly to advanced, so players of every skill level can take part.\r\n\r\n━━━ CTF SPONSORS ━━━\r\n\r\n» CyberDefenders\r\n» Caido\r\n» TrainSec\r\n» Knight Squad Academy\r\n\r\n━━━━━━━━━━━━━━━━━━━━",
@@ -370,7 +306,7 @@
     "id": 3546,
     "title": "Black Owl 2027 - Parcours initié",
     "start": "2027-01-16T12:30:00+00:00",
-    "participants": 2,
+    "participants": 3,
     "location": "France, Dijon",
     "finish": "2027-01-16T16:30:00+00:00",
     "description": "Black Owl is a 4-hour onsite Jeopardy CTF organized by Polybreach, the cybersecurity student association of Polytech Dijon (France). The 2027 edition is the third one and welcomes 250 players in teams of 4.\r\n\r\nTwo tracks are available: Beginner and Advanced. Challenges cover web, crypto, forensics, reverse engineering, pwn and, new this year, a dedicated hardware category with its own prize. The competition runs on the Root-Me PRO platform.\r\n\r\nThe day starts with talks in the morning, followed by the CTF from 13:30 to 17:30 (Paris time). The scoreboard is anonymized and frozen during the last hour, then revealed at the closing ceremony.\r\n\r\nParticipation is onsite only, in Dijon. Registration is per team on the official website.\r\n\r\nA special thank you to our sponsors and partners\r\nWe would like to express our sincere gratitude to all our sponsors and partners for their trust, generosity, and commitment to the cybersecurity community. Their invaluable support makes Black Owl 2027 possible and allows us to offer an unforgettable experience to all participants.\r\n\r\nA special thank you to:\r\n- Polytech Dijon\r\n- Les Moulins du Dev\r\n- IT-Gnosis\r\n- Root-Me PRO\r\n- Thunot Conseils\r\n- N-CyberExpertise\r\n- LCL\r\n- Emblem Dijon\r\n- o2switch\r\n- S.T. Dupont\r\n- Crous Bourgogne-Franche-Comté\r\n\r\nThanks to their support, we are able to bring together students, cybersecurity enthusiasts, and professionals for a day of learning, networking, and competition.",
@@ -402,7 +338,7 @@
     "id": 3562,
     "title": "KnightCTF 2027",
     "start": "2027-01-20T15:00:00+00:00",
-    "participants": 6,
+    "participants": 7,
     "location": "",
     "finish": "2027-01-21T15:00:00+00:00",
     "description": "KnightCTF 2027 is an international Jeopardy-style Capture The Flag (CTF) competition organized by Knight Squad from Bangladesh.\r\n\r\nThe competition is designed for cybersecurity enthusiasts, students, professionals, and CTF players of all skill levels. Participants will face a variety of challenges across categories such as Web Exploitation, Cryptography, Reverse Engineering, Binary Exploitation (Pwn), Digital Forensics, and more.",
@@ -414,5 +350,37 @@
     "restrictions": "Open",
     "url": "https://2027.knightctf.com/",
     "public_votable": true
+  },
+  {
+    "organizers": [
+      {
+        "id": 379530,
+        "name": "vianu_hack"
+      }
+    ],
+    "ctftime_url": "https://ctftime.org/event/3525/",
+    "ctf_id": 1458,
+    "weight": 0,
+    "duration": {
+      "hours": 0,
+      "days": 0
+    },
+    "live_feed": "",
+    "logo": "https://ctftime.org//media/events/315871f5-7f2b-499a-9cef-228c39dc20d2_1.png",
+    "id": 3525,
+    "title": "SecurITy Challenge - VianuCTF 2026 Finals",
+    "start": "2027-01-23T09:00:00+00:00",
+    "participants": 0,
+    "location": "Bucharest, Romania",
+    "finish": "2027-01-23T09:00:00+00:00",
+    "description": "This is the FINALS of the SecurITy Challenge – VianuCTF 2026. To qualify to the finals, participants need to be top30 in their category at the qualifiers: https://app.cyber-edu.co/competition/security-challenge-2026\r\n\r\nSecurITy Challenge – VianuCTF 2026 is a cybersecurity competition for students, organized by the “Tudor Vianu” National College of Computer Science in Bucharest, Romania, together with the Vianu Cybersecurity Club.\r\n\r\nThe event promotes cybersecurity education by helping students develop the technical skills and knowledge needed to stay safe in the digital world, while also sparking interest in the field among young people.\r\n\r\nParticipants will tackle complex cybersecurity scenarios, think critically, and craft effective solutions to protect systems and data.\r\n\r\nCTF Format: Jeopardy\r\n\r\nThe contest includes challenges from all major categories - Web, Pwn, Crypto, Reverse Engineering, Misc, Forensics, OSINT, and more!\r\n\r\nDon’t forget to join our Discord server for the latest updates about the competition!\r\nhttps://discord.gg/AkkWYX6mdf\r\n\r\nParticipant categories: \r\n- Open Category - open to participants of ANY age.\r\n- High school category - open to participants under 18 (or still in high school)\r\n\r\nQualifiers: 12-13 December 2026\r\nFinals: 23rd of January 2027\r\n\r\nPartners:\r\n- Orange\r\n- CyberEdu\r\n- UNbreakable România\r\n- Asociația StartEvo\r\n\r\nSponsors:\r\nTBA",
+    "format": "Jeopardy",
+    "is_votable_now": false,
+    "prizes": "tba",
+    "format_id": 1,
+    "onsite": true,
+    "restrictions": "Individual",
+    "url": "https://vianuhack.club/",
+    "public_votable": false
   }
 ]
